@@ -1,7 +1,7 @@
 # Bug Issue → Extension Map
 
-Matched: 31 of 31 open bug issues\
-Timestamp: `2026-11-28T12:12:20+00:00`
+Matched: 30 of 30 open bug issues\
+Timestamp: `2026-11-29T11:06:13+00:00`
 
 
 ## Exact match
@@ -11,10 +11,10 @@ Count: 24
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21558](https://github.com/keiyoushi/extensions-source/issues/21558) [Lunar Manga] 1.6.14 shows "Read at LunarAnime.ru" decoy images instead of chapter pages (no error) | Lunar Manga | ✅ | Lunar Manga `100%` | [https://lunarx.to](https://lunarx.to) |
+| [#21537](https://github.com/keiyoushi/extensions-source/issues/21537) Mangaforfree.com Extension Broken? | Mangaforfree.com | ✅ | Mangaforfree.com `100%` | [https://mangaforfree.com](https://mangaforfree.com) |
 | [#21503](https://github.com/keiyoushi/extensions-source/issues/21503) Catharsis World No results were found | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
-| [#21490](https://github.com/keiyoushi/extensions-source/issues/21490) MadaraDex broken | MadaraDex | ✅ | MadaraDex `100%` | [https://madaradex.org](https://madaradex.org) |
 | [#21455](https://github.com/keiyoushi/extensions-source/issues/21455) LeerMangaEsp, Error In the list of chapters | LeerMangaEsp | ✅ | LeerMangaEsp `100%` | [https://mangalect.org](https://mangalect.org) |
-| [#21371](https://github.com/keiyoushi/extensions-source/issues/21371) [Manga Starz] Manga pages redirect to homepage and latest chapters are missing | Manga Starz | ✅ | Manga Starz `url` | [https://starzmanga.net](https://starzmanga.net) |
 | [#21356](https://github.com/keiyoushi/extensions-source/issues/21356) NO SE PUEDE INICIAR SESION | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
 | [#21233](https://github.com/keiyoushi/extensions-source/issues/21233) Cerise Scan: `HTTP 404` error with chapters | Cerise Scan | ✅ | Cerise Scan `100%` | [https://loverstoon.net](https://loverstoon.net) |
@@ -39,22 +39,19 @@ Count: 24
 ## Single match
 
 
-Count: 0
+Count: 1
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21539](https://github.com/keiyoushi/extensions-source/issues/21539) Bakamh: Update domain to miwumh.com | Baka Manhua | 🚧 | 巴卡漫画 `url` | [https://bakamh.com](https://bakamh.com) |
 
 ## Multiple matches
 
 
-Count: 7
+Count: 5
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#21531](https://github.com/keiyoushi/extensions-source/issues/21531) Comicaso [ID] | Comicaso | ❌ | Comicaso `100%` | [https://comicaso.site](https://comicaso.site) |
-| ↳ [#21531] |  | ⚠️ | Omicaso `93%` | [https://omicaso.org](https://omicaso.org) |
-| [#21524](https://github.com/keiyoushi/extensions-source/issues/21524) Manga Lek (like-manga.net): NullPointerException when updating library | Manga Lek 1.4.x | ✅ | مانجا ليك `url` | [https://like-manga.net](https://like-manga.net) |
-| ↳ [#21524] |  | 🚧 | X-Manga `100%` | [https://x-manga.org](https://x-manga.org) |
 | [#20457](https://github.com/keiyoushi/extensions-source/issues/20457) Bookwalker: Extension Not Showing All Manga in Search | Bookwalker | ✅ | BookWalker `url` | [https://bookwalker.com](https://bookwalker.com) |
 | ↳ [#20457] |  | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 | ↳ [#20457] |  | ✅ | BookWalker Taiwan `100%` | [https://www.bookwalker.com.tw](https://www.bookwalker.com.tw) |
