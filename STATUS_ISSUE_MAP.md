@@ -1,24 +1,25 @@
 # Bug Issue → Extension Map
 
-Matched: 30 of 30 open bug issues\
-Timestamp: `2026-11-29T11:06:13+00:00`
+Matched: 32 of 32 open bug issues\
+Timestamp: `2026-11-30T19:43:20+00:00`
 
 
 ## Exact match
 
 
-Count: 24
+Count: 25
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#21558](https://github.com/keiyoushi/extensions-source/issues/21558) [Lunar Manga] 1.6.14 shows "Read at LunarAnime.ru" decoy images instead of chapter pages (no error) | Lunar Manga | ✅ | Lunar Manga `100%` | [https://lunarx.to](https://lunarx.to) |
-| [#21537](https://github.com/keiyoushi/extensions-source/issues/21537) Mangaforfree.com Extension Broken? | Mangaforfree.com | ✅ | Mangaforfree.com `100%` | [https://mangaforfree.com](https://mangaforfree.com) |
-| [#21503](https://github.com/keiyoushi/extensions-source/issues/21503) Catharsis World No results were found | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
+| [#21608](https://github.com/keiyoushi/extensions-source/issues/21608) Magazine Pocket cannot list or view chapters | Magazine Pocket | ✅ | Magazine Pocket `100%` | [https://pocket.shonenmagazine.com](https://pocket.shonenmagazine.com) |
+| [#21606](https://github.com/keiyoushi/extensions-source/issues/21606) Change preferred mirror | Softkomik | ✅ | Softkomik `100%` | [https://softkomik.app](https://softkomik.app) |
+| [#21601](https://github.com/keiyoushi/extensions-source/issues/21601) Nocturne Summer not found | Nocturne Summer | ✅ | Nocturne Summer `100%` | [https://nocfsb.com](https://nocfsb.com) |
+| [#21597](https://github.com/keiyoushi/extensions-source/issues/21597) Error reading chapters in Ritto extension | Ritto | ✅ | Ritto `100%` | [https://ritto.cc](https://ritto.cc) |
+| [#21592](https://github.com/keiyoushi/extensions-source/issues/21592) Dassou Scan : Popular, Latest, Search broken | Dassou Scan | ✅ | Dassou Scan `100%` | [https://dassouscan.com](https://dassouscan.com) |
 | [#21455](https://github.com/keiyoushi/extensions-source/issues/21455) LeerMangaEsp, Error In the list of chapters | LeerMangaEsp | ✅ | LeerMangaEsp `100%` | [https://mangalect.org](https://mangalect.org) |
 | [#21356](https://github.com/keiyoushi/extensions-source/issues/21356) NO SE PUEDE INICIAR SESION | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
 | [#21233](https://github.com/keiyoushi/extensions-source/issues/21233) Cerise Scan: `HTTP 404` error with chapters | Cerise Scan | ✅ | Cerise Scan `100%` | [https://loverstoon.net](https://loverstoon.net) |
-| [#21028](https://github.com/keiyoushi/extensions-source/issues/21028) The Blank issue | The Blank | 🛑 | The Blank `100%` | [https://theblank.net](https://theblank.net) |
 | [#20877](https://github.com/keiyoushi/extensions-source/issues/20877) Bakaloli: `HTTP 403` error, `You have been blocked` WebView page | Bakaloli | 🚧 | Bakaloli `100%` | [https://bakaloli.eu](https://bakaloli.eu) |
 | [#19876](https://github.com/keiyoushi/extensions-source/issues/19876) Sana Scans Unable to access Paid chapters | Sana Scans | ✅ | Sana Scans `100%` | [https://sanascans.com](https://sanascans.com) |
 | [#19112](https://github.com/keiyoushi/extensions-source/issues/19112) [RavenManga] Old Episodes Not Working | RavenManga | ✅ | RavenManga `100%` | [https://raventard.xyz](https://raventard.xyz) |
@@ -48,10 +49,12 @@ Count: 1
 ## Multiple matches
 
 
-Count: 5
+Count: 6
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21596](https://github.com/keiyoushi/extensions-source/issues/21596) Ken Scans broken browsing: `NXDOMAIN` on `api.kencomics.com` | Ken Scans | 🛑 | Ken Scans `100%` | [https://kencomics.com](https://kencomics.com) |
+| ↳ [#21596] |  | ✅ | Kewn Scans `95%` | [https://kewnscans.org](https://kewnscans.org) |
 | [#20457](https://github.com/keiyoushi/extensions-source/issues/20457) Bookwalker: Extension Not Showing All Manga in Search | Bookwalker | ✅ | BookWalker `url` | [https://bookwalker.com](https://bookwalker.com) |
 | ↳ [#20457] |  | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 | ↳ [#20457] |  | ✅ | BookWalker Taiwan `100%` | [https://www.bookwalker.com.tw](https://www.bookwalker.com.tw) |
