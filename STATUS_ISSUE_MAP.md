@@ -1,23 +1,24 @@
 # Bug Issue → Extension Map
 
-Matched: 32 of 32 open bug issues\
-Timestamp: `2026-11-30T19:43:20+00:00`
+Matched: 33 of 34 open bug issues\
+Timestamp: `2026-12-01T21:14:44+00:00`
 
 
 ## Exact match
 
 
-Count: 25
+Count: 26
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21638](https://github.com/keiyoushi/extensions-source/issues/21638) MikoRoku : Add Ext `id` to fix old entries | MikoRoku | ✅ | MikoRoku `100%` | [https://mikoroku.com](https://mikoroku.com) |
+| [#21632](https://github.com/keiyoushi/extensions-source/issues/21632) Catharsis World doesn't work | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
+| [#21631](https://github.com/keiyoushi/extensions-source/issues/21631) Lunar Manga 1.6.15 cannot open the chapter issue | Lunar Manga | ✅ | Lunar Manga `100%` | [https://lunarx.to](https://lunarx.to) |
 | [#21608](https://github.com/keiyoushi/extensions-source/issues/21608) Magazine Pocket cannot list or view chapters | Magazine Pocket | ✅ | Magazine Pocket `100%` | [https://pocket.shonenmagazine.com](https://pocket.shonenmagazine.com) |
 | [#21606](https://github.com/keiyoushi/extensions-source/issues/21606) Change preferred mirror | Softkomik | ✅ | Softkomik `100%` | [https://softkomik.app](https://softkomik.app) |
-| [#21601](https://github.com/keiyoushi/extensions-source/issues/21601) Nocturne Summer not found | Nocturne Summer | ✅ | Nocturne Summer `100%` | [https://nocfsb.com](https://nocfsb.com) |
 | [#21597](https://github.com/keiyoushi/extensions-source/issues/21597) Error reading chapters in Ritto extension | Ritto | ✅ | Ritto `100%` | [https://ritto.cc](https://ritto.cc) |
-| [#21592](https://github.com/keiyoushi/extensions-source/issues/21592) Dassou Scan : Popular, Latest, Search broken | Dassou Scan | ✅ | Dassou Scan `100%` | [https://dassouscan.com](https://dassouscan.com) |
 | [#21455](https://github.com/keiyoushi/extensions-source/issues/21455) LeerMangaEsp, Error In the list of chapters | LeerMangaEsp | ✅ | LeerMangaEsp `100%` | [https://mangalect.org](https://mangalect.org) |
-| [#21356](https://github.com/keiyoushi/extensions-source/issues/21356) NO SE PUEDE INICIAR SESION | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
+| [#21356](https://github.com/keiyoushi/extensions-source/issues/21356) Aedex: No se puede iniciar sesion | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
 | [#21233](https://github.com/keiyoushi/extensions-source/issues/21233) Cerise Scan: `HTTP 404` error with chapters | Cerise Scan | ✅ | Cerise Scan `100%` | [https://loverstoon.net](https://loverstoon.net) |
 | [#20877](https://github.com/keiyoushi/extensions-source/issues/20877) Bakaloli: `HTTP 403` error, `You have been blocked` WebView page | Bakaloli | 🚧 | Bakaloli `100%` | [https://bakaloli.eu](https://bakaloli.eu) |
@@ -28,9 +29,9 @@ Count: 25
 | [#17906](https://github.com/keiyoushi/extensions-source/issues/17906) Error 401 in Bladetoons | Bladetoons | ⚠️ | Bladetoons `100%` | [https://bladetoons.com](https://bladetoons.com) |
 | [#17708](https://github.com/keiyoushi/extensions-source/issues/17708) Omega Scans - Search issue | Omega Scans | ✅ | Omega Scans `100%` | [https://omegascans.org](https://omegascans.org) |
 | [#17280](https://github.com/keiyoushi/extensions-source/issues/17280) "No pages found" Ortega (FR) Premium chapter | Ortega Scans | ✅ | Ortega Scans `100%` | [https://ortegascans.fr](https://ortegascans.fr) |
-| [#15858](https://github.com/keiyoushi/extensions-source/issues/15858) LinkManga: `Failed to bypass Cloudflare` error | LinkManga | 🚧 | LinkManga `100%` | [https://linkmanga.com](https://linkmanga.com) |
+| [#15858](https://github.com/keiyoushi/extensions-source/issues/15858) LinkManga: `Failed to bypass Cloudflare` error | LinkManga | ✅ | LinkManga `100%` | [https://linkmanga.com](https://linkmanga.com) |
 | [#15647](https://github.com/keiyoushi/extensions-source/issues/15647) Asura Scans: Unable to view locked chapters with Premium account signed in on WebView | Asura Scans | ✅ | Asura Scans `100%` | [https://asurascans.com](https://asurascans.com) |
-| [#14354](https://github.com/keiyoushi/extensions-source/issues/14354) 巴卡漫画无法通过人机验证 | 巴卡漫画 | 🚧 | 巴卡漫画 `100%` | [https://bakamh.com](https://bakamh.com) |
+| [#14354](https://github.com/keiyoushi/extensions-source/issues/14354) 巴卡漫画无法通过人机验证 | 巴卡漫画 | 🚧 | 巴卡漫画 `100%` | [https://miwumh.com](https://miwumh.com) |
 | [#12573](https://github.com/keiyoushi/extensions-source/issues/12573) Tapas: Download Naming Scheme Changed | Tapas | ✅ | Tapas `100%` | [https://tapas.io](https://tapas.io) |
 | [#12561](https://github.com/keiyoushi/extensions-source/issues/12561) Tapas: Removed but Unlocked series don't show up in search anymore | Tapas | ✅ | Tapas `100%` | [https://tapas.io](https://tapas.io) |
 | [#11751](https://github.com/keiyoushi/extensions-source/issues/11751) Zazhimi 杂志迷: broken thumbnail on search + not being able to search Japanese characters | 杂志迷 | ✅ | 杂志迷 `100%` | [https://www.zazhimi.net](https://www.zazhimi.net) |
@@ -40,21 +41,20 @@ Count: 25
 ## Single match
 
 
-Count: 1
+Count: 2
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#21539](https://github.com/keiyoushi/extensions-source/issues/21539) Bakamh: Update domain to miwumh.com | Baka Manhua | 🚧 | 巴卡漫画 `url` | [https://bakamh.com](https://bakamh.com) |
+| [#21628](https://github.com/keiyoushi/extensions-source/issues/21628) The manga files do not load in the extension. | Ortega Scan | ✅ | Ortega Scans `96%` | [https://ortegascans.fr](https://ortegascans.fr) |
+| [#21625](https://github.com/keiyoushi/extensions-source/issues/21625) Mangakakalot website change | Mangakakalot website change | ✅ | Mangakakalot `100%` | [https://www.mangakakalove.com](https://www.mangakakalove.com) |
 
 ## Multiple matches
 
 
-Count: 6
+Count: 5
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#21596](https://github.com/keiyoushi/extensions-source/issues/21596) Ken Scans broken browsing: `NXDOMAIN` on `api.kencomics.com` | Ken Scans | 🛑 | Ken Scans `100%` | [https://kencomics.com](https://kencomics.com) |
-| ↳ [#21596] |  | ✅ | Kewn Scans `95%` | [https://kewnscans.org](https://kewnscans.org) |
 | [#20457](https://github.com/keiyoushi/extensions-source/issues/20457) Bookwalker: Extension Not Showing All Manga in Search | Bookwalker | ✅ | BookWalker `url` | [https://bookwalker.com](https://bookwalker.com) |
 | ↳ [#20457] |  | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 | ↳ [#20457] |  | ✅ | BookWalker Taiwan `100%` | [https://www.bookwalker.com.tw](https://www.bookwalker.com.tw) |
@@ -72,7 +72,8 @@ Count: 6
 ## No match
 
 
-Count: 0
+Count: 1
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21634](https://github.com/keiyoushi/extensions-source/issues/21634) Roseveil (ID) : Roseveil (ID) | Roseveil (ID) : Roseveil (ID) | | | |
