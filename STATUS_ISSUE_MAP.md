@@ -1,21 +1,24 @@
 # Bug Issue → Extension Map
 
-Matched: 33 of 34 open bug issues\
-Timestamp: `2026-12-01T21:14:44+00:00`
+Matched: 39 of 42 open bug issues\
+Timestamp: `2026-12-02T18:54:39+00:00`
 
 
 ## Exact match
 
 
-Count: 26
+Count: 29
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21658](https://github.com/keiyoushi/extensions-source/issues/21658) OkuToon base link | OkuToon | 🚧 | OkuToon `100%` | [https://okutoon.net](https://okutoon.net) |
+| [#21656](https://github.com/keiyoushi/extensions-source/issues/21656) Manga Ball: `HTTP 405` when opening entries | Manga Ball | 🔀 | Manga Ball `100%` | [https://mangaball.com](https://mangaball.com) |
+| [#21649](https://github.com/keiyoushi/extensions-source/issues/21649) Bun Manga HTTP 403 error | Bun Manga | ✅ | Bun Manga `100%` | [https://bunmanga.com](https://bunmanga.com) |
+| [#21647](https://github.com/keiyoushi/extensions-source/issues/21647) Holotoon file not found | Holotoon | ✅ | Holotoon `url` | [https://holodek.run](https://holodek.run) |
 | [#21638](https://github.com/keiyoushi/extensions-source/issues/21638) MikoRoku : Add Ext `id` to fix old entries | MikoRoku | ✅ | MikoRoku `100%` | [https://mikoroku.com](https://mikoroku.com) |
 | [#21632](https://github.com/keiyoushi/extensions-source/issues/21632) Catharsis World doesn't work | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
 | [#21631](https://github.com/keiyoushi/extensions-source/issues/21631) Lunar Manga 1.6.15 cannot open the chapter issue | Lunar Manga | ✅ | Lunar Manga `100%` | [https://lunarx.to](https://lunarx.to) |
 | [#21608](https://github.com/keiyoushi/extensions-source/issues/21608) Magazine Pocket cannot list or view chapters | Magazine Pocket | ✅ | Magazine Pocket `100%` | [https://pocket.shonenmagazine.com](https://pocket.shonenmagazine.com) |
-| [#21606](https://github.com/keiyoushi/extensions-source/issues/21606) Change preferred mirror | Softkomik | ✅ | Softkomik `100%` | [https://softkomik.app](https://softkomik.app) |
 | [#21597](https://github.com/keiyoushi/extensions-source/issues/21597) Error reading chapters in Ritto extension | Ritto | ✅ | Ritto `100%` | [https://ritto.cc](https://ritto.cc) |
 | [#21455](https://github.com/keiyoushi/extensions-source/issues/21455) LeerMangaEsp, Error In the list of chapters | LeerMangaEsp | ✅ | LeerMangaEsp `100%` | [https://mangalect.org](https://mangalect.org) |
 | [#21356](https://github.com/keiyoushi/extensions-source/issues/21356) Aedex: No se puede iniciar sesion | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
@@ -41,24 +44,28 @@ Count: 26
 ## Single match
 
 
-Count: 2
+Count: 4
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21651](https://github.com/keiyoushi/extensions-source/issues/21651) chapter order problem | mangatek | 🛑 | MangaTek `100%` | [https://mangatek.com](https://mangatek.com) |
+| [#21645](https://github.com/keiyoushi/extensions-source/issues/21645) Allporncomic | Allporncomic | ✅ | AllPornComic `100%` | [https://allporncomic.com](https://allporncomic.com) |
 | [#21628](https://github.com/keiyoushi/extensions-source/issues/21628) The manga files do not load in the extension. | Ortega Scan | ✅ | Ortega Scans `96%` | [https://ortegascans.fr](https://ortegascans.fr) |
 | [#21625](https://github.com/keiyoushi/extensions-source/issues/21625) Mangakakalot website change | Mangakakalot website change | ✅ | Mangakakalot `100%` | [https://www.mangakakalove.com](https://www.mangakakalove.com) |
 
 ## Multiple matches
 
 
-Count: 5
+Count: 6
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21652](https://github.com/keiyoushi/extensions-source/issues/21652) Rimu Scans domain change. | Rimu Scans | ✅ | Rimu Scans `100%` | [https://rimuscan.fr](https://rimuscan.fr) |
+| ↳ [#21652] |  | ⚠️ | Grim Scans `90%` | [https://grimscans.com](https://grimscans.com) |
 | [#20457](https://github.com/keiyoushi/extensions-source/issues/20457) Bookwalker: Extension Not Showing All Manga in Search | Bookwalker | ✅ | BookWalker `url` | [https://bookwalker.com](https://bookwalker.com) |
 | ↳ [#20457] |  | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 | ↳ [#20457] |  | ✅ | BookWalker Taiwan `100%` | [https://www.bookwalker.com.tw](https://www.bookwalker.com.tw) |
-| [#18672](https://github.com/keiyoushi/extensions-source/issues/18672) Rimu Scans: `Failed to initialize decoder`/chapter pages doesn't load with Premium chapters | 1.4.35 rimu scan | 🛑 | Rimu Scans `title 100%` | [https://rimuscan.fr](https://rimuscan.fr) |
+| [#18672](https://github.com/keiyoushi/extensions-source/issues/18672) Rimu Scans: `Failed to initialize decoder`/chapter pages doesn't load with Premium chapters | 1.4.35 rimu scan | ✅ | Rimu Scans `title 100%` | [https://rimuscan.fr](https://rimuscan.fr) |
 | ↳ [#18672] |  | ⚠️ | Grim Scans `title 90%` | [https://grimscans.com](https://grimscans.com) |
 | [#18008](https://github.com/keiyoushi/extensions-source/issues/18008) Problem while migrating | MangaK | ✅ | MangaK `100%` | [https://mangak.io](https://mangak.io) |
 | ↳ [#18008] |  | ✅ | Mangack `92%` | [https://mangack.com](https://mangack.com) |
@@ -72,8 +79,10 @@ Count: 5
 ## No match
 
 
-Count: 1
+Count: 3
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21655](https://github.com/keiyoushi/extensions-source/issues/21655) Manga Lek and Manga Spark return HTTP 400 when loading chapter lists | Manga Lek | | | |
+| [#21646](https://github.com/keiyoushi/extensions-source/issues/21646) GocTruyenTranhVui chapter pages get capped at 100 | GocTruyenTranhVui | | | |
 | [#21634](https://github.com/keiyoushi/extensions-source/issues/21634) Roseveil (ID) : Roseveil (ID) | Roseveil (ID) : Roseveil (ID) | | | |
