@@ -1,7 +1,7 @@
 # Bug Issue → Extension Map
 
-Matched: 29 of 29 open bug issues\
-Timestamp: `2026-12-04T06:50:29+00:00`
+Matched: 30 of 30 open bug issues\
+Timestamp: `2026-12-04T13:30:49+00:00`
 
 
 ## Exact match
@@ -37,10 +37,11 @@ Count: 22
 ## Single match
 
 
-Count: 2
+Count: 3
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21692](https://github.com/keiyoushi/extensions-source/issues/21692) Guazimanhua (瓜子漫画) - No Pages Found | Guazimanhua | ✅ | 瓜子漫画 `100%` | [https://www.guazimanhua.com](https://www.guazimanhua.com) |
 | [#21677](https://github.com/keiyoushi/extensions-source/issues/21677) Sxan XXX YAOI não carrega imagens | Scan XXX YAOI | ⚠️ | XXX Yaoi `100%` | [https://3xyaoi.com](https://3xyaoi.com) |
 | [#21628](https://github.com/keiyoushi/extensions-source/issues/21628) The manga files do not load in the extension. | Ortega Scan | ✅ | Ortega Scans `96%` | [https://ortegascans.fr](https://ortegascans.fr) |
 
