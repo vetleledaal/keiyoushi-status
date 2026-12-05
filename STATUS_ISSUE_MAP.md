@@ -1,21 +1,18 @@
 # Bug Issue → Extension Map
 
-Matched: 30 of 30 open bug issues\
-Timestamp: `2026-12-04T13:30:49+00:00`
+Matched: 28 of 28 open bug issues\
+Timestamp: `2026-12-05T12:29:56+00:00`
 
 
 ## Exact match
 
 
-Count: 22
+Count: 19
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: Fake chapter listings, blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21689](https://github.com/keiyoushi/extensions-source/issues/21689) HOMOcdrs: Website change | HOMOcdrs | 🔀 | HOMOcdrs `100%` | [https://homocdrscan.blogspot.com](https://homocdrscan.blogspot.com) |
-| [#21658](https://github.com/keiyoushi/extensions-source/issues/21658) OkuToon base link | OkuToon | 🚧 | OkuToon `100%` | [https://okutoon.net](https://okutoon.net) |
-| [#21649](https://github.com/keiyoushi/extensions-source/issues/21649) Bun Manga HTTP 403 error | Bun Manga | ✅ | Bun Manga `100%` | [https://bunmanga.com](https://bunmanga.com) |
-| [#21631](https://github.com/keiyoushi/extensions-source/issues/21631) Lunar Manga 1.6.15 cannot open the chapter issue | Lunar Manga | ✅ | Lunar Manga `100%` | [https://lunarx.to](https://lunarx.to) |
-| [#21455](https://github.com/keiyoushi/extensions-source/issues/21455) LeerMangaEsp, Error In the list of chapters | LeerMangaEsp | ✅ | LeerMangaEsp `100%` | [https://mangalect.org](https://mangalect.org) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
 | [#21233](https://github.com/keiyoushi/extensions-source/issues/21233) Cerise Scan: `HTTP 404` error with chapters | Cerise Scan | ✅ | Cerise Scan `100%` | [https://loverstoon.net](https://loverstoon.net) |
 | [#20877](https://github.com/keiyoushi/extensions-source/issues/20877) Bakaloli: `HTTP 403` error, `You have been blocked` WebView page | Bakaloli | 🚧 | Bakaloli `100%` | [https://bakaloli.eu](https://bakaloli.eu) |
@@ -37,11 +34,12 @@ Count: 22
 ## Single match
 
 
-Count: 3
+Count: 4
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#21692](https://github.com/keiyoushi/extensions-source/issues/21692) Guazimanhua (瓜子漫画) - No Pages Found | Guazimanhua | ✅ | 瓜子漫画 `100%` | [https://www.guazimanhua.com](https://www.guazimanhua.com) |
+| [#21702](https://github.com/keiyoushi/extensions-source/issues/21702) Bookwalker Japan extension not showing search results and giving error when try to refresh bookmarks | Bookwalker Japan | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
+| [#21692](https://github.com/keiyoushi/extensions-source/issues/21692) Guazimanhua (瓜子漫画) - No Pages Found | Guazimanhua | ⚠️ | 瓜子漫画 `100%` | [https://www.guazimanhua.com](https://www.guazimanhua.com) |
 | [#21677](https://github.com/keiyoushi/extensions-source/issues/21677) Sxan XXX YAOI não carrega imagens | Scan XXX YAOI | ⚠️ | XXX Yaoi `100%` | [https://3xyaoi.com](https://3xyaoi.com) |
 | [#21628](https://github.com/keiyoushi/extensions-source/issues/21628) The manga files do not load in the extension. | Ortega Scan | ✅ | Ortega Scans `96%` | [https://ortegascans.fr](https://ortegascans.fr) |
 
@@ -52,9 +50,9 @@ Count: 5
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#20457](https://github.com/keiyoushi/extensions-source/issues/20457) Bookwalker: Extension Not Showing All Manga in Search | Bookwalker | ✅ | BookWalker `url` | [https://bookwalker.com](https://bookwalker.com) |
-| ↳ [#20457] |  | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
-| ↳ [#20457] |  | ✅ | BookWalker Taiwan `100%` | [https://www.bookwalker.com.tw](https://www.bookwalker.com.tw) |
+| [#21705](https://github.com/keiyoushi/extensions-source/issues/21705) Bookwalker: HTTP 410 error when reading | Bookwalker: HTTP 410 error when reading | ✅ | BookWalker `100%` | [https://bookwalker.com](https://bookwalker.com) |
+| ↳ [#21705] |  | ✅ | BookWalker Japan `title 100%` | [https://bookwalker.jp](https://bookwalker.jp) |
+| ↳ [#21705] |  | ✅ | BookWalker Taiwan `title 100%` | [https://www.bookwalker.com.tw](https://www.bookwalker.com.tw) |
 | [#18672](https://github.com/keiyoushi/extensions-source/issues/18672) Rimu Scans: `Failed to initialize decoder`/chapter pages doesn't load with Premium chapters | 1.4.35 rimu scan | 🛑 | Rimu Scans `title 100%` | [https://rimu-scans.com](https://rimu-scans.com) |
 | ↳ [#18672] |  | ⚠️ | Grim Scans `title 90%` | [https://grimscans.com](https://grimscans.com) |
 | [#18008](https://github.com/keiyoushi/extensions-source/issues/18008) Problem while migrating | MangaK | ✅ | MangaK `100%` | [https://mangak.io](https://mangak.io) |
