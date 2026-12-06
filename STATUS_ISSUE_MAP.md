@@ -1,18 +1,22 @@
 # Bug Issue → Extension Map
 
-Matched: 28 of 28 open bug issues\
-Timestamp: `2026-12-05T12:29:56+00:00`
+Matched: 34 of 35 open bug issues\
+Timestamp: `2026-12-06T10:59:37+00:00`
 
 
 ## Exact match
 
 
-Count: 19
+Count: 23
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21722](https://github.com/keiyoushi/extensions-source/issues/21722) Blitz toons error 403 | Blitz Toons | ✅ | Blitz Toons `100%` | [https://blitztoons.com](https://blitztoons.com) |
+| [#21716](https://github.com/keiyoushi/extensions-source/issues/21716) Genz Toons - unable to refresh new chapters | Genz Toons | ✅ | Genz Toons `url` | [https://genztoons.net](https://genztoons.net) |
+| [#21715](https://github.com/keiyoushi/extensions-source/issues/21715) Tappytoon: Unable to access locked chapters | Tappytoon | ✅ | Tappytoon `100%` | [https://www.tappytoon.com/de](https://www.tappytoon.com/de) |
+| [#21713](https://github.com/keiyoushi/extensions-source/issues/21713) WuxiaWorld | WuxiaWorld | ✅ | WuxiaWorld `100%` | [https://wuxiaworld.site](https://wuxiaworld.site) |
+| [#21707](https://github.com/keiyoushi/extensions-source/issues/21707) Japscan : "Erreur lors de la récupération des pages" | Japscan | ⚠️ | Japscan `100%` | [https://www.japscan.foo](https://www.japscan.foo) |
 | [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: Fake chapter listings, blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
-| [#21689](https://github.com/keiyoushi/extensions-source/issues/21689) HOMOcdrs: Website change | HOMOcdrs | 🔀 | HOMOcdrs `100%` | [https://homocdrscan.blogspot.com](https://homocdrscan.blogspot.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
 | [#21233](https://github.com/keiyoushi/extensions-source/issues/21233) Cerise Scan: `HTTP 404` error with chapters | Cerise Scan | ✅ | Cerise Scan `100%` | [https://loverstoon.net](https://loverstoon.net) |
 | [#20877](https://github.com/keiyoushi/extensions-source/issues/20877) Bakaloli: `HTTP 403` error, `You have been blocked` WebView page | Bakaloli | 🚧 | Bakaloli `100%` | [https://bakaloli.eu](https://bakaloli.eu) |
@@ -34,25 +38,27 @@ Count: 19
 ## Single match
 
 
-Count: 4
+Count: 5
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#21702](https://github.com/keiyoushi/extensions-source/issues/21702) Bookwalker Japan extension not showing search results and giving error when try to refresh bookmarks | Bookwalker Japan | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
-| [#21692](https://github.com/keiyoushi/extensions-source/issues/21692) Guazimanhua (瓜子漫画) - No Pages Found | Guazimanhua | ⚠️ | 瓜子漫画 `100%` | [https://www.guazimanhua.com](https://www.guazimanhua.com) |
+| [#21740](https://github.com/keiyoushi/extensions-source/issues/21740) Komiwa not loading list chapter | komiwa | ✅ | Komiwa `100%` | [https://www.komiwa.net](https://www.komiwa.net) |
+| [#21721](https://github.com/keiyoushi/extensions-source/issues/21721) Mangafire not downloading chapters (Suwayomi Server) | Mangafire Multi | ✅ | MangaFire `100%` | [https://mangafire.to](https://mangafire.to) |
+| [#21706](https://github.com/keiyoushi/extensions-source/issues/21706) Allporncomic search bug | Allporncomic | ✅ | AllPornComic `100%` | [https://allporncomic.com](https://allporncomic.com) |
 | [#21677](https://github.com/keiyoushi/extensions-source/issues/21677) Sxan XXX YAOI não carrega imagens | Scan XXX YAOI | ⚠️ | XXX Yaoi `100%` | [https://3xyaoi.com](https://3xyaoi.com) |
 | [#21628](https://github.com/keiyoushi/extensions-source/issues/21628) The manga files do not load in the extension. | Ortega Scan | ✅ | Ortega Scans `96%` | [https://ortegascans.fr](https://ortegascans.fr) |
 
 ## Multiple matches
 
 
-Count: 5
+Count: 6
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#21705](https://github.com/keiyoushi/extensions-source/issues/21705) Bookwalker: HTTP 410 error when reading | Bookwalker: HTTP 410 error when reading | ✅ | BookWalker `100%` | [https://bookwalker.com](https://bookwalker.com) |
-| ↳ [#21705] |  | ✅ | BookWalker Japan `title 100%` | [https://bookwalker.jp](https://bookwalker.jp) |
-| ↳ [#21705] |  | ✅ | BookWalker Taiwan `title 100%` | [https://www.bookwalker.com.tw](https://www.bookwalker.com.tw) |
+| [#21725](https://github.com/keiyoushi/extensions-source/issues/21725) MangaForFree: HTTP 400 error when loading chapters | MangaForFree | ✅ | Mangaforfree.com `100%` | [https://mangaforfree.com](https://mangaforfree.com) |
+| ↳ [#21725] |  | ✅ | MangaForFree.net `100%` | [https://mangaforfree.net](https://mangaforfree.net) |
+| [#21712](https://github.com/keiyoushi/extensions-source/issues/21712) Mangadex: Always add the main title to the alternative titles | MangaDex | ✅ | MangaDex `100%` | [https://mangadex.org](https://mangadex.org) |
+| ↳ [#21712] |  | ✅ | MangaDE `93%` | [https://mangade.io](https://mangade.io) |
 | [#18672](https://github.com/keiyoushi/extensions-source/issues/18672) Rimu Scans: `Failed to initialize decoder`/chapter pages doesn't load with Premium chapters | 1.4.35 rimu scan | 🛑 | Rimu Scans `title 100%` | [https://rimu-scans.com](https://rimu-scans.com) |
 | ↳ [#18672] |  | ⚠️ | Grim Scans `title 90%` | [https://grimscans.com](https://grimscans.com) |
 | [#18008](https://github.com/keiyoushi/extensions-source/issues/18008) Problem while migrating | MangaK | ✅ | MangaK `100%` | [https://mangak.io](https://mangak.io) |
@@ -67,7 +73,8 @@ Count: 5
 ## No match
 
 
-Count: 0
+Count: 1
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21720](https://github.com/keiyoushi/extensions-source/issues/21720) Uzaymanga Bug | Uzaymanga | | | |
