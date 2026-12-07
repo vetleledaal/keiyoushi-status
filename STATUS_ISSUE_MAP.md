@@ -1,21 +1,23 @@
 # Bug Issue → Extension Map
 
-Matched: 34 of 35 open bug issues\
-Timestamp: `2026-12-06T10:59:37+00:00`
+Matched: 35 of 38 open bug issues\
+Timestamp: `2026-12-07T20:06:31+00:00`
 
 
 ## Exact match
 
 
-Count: 23
+Count: 25
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21786](https://github.com/keiyoushi/extensions-source/issues/21786) Hentai-Scantrad - No pages found | Hentai-Scantrad | ✅ | Hentai-Scantrad `100%` | [https://hentai-scantrad.org](https://hentai-scantrad.org) |
+| [#21783](https://github.com/keiyoushi/extensions-source/issues/21783) [HentaiThai] Thumbnails and chapter images render mostly black | HentaiThai | ✅ | HentaiThai `100%` | [https://hentaithai.com](https://hentaithai.com) |
+| [#21780](https://github.com/keiyoushi/extensions-source/issues/21780) ManhwaHub only displays recent 12 episodes | ManhwaHub.to | ✅ | ManhwaHub.to `100%` | [https://manhwahub.to](https://manhwahub.to) |
+| [#21765](https://github.com/keiyoushi/extensions-source/issues/21765) The covers of the manhwas and mangas aren't showing up | Ikigai Mangas | ❌ | Ikigai Mangas `100%` | [https://visorikigai.gettocaboca.com](https://visorikigai.gettocaboca.com) |
 | [#21722](https://github.com/keiyoushi/extensions-source/issues/21722) Blitz toons error 403 | Blitz Toons | ✅ | Blitz Toons `100%` | [https://blitztoons.com](https://blitztoons.com) |
 | [#21716](https://github.com/keiyoushi/extensions-source/issues/21716) Genz Toons - unable to refresh new chapters | Genz Toons | ✅ | Genz Toons `url` | [https://genztoons.net](https://genztoons.net) |
-| [#21715](https://github.com/keiyoushi/extensions-source/issues/21715) Tappytoon: Unable to access locked chapters | Tappytoon | ✅ | Tappytoon `100%` | [https://www.tappytoon.com/de](https://www.tappytoon.com/de) |
 | [#21713](https://github.com/keiyoushi/extensions-source/issues/21713) WuxiaWorld | WuxiaWorld | ✅ | WuxiaWorld `100%` | [https://wuxiaworld.site](https://wuxiaworld.site) |
-| [#21707](https://github.com/keiyoushi/extensions-source/issues/21707) Japscan : "Erreur lors de la récupération des pages" | Japscan | ⚠️ | Japscan `100%` | [https://www.japscan.foo](https://www.japscan.foo) |
 | [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: Fake chapter listings, blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
 | [#21233](https://github.com/keiyoushi/extensions-source/issues/21233) Cerise Scan: `HTTP 404` error with chapters | Cerise Scan | ✅ | Cerise Scan `100%` | [https://loverstoon.net](https://loverstoon.net) |
@@ -38,23 +40,23 @@ Count: 23
 ## Single match
 
 
-Count: 5
+Count: 3
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
 | [#21740](https://github.com/keiyoushi/extensions-source/issues/21740) Komiwa not loading list chapter | komiwa | ✅ | Komiwa `100%` | [https://www.komiwa.net](https://www.komiwa.net) |
-| [#21721](https://github.com/keiyoushi/extensions-source/issues/21721) Mangafire not downloading chapters (Suwayomi Server) | Mangafire Multi | ✅ | MangaFire `100%` | [https://mangafire.to](https://mangafire.to) |
 | [#21706](https://github.com/keiyoushi/extensions-source/issues/21706) Allporncomic search bug | Allporncomic | ✅ | AllPornComic `100%` | [https://allporncomic.com](https://allporncomic.com) |
 | [#21677](https://github.com/keiyoushi/extensions-source/issues/21677) Sxan XXX YAOI não carrega imagens | Scan XXX YAOI | ⚠️ | XXX Yaoi `100%` | [https://3xyaoi.com](https://3xyaoi.com) |
-| [#21628](https://github.com/keiyoushi/extensions-source/issues/21628) The manga files do not load in the extension. | Ortega Scan | ✅ | Ortega Scans `96%` | [https://ortegascans.fr](https://ortegascans.fr) |
 
 ## Multiple matches
 
 
-Count: 6
+Count: 7
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21784](https://github.com/keiyoushi/extensions-source/issues/21784) [HentaiThai] WebView generates malformed URL without slash after domain | HentaiThai | ✅ | HentaiThai.net `url` | [https://hentaithai.net](https://hentaithai.net) |
+| ↳ [#21784] |  | ✅ | HentaiThai `100%` | [https://hentaithai.com](https://hentaithai.com) |
 | [#21725](https://github.com/keiyoushi/extensions-source/issues/21725) MangaForFree: HTTP 400 error when loading chapters | MangaForFree | ✅ | Mangaforfree.com `100%` | [https://mangaforfree.com](https://mangaforfree.com) |
 | ↳ [#21725] |  | ✅ | MangaForFree.net `100%` | [https://mangaforfree.net](https://mangaforfree.net) |
 | [#21712](https://github.com/keiyoushi/extensions-source/issues/21712) Mangadex: Always add the main title to the alternative titles | MangaDex | ✅ | MangaDex `100%` | [https://mangadex.org](https://mangadex.org) |
@@ -73,8 +75,10 @@ Count: 6
 ## No match
 
 
-Count: 1
+Count: 3
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21781](https://github.com/keiyoushi/extensions-source/issues/21781) Cloudflare | Cloudflare | | | |
+| [#21779](https://github.com/keiyoushi/extensions-source/issues/21779) MomonGA has changed its website address. | MomonGA | | | |
 | [#21720](https://github.com/keiyoushi/extensions-source/issues/21720) Uzaymanga Bug | Uzaymanga | | | |
