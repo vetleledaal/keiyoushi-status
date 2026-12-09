@@ -1,19 +1,21 @@
 # Bug Issue → Extension Map
 
-Matched: 31 of 32 open bug issues\
-Timestamp: `2026-12-08T14:35:01+00:00`
+Matched: 33 of 35 open bug issues\
+Timestamp: `2026-12-09T08:19:24+00:00`
 
 
 ## Exact match
 
 
-Count: 22
+Count: 24
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21838](https://github.com/keiyoushi/extensions-source/issues/21838) Comix URL change | Comix | ✅ | Comix `100%` | [https://comix.to](https://comix.to) |
+| [#21836](https://github.com/keiyoushi/extensions-source/issues/21836) GocTruyenTranhVui webview loader timed out | Goc Truyen Tranh Vui | 🚧 | Goc Truyen Tranh Vui `100%` | [https://goctruyentranhvui41.com](https://goctruyentranhvui41.com) |
+| [#21833](https://github.com/keiyoushi/extensions-source/issues/21833) cdnNonce: ' not found \| StellarSaber | StellarSaber | 🚧 | StellarSaber `100%` | [https://stellarsaber.pro](https://stellarsaber.pro) |
 | [#21812](https://github.com/keiyoushi/extensions-source/issues/21812) Ero18x: "No pages found" error when opening chapters and search function not working properly | Ero18x | 🚧 | Ero18x `100%` | [https://ero18x.com](https://ero18x.com) |
 | [#21811](https://github.com/keiyoushi/extensions-source/issues/21811) Manhwa-Raw: "No pages found" error when opening any chapter | Manhwa-raw | 🚧 | Manhwa-raw `100%` | [https://manhwa-raw.com](https://manhwa-raw.com) |
-| [#21808](https://github.com/keiyoushi/extensions-source/issues/21808) The newest Update to 1.6.6 on Luscious broke the whole extension | Luscious | 🚧 | Luscious `100%` | [https://members.luscious.net](https://members.luscious.net) |
 | [#21780](https://github.com/keiyoushi/extensions-source/issues/21780) ManhwaHub only displays recent 12 episodes | ManhwaHub.to | ✅ | ManhwaHub.to `100%` | [https://manhwahub.to](https://manhwahub.to) |
 | [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: Fake chapter listings, blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
@@ -37,10 +39,11 @@ Count: 22
 ## Single match
 
 
-Count: 4
+Count: 5
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21837](https://github.com/keiyoushi/extensions-source/issues/21837) Pro comic issue | Procomic | ✅ | ProComic `100%` | [https://procomic.pro](https://procomic.pro) |
 | [#21796](https://github.com/keiyoushi/extensions-source/issues/21796) Ikmmh (爱看漫) - HTTP Error 403 | Ikmmh | ⚠️ | 爱看漫 `title 100%` | [https://ymcdnyfqdapp.ikmmh.com](https://ymcdnyfqdapp.ikmmh.com) |
 | [#21740](https://github.com/keiyoushi/extensions-source/issues/21740) Komiwa not loading list chapter | komiwa | ✅ | Komiwa `100%` | [https://www.komiwa.net](https://www.komiwa.net) |
 | [#21706](https://github.com/keiyoushi/extensions-source/issues/21706) Allporncomic search bug | Allporncomic | ✅ | AllPornComic `100%` | [https://allporncomic.com](https://allporncomic.com) |
@@ -49,7 +52,7 @@ Count: 4
 ## Multiple matches
 
 
-Count: 5
+Count: 4
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
@@ -60,17 +63,15 @@ Count: 5
 | [#18008](https://github.com/keiyoushi/extensions-source/issues/18008) Problem while migrating | MangaK | ✅ | MangaK `100%` | [https://mangak.io](https://mangak.io) |
 | ↳ [#18008] |  | ✅ | Mangack `92%` | [https://mangack.com](https://mangack.com) |
 | ↳ [#18008] |  | ✅ | MangaKo `92%` | [https://mangako.xyz](https://mangako.xyz) |
-| [#17622](https://github.com/keiyoushi/extensions-source/issues/17622) Allporncomics | AllPornComics.co | ✅ | AllPornComics.co `100%` | [https://allporncomics.co](https://allporncomics.co) |
-| ↳ [#17622] |  | ✅ | AllPornComic `title 96%` | [https://allporncomic.com](https://allporncomic.com) |
-| ↳ [#17622] |  | ✅ | AllPornComic.io `90%` | [https://allporncomic.io](https://allporncomic.io) |
 | [#13566](https://github.com/keiyoushi/extensions-source/issues/13566) GigaViewer theme sources not showing downloads | Comic Days 1.4.9, Sunday Web Every | ✅ | Comic Days `100%` | [https://comic-days.com](https://comic-days.com) |
 | ↳ [#13566] |  | ✅ | Sunday Web Every `100%` | [https://www.sunday-webry.com](https://www.sunday-webry.com) |
 
 ## No match
 
 
-Count: 1
+Count: 2
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21839](https://github.com/keiyoushi/extensions-source/issues/21839) All sources in Komikku are marked obsolete | Keiyoshi Extension 36b742c | | | |
 | [#21779](https://github.com/keiyoushi/extensions-source/issues/21779) MomonGA has changed its website address. | MomonGA | | | |
