@@ -1,16 +1,30 @@
 # Bug Issue → Extension Map
 
-Matched: 28 of 28 open bug issues\
-Timestamp: `2026-12-11T15:32:26+00:00`
+Matched: 44 of 45 open bug issues\
+Timestamp: `2026-12-12T18:48:56+00:00`
 
 
 ## Exact match
 
 
-Count: 22
+Count: 36
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21963](https://github.com/keiyoushi/extensions-source/issues/21963) KEIYOUSHI HTTPS 500 | Kagane | 🚧 | Kagane `100%` | [https://kagane.moe](https://kagane.moe) |
+| [#21958](https://github.com/keiyoushi/extensions-source/issues/21958) MangaKatana java.lag | MangaKatana | ✅ | MangaKatana `100%` | [https://mangakatana.com](https://mangakatana.com) |
+| [#21957](https://github.com/keiyoushi/extensions-source/issues/21957) MyReadingManga: Genre list not populated | MyReadingManga | ⚠️ | MyReadingManga `100%` | [https://myreadingmanga.info](https://myreadingmanga.info) |
+| [#21956](https://github.com/keiyoushi/extensions-source/issues/21956) Catharsis World: reader and WebView doesn't work | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
+| [#21955](https://github.com/keiyoushi/extensions-source/issues/21955) MyReadingManga: advertisment is not filtered out | MyReadingManga | ⚠️ | MyReadingManga `100%` | [https://myreadingmanga.info](https://myreadingmanga.info) |
+| [#21954](https://github.com/keiyoushi/extensions-source/issues/21954) Error al abrir capitulo y webview en Aedex scan | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
+| [#21951](https://github.com/keiyoushi/extensions-source/issues/21951) Mangas No Sekai titles in browser | Mangas No Sekai | 🚧 | Mangas No Sekai `100%` | [https://mangasnosekai.com](https://mangasnosekai.com) |
+| [#21950](https://github.com/keiyoushi/extensions-source/issues/21950) Mangas No Sekai titles in library | Mangas No Sekai | 🚧 | Mangas No Sekai `100%` | [https://mangasnosekai.com](https://mangasnosekai.com) |
+| [#21949](https://github.com/keiyoushi/extensions-source/issues/21949) Jeaz Scans broken after update | Jeaz Scans | ✅ | Jeaz Scans `100%` | [https://lectorhub.j5z.xyz](https://lectorhub.j5z.xyz) |
+| [#21948](https://github.com/keiyoushi/extensions-source/issues/21948) Rncalation no page found and chapters disapear | Rncalation | ✅ | Rncalation `100%` | [https://rncalation.online](https://rncalation.online) |
+| [#21947](https://github.com/keiyoushi/extensions-source/issues/21947) SchaleNetwork/Koharu.to domain change to Koakuma | SchaleNetwork | ✅ | SchaleNetwork `100%` | [https://niyaniya.moe](https://niyaniya.moe) |
+| [#21944](https://github.com/keiyoushi/extensions-source/issues/21944) Magus Manga HTTP 404 Issue | Magus Manga | ✅ | Magus Manga `100%` | [https://magustoon.org](https://magustoon.org) |
+| [#21939](https://github.com/keiyoushi/extensions-source/issues/21939) Piescans error | Piescans | ✅ | Piescans `100%` | [https://piescans.com](https://piescans.com) |
+| [#21938](https://github.com/keiyoushi/extensions-source/issues/21938) Hayalistic error | Hayalistic | ✅ | Hayalistic `100%` | [https://hayalistic.online](https://hayalistic.online) |
 | [#21931](https://github.com/keiyoushi/extensions-source/issues/21931) Kumanga: No page list error | Kumanga | ✅ | Kumanga `100%` | [https://www.kumanga.com](https://www.kumanga.com) |
 | [#21930](https://github.com/keiyoushi/extensions-source/issues/21930) LumosKomik (ID): URL changed | LumosKomik | ✅ | LumosKomik `100%` | [https://03.lumosgg.com](https://03.lumosgg.com) |
 | [#21929](https://github.com/keiyoushi/extensions-source/issues/21929) CosmicScans(ID): fail to load chapters | CosmicScans | ✅ | CosmicScans `100%` | [https://04.cosmicscans.to](https://04.cosmicscans.to) |
@@ -37,12 +51,14 @@ Count: 22
 ## Single match
 
 
-Count: 2
+Count: 4
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21942](https://github.com/keiyoushi/extensions-source/issues/21942) Mangapill issue | Mangapill issue | ✅ | MangaPill `100%` | [https://mangapill.com](https://mangapill.com) |
+| [#21937](https://github.com/keiyoushi/extensions-source/issues/21937) Okutoon | Okutoon | 🚧 | OkuToon `100%` | [https://okutoon.net](https://okutoon.net) |
 | [#21933](https://github.com/keiyoushi/extensions-source/issues/21933) Pixivコミック can't read chapters | eu.kanade.tachiyomi.extension.ja.pixivcomic | ✅ | Pixivコミック `title 100%` | [https://comic.pixiv.net](https://comic.pixiv.net) |
-| [#21928](https://github.com/keiyoushi/extensions-source/issues/21928) Library highlight/border thing on mangak.io doesn't have the border on things I know should have it probably from the update | Mangak.io | ✅ | MangaK `100%` | [https://mangak.io](https://mangak.io) |
+| [#21928](https://github.com/keiyoushi/extensions-source/issues/21928) Previously added MangaK entires not recognized as in my library after update | Mangak.io | ✅ | MangaK `100%` | [https://mangak.io](https://mangak.io) |
 
 ## Multiple matches
 
@@ -63,7 +79,8 @@ Count: 4
 ## No match
 
 
-Count: 0
+Count: 1
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#21960](https://github.com/keiyoushi/extensions-source/issues/21960) Manga lek | Manga lek | | | |
