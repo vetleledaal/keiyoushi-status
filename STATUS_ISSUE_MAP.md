@@ -1,7 +1,7 @@
 # Bug Issue → Extension Map
 
-Matched: 22 of 22 open bug issues\
-Timestamp: `2026-12-15T23:13:26+00:00`
+Matched: 20 of 20 open bug issues\
+Timestamp: `2026-12-16T10:30:29+00:00`
 
 
 ## Exact match
@@ -11,7 +11,7 @@ Count: 18
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22038](https://github.com/keiyoushi/extensions-source/issues/22038) Manta: Login redirect broken, in result chapters appear as locked when they are not | Manta | ✅ | Manta `100%` | [https://manta.net/en](https://manta.net/en) |
+| [#22069](https://github.com/keiyoushi/extensions-source/issues/22069) Temple Scan not loading on app | Temple Scan | 🔀 | Temple Scan `100%` | [https://templetoons.com](https://templetoons.com) |
 | [#21956](https://github.com/keiyoushi/extensions-source/issues/21956) Catharsis World: reader and WebView doesn't work | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
 | [#21931](https://github.com/keiyoushi/extensions-source/issues/21931) Kumanga: No page list error | Kumanga | ✅ | Kumanga `100%` | [https://www.kumanga.com](https://www.kumanga.com) |
 | [#21840](https://github.com/keiyoushi/extensions-source/issues/21840) [Lunar Manga] 1.6.16 shows "Read at LunarAnime.ru" decoy images instead of chapter pages (no error) | Lunar Manga | ✅ | Lunar Manga `100%` | [https://lunarx.cz](https://lunarx.cz) |
@@ -33,12 +33,10 @@ Count: 18
 ## Single match
 
 
-Count: 2
+Count: 0
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22058](https://github.com/keiyoushi/extensions-source/issues/22058) HattoriScans "No Page Found" | HattoriScans | 🚧 | Hattori Scans `96%` | [https://hattoriscans.com](https://hattoriscans.com) |
-| [#22003](https://github.com/keiyoushi/extensions-source/issues/22003) Procomic: Decoy Images After 3 Pages | Procomic | ✅ | ProComic `100%` | [https://procomic.pro](https://procomic.pro) |
 
 ## Multiple matches
 
