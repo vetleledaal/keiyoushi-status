@@ -1,20 +1,21 @@
 # Bug Issue → Extension Map
 
 Matched: 22 of 22 open bug issues\
-Timestamp: `2026-12-17T14:39:17+00:00`
+Timestamp: `2026-12-18T05:42:50+00:00`
 
 
 ## Exact match
 
 
-Count: 18
+Count: 19
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22101](https://github.com/keiyoushi/extensions-source/issues/22101) MG Komik no result found | MG Komik | 🔀 | MG Komik `100%` | [https://web1.mgkomik.cc](https://web1.mgkomik.cc) |
+| [#22125](https://github.com/keiyoushi/extensions-source/issues/22125) Temple Scan: HTTP error 403 | Temple Scan | ✅ | Temple Scan `100%` | [https://templecomic.com](https://templecomic.com) |
+| [#22120](https://github.com/keiyoushi/extensions-source/issues/22120) Submanhwa: Latest returns no results  | Submanhwa | 🚧 | Submanhwa `100%` | [https://submanhwa.com](https://submanhwa.com) |
 | [#22092](https://github.com/keiyoushi/extensions-source/issues/22092) [Dilar] Chapters fail to load – Timed out waiting for WebView after 30s | Dilar | ✅ | Dilar `100%` | [https://dilar.tube](https://dilar.tube) |
 | [#21956](https://github.com/keiyoushi/extensions-source/issues/21956) Catharsis World: reader and WebView doesn't work | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
-| [#21931](https://github.com/keiyoushi/extensions-source/issues/21931) Kumanga: No page list error | Kumanga | 🚧 | Kumanga `100%` | [https://www.kumanga.com](https://www.kumanga.com) |
+| [#21931](https://github.com/keiyoushi/extensions-source/issues/21931) Kumanga: No page list error | Kumanga | ✅ | Kumanga `100%` | [https://www.kumanga.com](https://www.kumanga.com) |
 | [#21840](https://github.com/keiyoushi/extensions-source/issues/21840) [Lunar Manga] 1.6.16 shows "Read at LunarAnime.ru" decoy images instead of chapter pages (no error) | Lunar Manga | ✅ | Lunar Manga `100%` | [https://lunarx.cz](https://lunarx.cz) |
 | [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: "No se encontraron los capitulos de la serie; actualiza la extension", blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
@@ -27,17 +28,16 @@ Count: 18
 | [#14354](https://github.com/keiyoushi/extensions-source/issues/14354) 巴卡漫画无法通过人机验证 | 巴卡漫画 | ⚠️ | 巴卡漫画 `100%` | [https://miwumh.com](https://miwumh.com) |
 | [#12573](https://github.com/keiyoushi/extensions-source/issues/12573) Tapas: Download Naming Scheme Changed | Tapas | ✅ | Tapas `100%` | [https://tapas.io](https://tapas.io) |
 | [#12561](https://github.com/keiyoushi/extensions-source/issues/12561) Tapas: Removed but Unlocked series don't show up in search anymore | Tapas | ✅ | Tapas `100%` | [https://tapas.io](https://tapas.io) |
-| [#9619](https://github.com/keiyoushi/extensions-source/issues/9619) TonizuToon: Some of the series were hidden. | TonizuToon | ⚠️ | TonizuToon `100%` | [https://tonizu.top](https://tonizu.top) |
+| [#9619](https://github.com/keiyoushi/extensions-source/issues/9619) TonizuToon: Some of the series were hidden. | TonizuToon | ✅ | TonizuToon `100%` | [https://tonizu.top](https://tonizu.top) |
 | [#8386](https://github.com/keiyoushi/extensions-source/issues/8386) Tappytoon: Unable to view chapters unlocked in WebView | Tappytoon | ✅ | Tappytoon `100%` | [https://www.tappytoon.com/de](https://www.tappytoon.com/de) |
 
 ## Single match
 
 
-Count: 1
+Count: 0
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22104](https://github.com/keiyoushi/extensions-source/issues/22104) Mangafire: HTTP 404 Error | Mangafire | ✅ | MangaFire `100%` | [https://mangafire.to](https://mangafire.to) |
 
 ## Multiple matches
 
