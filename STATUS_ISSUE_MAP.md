@@ -1,18 +1,25 @@
 # Bug Issue → Extension Map
 
-Matched: 22 of 22 open bug issues\
-Timestamp: `2026-12-18T05:42:50+00:00`
+Matched: 30 of 31 open bug issues\
+Timestamp: `2026-12-19T09:35:18+00:00`
 
 
 ## Exact match
 
 
-Count: 19
+Count: 26
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22150](https://github.com/keiyoushi/extensions-source/issues/22150) Azora (Arabic): HTTP error 401 when opening/loading content | Azora | ✅ | Azora `100%` | [https://azorafly.com](https://azorafly.com) |
+| [#22149](https://github.com/keiyoushi/extensions-source/issues/22149) Ainz Scans ID - DNS resolution error | Ainz Scans ID | ❌ | Ainz Scans ID `100%` | [https://v3.ainzscans01.com](https://v3.ainzscans01.com) |
+| [#22147](https://github.com/keiyoushi/extensions-source/issues/22147) CosmicScans: Unable to open chapter | CosmicScans | ✅ | CosmicScans `100%` | [https://04.cosmicscans.to](https://04.cosmicscans.to) |
+| [#22142](https://github.com/keiyoushi/extensions-source/issues/22142) Nyx Scans: HTTP error 401/403 | Nyx Scans | ✅ | Nyx Scans `100%` | [https://nyxscans.com](https://nyxscans.com) |
+| [#22140](https://github.com/keiyoushi/extensions-source/issues/22140) [Bug] MangoLibreria (es): 0 chapters and missing metadata despite WebView loading lectorfenix.com | MangoLibreria | ✅ | MangoLibreria `url` | [https://lectorfenix.com](https://lectorfenix.com) |
+| [#22131](https://github.com/keiyoushi/extensions-source/issues/22131) VyvyManga: no results found | VyvyManga | ✅ | VyvyManga `100%` | [https://mangavyvy.com](https://mangavyvy.com) |
+| [#22129](https://github.com/keiyoushi/extensions-source/issues/22129) RawNaver: site rebranded to KissRaw with a new theme, chapter pages return no images | RawNaver | 🔀 | RawNaver `url` | [https://rawnaver.com](https://rawnaver.com) |
+| [#22126](https://github.com/keiyoushi/extensions-source/issues/22126) MangaBlackCat: Gravatar avatar from comments is parsed as a chapter page and breaks downloads | MangaBlackCat | ✅ | MangaBlackCat `url` | [https://mangablackcat.com](https://mangablackcat.com) |
 | [#22125](https://github.com/keiyoushi/extensions-source/issues/22125) Temple Scan: HTTP error 403 | Temple Scan | ✅ | Temple Scan `100%` | [https://templecomic.com](https://templecomic.com) |
-| [#22120](https://github.com/keiyoushi/extensions-source/issues/22120) Submanhwa: Latest returns no results  | Submanhwa | 🚧 | Submanhwa `100%` | [https://submanhwa.com](https://submanhwa.com) |
 | [#22092](https://github.com/keiyoushi/extensions-source/issues/22092) [Dilar] Chapters fail to load – Timed out waiting for WebView after 30s | Dilar | ✅ | Dilar `100%` | [https://dilar.tube](https://dilar.tube) |
 | [#21956](https://github.com/keiyoushi/extensions-source/issues/21956) Catharsis World: reader and WebView doesn't work | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
 | [#21931](https://github.com/keiyoushi/extensions-source/issues/21931) Kumanga: No page list error | Kumanga | ✅ | Kumanga `100%` | [https://www.kumanga.com](https://www.kumanga.com) |
@@ -34,10 +41,11 @@ Count: 19
 ## Single match
 
 
-Count: 0
+Count: 1
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22127](https://github.com/keiyoushi/extensions-source/issues/22127) BookwalkerJP: Unable to view or download purchased books after logging in and clearing cache | Bookwalker Japan | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 
 ## Multiple matches
 
@@ -56,7 +64,8 @@ Count: 3
 ## No match
 
 
-Count: 0
+Count: 1
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22132](https://github.com/keiyoushi/extensions-source/issues/22132) Codearcmanga: series covers not loading | Codearcmanga | | | |
