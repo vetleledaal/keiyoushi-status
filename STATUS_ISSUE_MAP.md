@@ -1,7 +1,7 @@
 # Bug Issue → Extension Map
 
-Matched: 22 of 23 open bug issues\
-Timestamp: `2026-12-21T16:00:27+00:00`
+Matched: 23 of 24 open bug issues\
+Timestamp: `2026-12-22T10:20:28+00:00`
 
 
 ## Exact match
@@ -11,11 +11,11 @@ Count: 18
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22233](https://github.com/keiyoushi/extensions-source/issues/22233) Allmanga/mkissa.to Connection timeout in web view before captcha verification | AllManga | ✅ | AllManga `100%` | [https://mkissa.to](https://mkissa.to) |
 | [#22189](https://github.com/keiyoushi/extensions-source/issues/22189) Nyx Scans Showing "no pages found" | Nyx Scans | ✅ | Nyx Scans `100%` | [https://nyxscans.com](https://nyxscans.com) |
 | [#22181](https://github.com/keiyoushi/extensions-source/issues/22181) JuraTempest URL Change | JuraTempest | ✅ | JuraTempest `100%` | [https://juratempe.st](https://juratempe.st) |
 | [#22125](https://github.com/keiyoushi/extensions-source/issues/22125) Temple Scan: HTTP error 403 | Temple Scan | ✅ | Temple Scan `100%` | [https://templecomic.com](https://templecomic.com) |
 | [#21956](https://github.com/keiyoushi/extensions-source/issues/21956) Catharsis World: reader and WebView doesn't work | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
-| [#21931](https://github.com/keiyoushi/extensions-source/issues/21931) Kumanga: No page list error | Kumanga | ✅ | Kumanga `100%` | [https://www.kumanga.com](https://www.kumanga.com) |
 | [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: "No se encontraron los capitulos de la serie; actualiza la extension", blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
 | [#21233](https://github.com/keiyoushi/extensions-source/issues/21233) Cerise Scan: `HTTP 404` error with chapters | Cerise Scan | ✅ | Cerise Scan `100%` | [https://loverstoon.net](https://loverstoon.net) |
@@ -33,11 +33,12 @@ Count: 18
 ## Single match
 
 
-Count: 2
+Count: 3
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22210](https://github.com/keiyoushi/extensions-source/issues/22210) ToonLivre: Field 'pages' is required when opening any chapter | ToonLivre [versão, ex: 1.6.2] | ❌ | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
+| [#22235](https://github.com/keiyoushi/extensions-source/issues/22235) Cbhentai: Unexpected JSON token at offset O | Cbhentai | 🚧 | CBHentai `100%` | [https://2tencb.pro](https://2tencb.pro) |
+| [#22210](https://github.com/keiyoushi/extensions-source/issues/22210) ToonLivre: Field 'pages' is required when opening any chapter | ToonLivre [versão: 1.6.67] | ❌ | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
 | [#22127](https://github.com/keiyoushi/extensions-source/issues/22127) BookwalkerJP: Unable to view or download purchased books after logging in and clearing cache | Bookwalker Japan | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 
 ## Multiple matches
