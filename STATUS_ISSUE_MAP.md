@@ -1,16 +1,20 @@
 # Bug Issue → Extension Map
 
-Matched: 23 of 24 open bug issues\
-Timestamp: `2026-12-22T10:20:28+00:00`
+Matched: 31 of 31 open bug issues\
+Timestamp: `2026-12-23T03:55:03+00:00`
 
 
 ## Exact match
 
 
-Count: 18
+Count: 22
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22268](https://github.com/keiyoushi/extensions-source/issues/22268) MangaTaro: Missing Portuguese (pt-br) language option | MangaTaro | ✅ | MangaTaro `100%` | [https://mangataro.org](https://mangataro.org) |
+| [#22256](https://github.com/keiyoushi/extensions-source/issues/22256) Erorr log holotoon | Holotoon | ✅ | Holotoon `100%` | [https://holodek.run](https://holodek.run) |
+| [#22250](https://github.com/keiyoushi/extensions-source/issues/22250) Manga-Lc redirected entries | Manga-Lc | ✅ | Manga-Lc `url` | [https://manga-lc.net](https://manga-lc.net) |
+| [#22244](https://github.com/keiyoushi/extensions-source/issues/22244) Blitz toons "Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference" | Blitz Toons | ✅ | Blitz Toons `100%` | [https://blitztoons.com](https://blitztoons.com) |
 | [#22233](https://github.com/keiyoushi/extensions-source/issues/22233) Allmanga/mkissa.to Connection timeout in web view before captcha verification | AllManga | ✅ | AllManga `100%` | [https://mkissa.to](https://mkissa.to) |
 | [#22189](https://github.com/keiyoushi/extensions-source/issues/22189) Nyx Scans Showing "no pages found" | Nyx Scans | ✅ | Nyx Scans `100%` | [https://nyxscans.com](https://nyxscans.com) |
 | [#22181](https://github.com/keiyoushi/extensions-source/issues/22181) JuraTempest URL Change | JuraTempest | ✅ | JuraTempest `100%` | [https://juratempe.st](https://juratempe.st) |
@@ -33,12 +37,16 @@ Count: 18
 ## Single match
 
 
-Count: 3
+Count: 7
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22277](https://github.com/keiyoushi/extensions-source/issues/22277) LMTOS Not Working at all | Lmtos Extension version: | 🔀 | Lmtos `100%` | [https://lmtos.net](https://lmtos.net) |
+| [#22266](https://github.com/keiyoushi/extensions-source/issues/22266) Comick: Missing pt-br/pt-pt options and Spanish chapters not showing | Comick | ✅ | Comick (Unoriginal) `100%` | [https://comick.art](https://comick.art) |
+| [#22257](https://github.com/keiyoushi/extensions-source/issues/22257) Ikigai: Not loading all pages in the reader | Ikigai | ❌ | Ikigai Mangas `100%` | [https://visorikigai.gettocaboca.com](https://visorikigai.gettocaboca.com) |
+| [#22254](https://github.com/keiyoushi/extensions-source/issues/22254) Luvyaa: No Pages Found | Luvya | 🚧 | Luvyaa `100%` | [https://v6.luvyaa.co](https://v6.luvyaa.co) |
 | [#22235](https://github.com/keiyoushi/extensions-source/issues/22235) Cbhentai: Unexpected JSON token at offset O | Cbhentai | 🚧 | CBHentai `100%` | [https://2tencb.pro](https://2tencb.pro) |
-| [#22210](https://github.com/keiyoushi/extensions-source/issues/22210) ToonLivre: Field 'pages' is required when opening any chapter | ToonLivre [versão: 1.6.67] | ❌ | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
+| [#22210](https://github.com/keiyoushi/extensions-source/issues/22210) ToonLivre: Field 'pages' is required when opening any chapter | ToonLivre [versão: 1.6.67] | 🛑 | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
 | [#22127](https://github.com/keiyoushi/extensions-source/issues/22127) BookwalkerJP: Unable to view or download purchased books after logging in and clearing cache | Bookwalker Japan | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 
 ## Multiple matches
@@ -56,8 +64,7 @@ Count: 2
 ## No match
 
 
-Count: 1
+Count: 0
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22165](https://github.com/keiyoushi/extensions-source/issues/22165) MangaCrab no se encontró la API | MangaCrab no se encontró la API | | | |
