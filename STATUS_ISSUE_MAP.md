@@ -1,24 +1,20 @@
 # Bug Issue → Extension Map
 
-Matched: 31 of 31 open bug issues\
-Timestamp: `2026-12-23T03:55:03+00:00`
+Matched: 25 of 25 open bug issues\
+Timestamp: `2026-12-24T15:08:54+00:00`
 
 
 ## Exact match
 
 
-Count: 22
+Count: 18
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22268](https://github.com/keiyoushi/extensions-source/issues/22268) MangaTaro: Missing Portuguese (pt-br) language option | MangaTaro | ✅ | MangaTaro `100%` | [https://mangataro.org](https://mangataro.org) |
-| [#22256](https://github.com/keiyoushi/extensions-source/issues/22256) Erorr log holotoon | Holotoon | ✅ | Holotoon `100%` | [https://holodek.run](https://holodek.run) |
+| [#22301](https://github.com/keiyoushi/extensions-source/issues/22301) Athrea Scans: Search and filters not working (returns recommended/popular list) | Athrea Scans | ✅ | Athrea Scans `100%` | [https://athreascans.com](https://athreascans.com) |
+| [#22293](https://github.com/keiyoushi/extensions-source/issues/22293) ToonLivre: Field 'firstHandle' is required when opening a chapter | ToonLivre | 🛑 | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
+| [#22278](https://github.com/keiyoushi/extensions-source/issues/22278) NexusScanlation : Invalid P-256 raw public key | NexusScanlation | ✅ | NexusScanlation `100%` | [https://nexusscanlation.com](https://nexusscanlation.com) |
 | [#22250](https://github.com/keiyoushi/extensions-source/issues/22250) Manga-Lc redirected entries | Manga-Lc | ✅ | Manga-Lc `url` | [https://manga-lc.net](https://manga-lc.net) |
-| [#22244](https://github.com/keiyoushi/extensions-source/issues/22244) Blitz toons "Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference" | Blitz Toons | ✅ | Blitz Toons `100%` | [https://blitztoons.com](https://blitztoons.com) |
-| [#22233](https://github.com/keiyoushi/extensions-source/issues/22233) Allmanga/mkissa.to Connection timeout in web view before captcha verification | AllManga | ✅ | AllManga `100%` | [https://mkissa.to](https://mkissa.to) |
-| [#22189](https://github.com/keiyoushi/extensions-source/issues/22189) Nyx Scans Showing "no pages found" | Nyx Scans | ✅ | Nyx Scans `100%` | [https://nyxscans.com](https://nyxscans.com) |
-| [#22181](https://github.com/keiyoushi/extensions-source/issues/22181) JuraTempest URL Change | JuraTempest | ✅ | JuraTempest `100%` | [https://juratempe.st](https://juratempe.st) |
-| [#22125](https://github.com/keiyoushi/extensions-source/issues/22125) Temple Scan: HTTP error 403 | Temple Scan | ✅ | Temple Scan `100%` | [https://templecomic.com](https://templecomic.com) |
 | [#21956](https://github.com/keiyoushi/extensions-source/issues/21956) Catharsis World: reader and WebView doesn't work | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
 | [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: "No se encontraron los capitulos de la serie; actualiza la extension", blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
@@ -37,25 +33,27 @@ Count: 22
 ## Single match
 
 
-Count: 7
+Count: 2
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22277](https://github.com/keiyoushi/extensions-source/issues/22277) LMTOS Not Working at all | Lmtos Extension version: | 🔀 | Lmtos `100%` | [https://lmtos.net](https://lmtos.net) |
-| [#22266](https://github.com/keiyoushi/extensions-source/issues/22266) Comick: Missing pt-br/pt-pt options and Spanish chapters not showing | Comick | ✅ | Comick (Unoriginal) `100%` | [https://comick.art](https://comick.art) |
-| [#22257](https://github.com/keiyoushi/extensions-source/issues/22257) Ikigai: Not loading all pages in the reader | Ikigai | ❌ | Ikigai Mangas `100%` | [https://visorikigai.gettocaboca.com](https://visorikigai.gettocaboca.com) |
-| [#22254](https://github.com/keiyoushi/extensions-source/issues/22254) Luvyaa: No Pages Found | Luvya | 🚧 | Luvyaa `100%` | [https://v6.luvyaa.co](https://v6.luvyaa.co) |
-| [#22235](https://github.com/keiyoushi/extensions-source/issues/22235) Cbhentai: Unexpected JSON token at offset O | Cbhentai | 🚧 | CBHentai `100%` | [https://2tencb.pro](https://2tencb.pro) |
-| [#22210](https://github.com/keiyoushi/extensions-source/issues/22210) ToonLivre: Field 'pages' is required when opening any chapter | ToonLivre [versão: 1.6.67] | 🛑 | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
+| [#22285](https://github.com/keiyoushi/extensions-source/issues/22285) Some Hiveworks comics do not appear in search results | Hiveworks | ✅ | Hiveworks Comics `url` | [https://hiveworkscomics.com](https://hiveworkscomics.com) |
 | [#22127](https://github.com/keiyoushi/extensions-source/issues/22127) BookwalkerJP: Unable to view or download purchased books after logging in and clearing cache | Bookwalker Japan | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 
 ## Multiple matches
 
 
-Count: 2
+Count: 5
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22350](https://github.com/keiyoushi/extensions-source/issues/22350) KomikIndoID: Returns "No results found" after website layout redesign | KomikIndoID 1.6,5 | ✅ | KomikIndoID `url` | [https://komikindo.sh](https://komikindo.sh) |
+| ↳ [#22350] |  | 🔀 | Komikindo `90%` | [https://komikindo.click](https://komikindo.click) |
+| [#22349](https://github.com/keiyoushi/extensions-source/issues/22349) Komiku: Only loads first 56 chapters (missing paginated chapters) | Komiku | 🛑 | Komiku `url` | [https://komiku.org](https://komiku.org) |
+| ↳ [#22349] |  | ✅ | Komiku.com `100%` | [https://01.komiku.asia](https://01.komiku.asia) |
+| ↳ [#22349] |  | ✅ | Komikmu `92%` | [https://komikmu.top](https://komikmu.top) |
+| [#22286](https://github.com/keiyoushi/extensions-source/issues/22286) Manga-TR (TR): Chapter lists fail to load in Mihon | Manga-TR | ⚠️ | Manga-TR `url` | [https://manga-tr.com](https://manga-tr.com) |
+| ↳ [#22286] |  | ✅ | NTR-Manga `94%` | [https://www.ntr-manga.net](https://www.ntr-manga.net) |
 | [#18672](https://github.com/keiyoushi/extensions-source/issues/18672) Rimu Scans: `Failed to initialize decoder`/chapter pages doesn't load with Premium chapters | 1.4.35 rimu scan | 🛑 | Rimu Scans `title 100%` | [https://rimucomics.com](https://rimucomics.com) |
 | ↳ [#18672] |  | ❌ | Grim Scans `title 90%` | [https://grimscans.com](https://grimscans.com) |
 | [#13566](https://github.com/keiyoushi/extensions-source/issues/13566) GigaViewer theme sources not showing downloads | Comic Days 1.4.9, Sunday Web Every | ✅ | Comic Days `100%` | [https://comic-days.com](https://comic-days.com) |
