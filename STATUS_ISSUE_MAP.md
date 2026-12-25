@@ -1,16 +1,18 @@
 # Bug Issue → Extension Map
 
-Matched: 25 of 25 open bug issues\
-Timestamp: `2026-12-24T15:08:54+00:00`
+Matched: 26 of 26 open bug issues\
+Timestamp: `2026-12-25T06:37:01+00:00`
 
 
 ## Exact match
 
 
-Count: 18
+Count: 20
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22361](https://github.com/keiyoushi/extensions-source/issues/22361) AllPornComic: INullPointerException | AllPornComic | ✅ | AllPornComic `100%` | [https://allporncomic.com](https://allporncomic.com) |
+| [#22352](https://github.com/keiyoushi/extensions-source/issues/22352) manhwaZ: No Results Found in Latest & Popular | ManhwaZ | ✅ | ManhwaZ `100%` | [https://manhwaz.cc](https://manhwaz.cc) |
 | [#22301](https://github.com/keiyoushi/extensions-source/issues/22301) Athrea Scans: Search and filters not working (returns recommended/popular list) | Athrea Scans | ✅ | Athrea Scans `100%` | [https://athreascans.com](https://athreascans.com) |
 | [#22293](https://github.com/keiyoushi/extensions-source/issues/22293) ToonLivre: Field 'firstHandle' is required when opening a chapter | ToonLivre | 🛑 | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
 | [#22278](https://github.com/keiyoushi/extensions-source/issues/22278) NexusScanlation : Invalid P-256 raw public key | NexusScanlation | ✅ | NexusScanlation `100%` | [https://nexusscanlation.com](https://nexusscanlation.com) |
@@ -43,15 +45,12 @@ Count: 2
 ## Multiple matches
 
 
-Count: 5
+Count: 4
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
 | [#22350](https://github.com/keiyoushi/extensions-source/issues/22350) KomikIndoID: Returns "No results found" after website layout redesign | KomikIndoID 1.6,5 | ✅ | KomikIndoID `url` | [https://komikindo.sh](https://komikindo.sh) |
 | ↳ [#22350] |  | 🔀 | Komikindo `90%` | [https://komikindo.click](https://komikindo.click) |
-| [#22349](https://github.com/keiyoushi/extensions-source/issues/22349) Komiku: Only loads first 56 chapters (missing paginated chapters) | Komiku | 🛑 | Komiku `url` | [https://komiku.org](https://komiku.org) |
-| ↳ [#22349] |  | ✅ | Komiku.com `100%` | [https://01.komiku.asia](https://01.komiku.asia) |
-| ↳ [#22349] |  | ✅ | Komikmu `92%` | [https://komikmu.top](https://komikmu.top) |
 | [#22286](https://github.com/keiyoushi/extensions-source/issues/22286) Manga-TR (TR): Chapter lists fail to load in Mihon | Manga-TR | ⚠️ | Manga-TR `url` | [https://manga-tr.com](https://manga-tr.com) |
 | ↳ [#22286] |  | ✅ | NTR-Manga `94%` | [https://www.ntr-manga.net](https://www.ntr-manga.net) |
 | [#18672](https://github.com/keiyoushi/extensions-source/issues/18672) Rimu Scans: `Failed to initialize decoder`/chapter pages doesn't load with Premium chapters | 1.4.35 rimu scan | 🛑 | Rimu Scans `title 100%` | [https://rimucomics.com](https://rimucomics.com) |
