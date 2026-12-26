@@ -1,1416 +1,1465 @@
 # Site Status Report
 
-Count: 1967\
-Timestamp: `2026-12-25T06:36:59+00:00`\
-User-Agent: `Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0`
+Count: 2005\
+Timestamp: `2026-12-26T10:32:23+00:00`\
+User-Agent: `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0`
 
 ## OK
 
-Count: 1424
+Count: 1473
 
 | Status   | Name                                              | URL                                          | Time   | Info   |
 |----------|---------------------------------------------------|----------------------------------------------|--------|--------|
-| ✅        | 108Read                                           | https://www.108read.com                      | 0.709s |        |
-| ✅        | 11toon                                            | https://www.11toon.com                       | 14s    |        |
-| ✅        | 1668Manga                                         | https://1668manga.com                        | 2.023s |        |
-| ✅        | 177漫畫                                             | https://www.177pica.com                      | 2.083s |        |
-| ✅        | 18 Porn Comic                                     | https://18porncomic.com                      | 1.049s |        |
-| ✅        | 1Manga.co                                         | https://1manga.co                            | 1.413s |        |
-| ✅        | 3Hentai                                           | https://3hentai.net                          | 3.266s |        |
-| ✅        | 4KHD                                              | https://www.4khd.com                         | 0.663s |        |
-| ✅        | 4PornComic                                        | https://4porncomic.com                       | 1.407s |        |
-| ✅        | 8Muses                                            | https://comics.8muses.com                    | 0.648s |        |
-| ✅        | 8Muses (unoriginal)                               | https://8muses.xxx                           | 1.091s |        |
-| ✅        | 90漫画网                                             | https://www.90mh.cc                          | 0.446s |        |
-| ✅        | 92漫画                                              | http://www.92mh.com                          | 0.474s |        |
-| ✅        | ACGN                                              | https://comic.acgn.cc                        | 0.899s |        |
-| ✅        | AchyManga                                         | https://achymanga.online                     | 1.201s |        |
-| ✅        | AComics                                           | https://acomics.ru                           | 1.404s |        |
-| ✅        | AeroToon                                          | https://aerotoon.vercel.app                  | 3.684s |        |
-| ✅        | Aethon Webcomics                                  | https://aethonwebcomics.com                  | 0.777s |        |
-| ✅        | AfterToon                                         | https://aftertoon.com                        | 1.373s |        |
-| ✅        | Ahri Gallery                                      | https://ahri-gallery.com                     | 1.769s |        |
-| ✅        | Ainz Scans                                        | https://v1.ainzscans.uk                      | 1.294s |        |
-| ✅        | Airibox                                           | https://airibox.top                          | 2.152s |        |
-| ✅        | Akaito Mangás                                     | https://akaitomangas.com                     | 0.509s |        |
-| ✅        | AKAYA                                             | https://akaya.io                             | 4.042s |        |
-| ✅        | Akaza Scans                                       | https://akazascans.org                       | 0.848s |        |
-| ✅        | AllHentai                                         | https://20.allhen.online                     | 3.631s |        |
-| ✅        | AllManga                                          | https://mkissa.to                            | 0.853s |        |
-| ✅        | AllPornComic                                      | https://allporncomic.com                     | 0.809s |        |
-| ✅        | AllPornComic.io                                   | https://allporncomic.io                      | 1.050s |        |
-| ✅        | AllPornComics.co                                  | https://allporncomics.co                     | 0.468s |        |
-| ✅        | Amanga Planet                                     | https://www.amangaplanet.com.tr              | 2.339s |        |
-| ✅        | Ameba Manga                                       | https://dokusho-ojikan.jp                    | 2.749s |        |
-| ✅        | Anikiga                                           | https://anikiga.com                          | 1.661s |        |
-| ✅        | Anime GDR Club                                    | http://www.agcscanlation.it                  | 0.698s |        |
-| ✅        | AnimeBbg                                          | https://animebbg.net                         | 0.607s |        |
-| ✅        | AnimeSama                                         | https://anime-sama.tv                        | 1.811s |        |
-| ✅        | AnimeShinigami                                    | https://www.animeshinigami.com               | 1.140s |        |
-| ✅        | AnimeXNovel                                       | https://www.animexnovel.com                  | 1.385s |        |
-| ✅        | Animy                                             | https://animy.net                            | 0.797s |        |
-| ✅        | Anyone Manga                                      | https://anyonemanga.com                      | 1.282s |        |
-| ✅        | AnzManga                                          | https://www.anzmanga25.com                   | 0.625s |        |
-| ✅        | AP Comics                                         | https://apcomics.org                         | 1.282s |        |
-| ✅        | ApollComics                                       | https://apollcomics.es                       | 1.188s |        |
-| ✅        | Aqua Manga                                        | https://aquamanga.io                         | 1.489s |        |
-| ✅        | Aquellos Que Traducen Scan                        | https://aquellosquetraducen.com              | 2.153s |        |
-| ✅        | ArabManhwa                                        | https://arabmanhwa.com                       | 6.613s |        |
-| ✅        | Arabtaku                                          | https://arabtaku.com                         | 7.307s |        |
-| ✅        | AralosBD                                          | https://aralosbd.fr                          | 3.974s |        |
-| ✅        | ArazNovel                                         | https://manga.araznovel.com                  | 1.181s |        |
-| ✅        | ArbxComix                                         | https://arbxcomix.com                        | 8.869s |        |
-| ✅        | Arc-Relight                                       | https://arc-relight.com                      | 0.371s |        |
-| ✅        | Area Komik                                        | https://areakomik.com                        | 1.346s |        |
-| ✅        | Arena Scans                                       | https://arenascan.com                        | 1.353s |        |
-| ✅        | Argos Comics                                      | https://aniargos.com                         | 1.177s |        |
-| ✅        | Argos Scan                                        | https://argoscomics.online                   | 0.627s |        |
-| ✅        | AriaToon                                          | https://ariatoon.com                         | 1.859s |        |
-| ✅        | Arknights Comics                                  | https://arknights.global                     | 3.190s |        |
-| ✅        | Art Lapsa                                         | https://artlapsa.com                         | 1.217s |        |
-| ✅        | Arthur Scan                                       | https://arthurscan.xyz                       | 2.472s |        |
-| ✅        | Arven Scans                                       | https://arventoons.com                       | 1.466s |        |
-| ✅        | Asia Lotus                                        | https://asialotuss.com                       | 3.955s |        |
-| ✅        | AsmHentai                                         | https://asmhentai.com                        | 0.589s |        |
-| ✅        | Asmodeus Scans                                    | https://asmotoon.com                         | 0.943s |        |
-| ✅        | Assorted Scans                                    | https://assortedscans.com                    | 0.615s |        |
-| ✅        | Aster Scans                                       | https://asterscans.com                       | 0.860s |        |
-| ✅        | Astral Scans                                      | https://astralscans.site                     | 1.399s |        |
-| ✅        | AstralManga                                       | https://astral-manga.fr                      | 1.422s |        |
-| ✅        | AstraManga                                        | https://astramanga.org                       | 4.193s |        |
-| ✅        | Astratoons                                        | https://astratoons.com                       | 2.001s |        |
-| ✅        | Asura Scans                                       | https://asurascans.com                       | 0.353s |        |
-| ✅        | Asuratoons (unoriginal)                           | https://www.asuratoons.info                  | 1.224s |        |
-| ✅        | Athrea Scans                                      | https://athreascans.com                      | 2.184s |        |
-| ✅        | Aurora                                            | https://comicaurora.com                      | 0.757s |        |
-| ✅        | Azora                                             | https://azorafly.com                         | 1.154s |        |
-| ✅        | Babes Rater                                       | https://babesrater.com                       | 0.601s |        |
-| ✅        | BabeSource                                        | https://babesource.com                       | 1.066s |        |
-| ✅        | BacaKomik.pics                                    | https://bacakomik.pics                       | 1.009s |        |
-| ✅        | Bacami                                            | https://v1.bacami.site                       | 1.060s |        |
-| ✅        | Baetoon                                           | https://baetoon.com                          | 0.915s |        |
-| ✅        | Bakkin                                            | https://bakkin.moe/reader/                   | 3.242s |        |
-| ✅        | Bangla Manga                                      | https://www.banglamanga.com                  | 0.220s |        |
-| ✅        | BaoBua                                            | https://baobua.net                           | 0.505s |        |
-| ✅        | Baozinho                                          | https://baozinho.com                         | 1.092s |        |
-| ✅        | Bara Manga Online                                 | https://baramangaonline.com                  | 1.898s |        |
-| ✅        | BarManga                                          | https://archiviumbar.com                     | 6.140s |        |
-| ✅        | Bbato                                             | https://bato1.co.uk                          | 1.161s |        |
-| ✅        | BDplus                                            | https://bdplus.cc                            | 0.422s |        |
-| ✅        | Black Army                                        | https://blackarmy.fr                         | 5.923s |        |
-| ✅        | Blitz Toons                                       | https://blitztoons.com                       | 1.073s |        |
-| ✅        | BookLive                                          | https://booklive.jp                          | 2.005s |        |
-| ✅        | BookWalker                                        | https://bookwalker.com                       | 0.988s |        |
-| ✅        | BookWalker Japan                                  | https://bookwalker.jp                        | 3.006s |        |
-| ✅        | BookWalker Taiwan                                 | https://www.bookwalker.com.tw                | 6.511s |        |
-| ✅        | Boruto Explorer                                   | https://leitor.borutoexplorer.com.br         | 6.963s |        |
-| ✅        | BR Yaoi                                           | https://bryaoi.com                           | 1.075s |        |
-| ✅        | Brasil Hentai                                     | https://brasilhentai.com                     | 1.238s |        |
-| ✅        | Broccoli Soup                                     | https://politeandgood.com                    | 8.640s |        |
-| ✅        | BRScans                                           | https://brscans.vercel.app                   | 2.062s |        |
-| ✅        | Bully Manga                                       | https://bully-manga.com                      | 1.817s |        |
-| ✅        | Bun Manga                                         | https://bunmanga.com                         | 2.286s |        |
-| ✅        | Buon Dua                                          | https://buondua.com                          | 0.524s |        |
-| ✅        | Buttsmithy                                        | https://incase.buttsmithy.com                | 3.376s |        |
-| ✅        | Bymichi Scan                                      | https://bymichiby.com                        | 0.552s |        |
-| ✅        | Café com Yaoi                                     | https://cafecomyaoi.com.br                   | 1.626s |        |
-| ✅        | CapibaraTraductor                                 | https://capibaratraductor.com                | 0.990s |        |
-| ✅        | CapivaraTradutor                                  | https://capivaratradutor.com                 | 1.144s |        |
-| ✅        | CapybaraTranslator                                | https://capybaratranslator.com               | 1.986s |        |
-| ✅        | Cartoon18                                         | https://www.cartoon18.com                    | 0.190s |        |
-| ✅        | CartoonPorn                                       | https://cartoonporn.to                       | 0.678s |        |
-| ✅        | Cat300                                            | https://cat-300.com                          | 1.242s |        |
-| ✅        | Catharsis World                                   | https://newcatharsis.dig-it.info             | 1.395s |        |
-| ✅        | Cathexis                                          | https://www.cathexis.world                   | 3.742s |        |
-| ✅        | Catoons                                           | https://cattoons.org                         | 1.036s |        |
-| ✅        | CCC追漫台                                            | https://www.creative-comic.tw                | 3.359s |        |
-| ✅        | Celestial Moon                                    | https://lecturacelestialmoon.site            | 1.925s |        |
-| ✅        | Cerberus Series                                   | https://legionscans.com/wp                   | 2.101s |        |
-| ✅        | CGBUM                                             | https://cgbum.com                            | 0.430s |        |
-| ✅        | ChaosTrad                                         | https://chaostrad.fr                         | 1.134s |        |
-| ✅        | Character Design References                       | https://characterdesignreferences.com        | 2.552s |        |
-| ✅        | Ciao Plus                                         | https://ciao.shogakukan.co.jp                | 7.303s |        |
-| ✅        | Cin.blue                                          | https://cin.blue                             | 0.463s |        |
-| ✅        | ClanManhwa                                        | https://www.clanmanhwa.com                   | 0.403s |        |
-| ✅        | Clone Manga                                       | https://manga.clone-army.org                 | 0.510s |        |
-| ✅        | CloudInsect                                       | https://cloudinsect.com                      | 1.069s |        |
-| ✅        | Clown Corps                                       | https://clowncorps.net                       | 3.702s |        |
-| ✅        | Cocomic                                           | https://cocomic.co                           | 1.181s |        |
-| ✅        | Code Arc Mangas                                   | https://mangas.codearctraducciones.com       | 0.591s |        |
-| ✅        | Coffee Manga (Unoriginal)                         | https://coffeemanga.net                      | 0.163s |        |
-| ✅        | Collected Curios                                  | https://www.collectedcurios.com              | 2.880s |        |
-| ✅        | Colorcito Scan                                    | https://coloresito.site                      | 1.318s |        |
-| ✅        | Colorcito Toons                                   | https://colorcitotoons.site                  | 1.108s |        |
-| ✅        | Colorized Mangas                                  | https://colorizedmangas.com                  | 0.549s |        |
-| ✅        | Comic Action                                      | https://comic-action.com                     | 3.858s |        |
-| ✅        | Comic Asura                                       | https://comicasura.net                       | 0.623s |        |
-| ✅        | Comic Boost                                       | https://comic-boost.com                      | 3.653s |        |
-| ✅        | Comic Border                                      | https://comicborder.com                      | 5.442s |        |
-| ✅        | Comic Days                                        | https://comic-days.com                       | 3.982s |        |
-| ✅        | Comic Earth Star                                  | https://comic-earthstar.com                  | 4.735s |        |
-| ✅        | Comic Festa                                       | https://comic.iowl.jp                        | 5.997s |        |
-| ✅        | Comic Fury                                        | https://comicfury.com                        | 1.696s |        |
-| ✅        | Comic Fury (No Text)                              | https://comicfury.com                        | 2.875s |        |
-| ✅        | COMIC FUZ                                         | https://comic-fuz.com                        | 2.243s |        |
-| ✅        | Comic Gardo                                       | https://comic-gardo.com                      | 8.671s |        |
-| ✅        | Comic Nettai                                      | https://www.comicnettai.com                  | 5.057s |        |
-| ✅        | Comic Ogyaaa                                      | https://comic-ogyaaa.com                     | 3.011s |        |
-| ✅        | Comic Seasons                                     | https://comic-seasons.com                    | 5.036s |        |
-| ✅        | Comic Trail                                       | https://comic-trail.com                      | 4.391s |        |
-| ✅        | Comic Y-OURs                                      | https://comic-y-ours.com                     | 4.883s |        |
-| ✅        | Comicaso                                          | https://comicaso.cc                          | 1.026s |        |
-| ✅        | Comicaso                                          | https://comicaso.co                          | 0.614s |        |
-| ✅        | Comicaso                                          | https://comicaso.one                         | 0.652s |        |
-| ✅        | ComicHubFree                                      | https://comichubfree.com                     | 2.018s |        |
-| ✅        | Comick (Unoriginal)                               | https://comick.art                           | 0.391s |        |
-| ✅        | Comick (Unoriginal)                               | https://comick.live                          | 6.488s |        |
-| ✅        | ComicLand                                         | https://comicland.org                        | 1.869s |        |
-| ✅        | Comico.moe                                        | https://comico.moe                           | 0.427s |        |
-| ✅        | Comics Tracker                                    | https://comics-tracker.net                   | 1.224s |        |
-| ✅        | Comics18                                          | https://comics18.org                         | 0.611s |        |
-| ✅        | Comikey                                           | https://comikey.com                          | 1.180s |        |
-| ✅        | Comikey Brasil                                    | https://br.comikey.com                       | 1.361s |        |
-| ✅        | Comix                                             | https://comix.li                             | 1.520s |        |
-| ✅        | Comix                                             | https://comix.st                             | 0.894s |        |
-| ✅        | Comix                                             | https://comix.ws                             | 0.557s |        |
-| ✅        | ComixTopia                                        | https://comixtopia.in.ua                     | 6.640s |        |
-| ✅        | Comizy                                            | https://comizy.io                            | 1.139s |        |
-| ✅        | Commit Strip                                      | https://www.commitstrip.com                  | 6.523s |        |
-| ✅        | Complex Bowler                                    | https://complexbowler.neocities.org          | 2.935s |        |
-| ✅        | Cookmana                                          | https://cookmana12.com                       | 0.883s |        |
-| ✅        | Coolmic                                           | https://coolmic.me                           | 4.086s |        |
-| ✅        | Coomer                                            | https://coomer.st                            | 3.171s |        |
-| ✅        | Corocoro Online                                   | https://www.corocoro.jp                      | 4.073s |        |
-| ✅        | Corona EX                                         | https://to-corona-ex.com                     | 3.904s |        |
-| ✅        | CosplayRule34                                     | https://cosplayrule34.com                    | 0.581s |        |
-| ✅        | CosplayTele                                       | https://cosplaytele.com                      | 0.603s |        |
-| ✅        | CoTruyenDay                                       | https://cotruyenday1.com                     | 4.182s |        |
-| ✅        | Coven Scan                                        | https://covendasbruxonas.com                 | 1.605s |        |
-| ✅        | Crunchyroll Manga                                 | https://www.crunchyroll.com                  | 0.383s |        |
-| ✅        | Cubari                                            | https://cubari.moe                           | 0.457s |        |
-| ✅        | Cucumber Manga                                    | https://cucumbermanga.com                    | 1.512s |        |
-| ✅        | Cutie Comics                                      | https://cutiecomics.com                      | 2.433s |        |
-| ✅        | CuuTruyen                                         | https://cuutruyen.net                        | 1.024s |        |
-| ✅        | CuuTruyen                                         | https://hetcuutruyen.net                     | 0.733s |        |
-| ✅        | CuuTruyen (unoriginal)                            | https://cuutruyen.moe                        | 1.166s |        |
-| ✅        | Cyanide & Happiness                               | https://explosm.net                          | 1.065s |        |
-| ✅        | CyComi                                            | https://cycomi.com                           | 2.009s |        |
-| ✅        | D9 Comics                                         | https://d9comics.com                         | 5.758s |        |
-| ✅        | DamCoNuong                                        | https://damconuong.cafe                      | 0.252s |        |
-| ✅        | Danke fürs Lesen                                  | https://danke.moe                            | 2.260s |        |
-| ✅        | Dark Legacy Comics                                | https://www.darklegacycomics.com             | 3.645s |        |
-| ✅        | Dark Science                                      | https://dresdencodak.com                     | 3.608s |        |
-| ✅        | Darths & Droids                                   | https://www.darthsanddroids.net              | 0.564s |        |
-| ✅        | Dashtoon                                          | https://dashtoon.com                         | 0.699s |        |
-| ✅        | Dassou Scan                                       | https://dassouscan.com                       | 4.391s |        |
-| ✅        | DB New Hope                                       | https://dbnewhope.com                        | 5.360s |        |
-| ✅        | DC Universe Infinite                              | https://www.dcuniverseinfinite.com           | 1.152s |        |
-| ✅        | Death Toll Scans                                  | https://reader.deathtollscans.net            | 2.699s |        |
-| ✅        | Decadence Scans                                   | https://reader.decadencescans.com            | 0.886s |        |
-| ✅        | DeDe                                              | https://www.dede.city                        | 3.313s |        |
-| ✅        | DesireScans                                       | https://desirescans.com                      | 6.261s |        |
-| ✅        | Despair Manga                                     | https://despair-world.com                    | 0.821s |        |
-| ✅        | Desu                                              | https://desu.uno                             | 3.437s |        |
-| ✅        | DGManga                                           | https://dgmanga.app                          | 0.994s |        |
-| ✅        | DiamondFansub                                     | https://diamondfansub.com                    | 0.983s |        |
-| ✅        | Digimon Web                                       | https://digimon.net                          | 5.965s |        |
-| ✅        | Dilar                                             | https://dilar.tube                           | 1.060s |        |
-| ✅        | Dilib                                             | https://dilib.vn                             | 6.722s |        |
-| ✅        | Diva Scans                                        | https://divascans.org                        | 0.523s |        |
-| ✅        | DLsite                                            | https://www.dlsite.com                       | 0.736s |        |
-| ✅        | DocTruyen5s                                       | https://manga.io.vn                          | 2.201s |        |
-| ✅        | Dojing.net                                        | https://dojing.net                           | 0.586s |        |
-| ✅        | DokiBL                                            | https://dokibl.com                           | 0.102s |        |
-| ✅        | DokiBL                                            | https://dokibl.com/id                        | 0.674s |        |
-| ✅        | Dongman Manhua                                    | https://www.dongmanmanhua.cn                 | 11s    |        |
-| ✅        | Doodmanga                                         | https://www.doodmanga.com                    | 0.338s |        |
-| ✅        | Doro Toons                                        | https://dorotoons.com                        | 21s    |        |
-| ✅        | DouDouDoujin                                      | https://doudoudoujin.com                     | 1.887s |        |
-| ✅        | Doujin Moon                                       | https://doujinmoon.com                       | 1.191s |        |
-| ✅        | Doujin-Lc                                         | https://doujin-lc.net                        | 0.366s |        |
-| ✅        | Doujin69                                          | https://doujin69.com                         | 0.865s |        |
-| ✅        | Doujindesu                                        | https://doujin.desu.xxx                      | 1.079s |        |
-| ✅        | DoujinHentai                                      | https://doujinhentai.net                     | 1.711s |        |
-| ✅        | Doujins                                           | https://doujins.com                          | 1.509s |        |
-| ✅        | DoujinsHell                                       | https://doujinshell.net                      | 2.220s |        |
-| ✅        | Doujinx-H                                         | https://doujinx-h.com                        | 1.001s |        |
-| ✅        | DoujinZa                                          | https://doujinza.com                         | 0.372s |        |
-| ✅        | Doujiva                                           | https://doujiva.com                          | 0.719s |        |
-| ✅        | Dragon Ball Multiverse                            | https://www.dragonball-multiverse.com        | 11s    |        |
-| ✅        | Dragon Ball Multiverse Parody                     | https://www.dragonball-multiverse.com        | 0.388s |        |
-| ✅        | DragonTranslation.org                             | https://dragontranslation.org                | 0.294s |        |
-| ✅        | Drake Scans                                       | https://drakecomic.net                       | 1.101s |        |
-| ✅        | DreamTeams Scans                                  | https://dreamteams.ink                       | 1.509s |        |
-| ✅        | Drope Scan                                        | https://beta.dropescan.com                   | 0.538s |        |
-| ✅        | Duck Scans                                        | https://duckscans.com                        | 1.395s |        |
-| ✅        | Duskoryvile                                       | https://duskoryvile.com                      | 1.375s |        |
-| ✅        | DxD Fansub                                        | https://dxdfansub.com                        | 1.101s |        |
-| ✅        | Dynasty                                           | https://manhuako.net                         | 1.466s |        |
-| ✅        | Dynasty Scans                                     | https://dynasty-scans.com                    | 2.071s |        |
-| ✅        | e621                                              | https://e621.net                             | 0.158s |        |
-| ✅        | EAHentai                                          | https://eahentai.com                         | 0.343s |        |
-| ✅        | eBookJapan                                        | https://ebookjapan.yahoo.co.jp               | 8.111s |        |
-| ✅        | Ecchi-Doujin                                      | https://ecchi-doujin.com                     | 1.515s |        |
-| ✅        | Ego Toons                                         | https://egotoons.com                         | 0.755s |        |
-| ✅        | El Goonish Shive                                  | https://www.egscomics.com                    | 3.355s |        |
-| ✅        | El Shonen Semanal                                 | https://mangas.shonensemanal.cc              | 0.739s |        |
-| ✅        | El Vosque                                         | https://elvosque.es                          | 2.865s |        |
-| ✅        | Elan School                                       | https://elan.school                          | 2.600s |        |
-| ✅        | Elf Toon                                          | https://elftoon.net                          | 1.177s |        |
-| ✅        | Elite Babes                                       | https://www.elitebabes.com                   | 0.291s |        |
-| ✅        | emaqi                                             | https://emaqi.com                            | 8.521s |        |
-| ✅        | Emperor Scan                                      | https://imperiomanhwa.com                    | 0.439s |        |
-| ✅        | Empire Webtoon                                    | https://webtoonempire-bl.com                 | 1.341s |        |
-| ✅        | EnchiladaScan                                     | https://enchiladascan.github.io/enchiladaweb | 0.682s |        |
-| ✅        | Eris Scans                                        | https://erisscans.com                        | 1.104s |        |
-| ✅        | Erofus                                            | https://www.erofus.com                       | 1.057s |        |
-| ✅        | EShadow                                           | https://shadowss.net                         | 3.266s |        |
-| ✅        | EternalMangas                                     | https://eternalmangas.org                    | 0.251s |        |
-| ✅        | Euphoria Scan                                     | https://euphoriascan.com                     | 1.862s |        |
-| ✅        | Eva Scans                                         | https://evascans.net                         | 1.165s |        |
-| ✅        | Everia.club                                       | https://everia.club                          | 0.601s |        |
-| ✅        | EveriaClub (unoriginal)                           | https://www.everiaclub.com                   | 9.037s |        |
-| ✅        | ExHentai.net.br                                   | https://exhentai.net.br                      | 0.629s |        |
-| ✅        | Existential Comics                                | https://existentialcomics.com                | 2.488s |        |
-| ✅        | Extra Fabulous Comics                             | https://www.extrafabulouscomics.com          | 0.652s |        |
-| ✅        | EZmanga                                           | https://ezmanga.org                          | 0.517s |        |
-| ✅        | FaichiSubs                                        | https://faichisubs.com                       | 1.316s |        |
-| ✅        | Falco Scan                                        | https://falcoscan.net                        | 1.565s |        |
-| ✅        | Fanon                                             | https://www.fanon.co                         | 3.010s |        |
-| ✅        | Fansubs.cat                                       | https://manga.fansubs.cat                    | 5.036s |        |
-| ✅        | FapManga                                          | https://fapmanga.com                         | 0.644s |        |
-| ✅        | Fastest Manga                                     | https://www.fastestmanga.com/ar              | 1.068s |        |
-| ✅        | Fastest Manga                                     | https://www.fastestmanga.com/en              | 1.393s |        |
-| ✅        | Fastest Manga                                     | https://www.fastestmanga.com/tr              | 1.072s |        |
-| ✅        | Faust                                             | https://faust-web.com                        | 1.077s |        |
-| ✅        | Feel Web                                          | https://feelweb.jp                           | 2.730s |        |
-| ✅        | Femjoy Hunter                                     | https://www.femjoyhunter.com                 | 0.277s |        |
-| ✅        | Fenix Project                                     | https://fenixproject.website                 | 4.691s |        |
-| ✅        | Fin Manga                                         | https://www.fin-manga.com                    | 0.384s |        |
-| ✅        | Flame Comics                                      | https://flamecomics.xyz                      | 0.664s |        |
-| ✅        | Flash-Manga                                       | https://www.flash-manga.net                  | 0.580s |        |
-| ✅        | Fleur Blanche                                     | https://squadxfbs.com                        | 0.745s |        |
-| ✅        | Fliptru                                           | https://fliptru.com.br                       | 0.476s |        |
-| ✅        | Flores Scans                                      | https://floresscans.com                      | 7.342s |        |
-| ✅        | Flower Comics                                     | https://flowercomics.jp                      | 3.717s |        |
-| ✅        | FlowerManga.net                                   | https://flowermangas.net                     | 0.829s |        |
-| ✅        | FMTEAM                                            | https://fmteam.fr                            | 3.977s |        |
-| ✅        | FoamGirl                                          | https://foamgirl.net                         | 1.344s |        |
-| ✅        | FokaScans                                         | https://fokascans.pages.dev                  | 0.415s |        |
-| ✅        | Free Adult Comix                                  | https://freeadultcomix.com                   | 1.373s |        |
-| ✅        | Fropi                                             | https://fropi.net                            | 1.806s |        |
-| ✅        | FSI Comics                                        | https://de.fsicomics.com                     | 3.442s |        |
-| ✅        | FSI Comics                                        | https://es.fsicomics.com                     | 1.138s |        |
-| ✅        | FSI Comics                                        | https://fr.fsicomics.com                     | 6.641s |        |
-| ✅        | FSI Comics                                        | https://fsicomics.com                        | 1.281s |        |
-| ✅        | FSI Comics                                        | https://it.fsicomics.com                     | 1.263s |        |
-| ✅        | FSI Comics                                        | https://pt.fsicomics.com                     | 1.554s |        |
-| ✅        | FTV Hunter                                        | https://www.ftvhunter.com                    | 0.554s |        |
-| ✅        | Funktoon                                          | https://funktoon.com                         | 2.027s |        |
-| ✅        | FuryoSquad                                        | https://www.furyosociety.com                 | 1.081s |        |
-| ✅        | Futapo                                            | https://futapo.com                           | 0.342s |        |
-| ✅        | GakaMangas                                        | https://gakamangas.com                       | 4.184s |        |
-| ✅        | GalaxyDegenScans                                  | https://gdscans.com                          | 10s    |        |
-| ✅        | Gallery Epic                                      | https://galleryepic.com                      | 1.787s |        |
-| ✅        | Gangan Online                                     | https://www.ganganonline.com                 | 3.840s |        |
-| ✅        | GANMA!                                            | https://ganma.jp                             | 3.565s |        |
-| ✅        | Gaoqingpao                                        | https://www.gaoqingpao.com                   | 6.243s |        |
-| ✅        | Gcomics                                           | https://gcomics.online                       | 1.490s |        |
-| ✅        | Geass Comics                                      | https://geasscomics.xyz                      | 0.912s |        |
-| ✅        | GEDE Comix                                        | https://gedecomix.com                        | 0.402s |        |
-| ✅        | Gelbooru                                          | https://gelbooru.com                         | 1.212s |        |
-| ✅        | Gensura                                           | https://gensura.net                          | 3.056s |        |
-| ✅        | Genz Toons                                        | https://genztoons.net                        | 1.032s |        |
-| ✅        | GhosToon                                          | https://ghostoon.com                         | 1.518s |        |
-| ✅        | Gibiverso                                         | https://gibiverso.com                        | 2.203s |        |
-| ✅        | GlobalComix                                       | https://globalcomix.com                      | 0.610s |        |
-| ✅        | GoComics                                          | https://www.gocomics.com                     | 1.146s |        |
-| ✅        | God-Doujin                                        | https://god-doujin.com                       | 0.993s |        |
-| ✅        | Goda                                              | https://manhuascans.org                      | 0.428s |        |
-| ✅        | GoDa漫画                                            | https://baozimh.org                          | 0.520s |        |
-| ✅        | GoDa漫画                                            | https://bzmh.org                             | 0.538s |        |
-| ✅        | GoDa漫画                                            | https://g-mh.org                             | 0.504s |        |
-| ✅        | GoDa漫画                                            | https://godamh.com                           | 0.316s |        |
-| ✅        | GoDa漫画                                            | https://m.baozimh.one                        | 0.469s |        |
-| ✅        | GoDa漫画                                            | https://m.g-mh.org                           | 1.026s |        |
-| ✅        | GodhMan                                           | https://www.godhman.net                      | 0.719s |        |
-| ✅        | Goon Scans                                        | https://goonscans.org                        | 1.254s |        |
-| ✅        | Goraku Web                                        | https://gorakuweb.com                        | 0.826s |        |
-| ✅        | Gourmet Scans                                     | https://gourmetsupremacy.com                 | 7.090s |        |
-| ✅        | Grabber Zone                                      | https://grabber.zone                         | 1.584s |        |
-| ✅        | Grrl Power Comic                                  | https://www.grrlpowercomic.com               | 8.378s |        |
-| ✅        | GTO The Great Site                                | https://reader.gtothegreatsite.net           | 1.303s |        |
-| ✅        | Gunnerkrigg Court                                 | https://www.gunnerkrigg.com                  | 0.595s |        |
-| ✅        | Guya                                              | https://guya.cubari.moe                      | 0.450s |        |
-| ✅        | Gölge Bahçesi                                     | https://golgebahcesi.com                     | 1.393s |        |
-| ✅        | H-Comic                                           | https://h-comic.com                          | 3.555s |        |
-| ✅        | Hachirumi                                         | https://hachirumi.com                        | 0.912s |        |
-| ✅        | Hades no Fansub                                   | https://lectorhades.latamtoon.com            | 2.056s |        |
-| ✅        | Hakusensha e-net                                  | https://www.hakusensha-e.net                 | 3.342s |        |
-| ✅        | Hana Book                                         | https://www.hana-book.fr                     | 1.013s |        |
-| ✅        | HANMAN18                                          | https://hanman18.com                         | 0.959s |        |
-| ✅        | HariManga.co.uk                                   | https://www.harimanga.co.uk                  | 0.432s |        |
-| ✅        | Hatsu                                             | https://new.hatsu.to                         | 0.770s |        |
-| ✅        | Hayalistic                                        | https://hayalistic.online                    | 1.231s |        |
-| ✅        | HD Porn Comics                                    | https://hdporncomics.com                     | 1.351s |        |
-| ✅        | HeavenManga                                       | https://heavenmanga.com                      | 1.174s |        |
-| ✅        | HenChan                                           | https://xxl.hentaichan.live                  | 8.764s |        |
-| ✅        | Hentai Comics                                     | https://hentaicomics.biz                     | 6.135s |        |
-| ✅        | Hentai Crot                                       | https://hentaicrot.com                       | 1.040s |        |
-| ✅        | Hentai da Tia                                     | https://hentaidatia.com                      | 0.971s |        |
-| ✅        | Hentai Desi                                       | https://hentaidesi.com                       | 1.948s |        |
-| ✅        | Hentai Fusion                                     | https://hentaifusion.me                      | 0.620s |        |
-| ✅        | Hentai ITA                                        | https://hentai-ita.net                       | 4.001s |        |
-| ✅        | Hentai Kai                                        | https://hentaikai.com                        | 1.371s |        |
-| ✅        | Hentai Origines                                   | https://hentai-origines.com                  | 0.681s |        |
-| ✅        | Hentai Scan Reader                                | https://hentai.scanreader.net                | 1.154s |        |
-| ✅        | Hentai Season                                     | https://hentaiseason.com                     | 1.099s |        |
-| ✅        | Hentai Teca                                       | https://hentaiteca.online                    | 1.017s |        |
-| ✅        | Hentai Tokyo                                      | https://hentaitokyo.net                      | 1.457s |        |
-| ✅        | Hentai Yaoi                                       | https://hentaiyaoi.net                       | 0.759s |        |
-| ✅        | Hentai Zone                                       | https://hentaizone.me                        | 0.313s |        |
-| ✅        | Hentai-One                                        | https://hentai-one.com                       | 0.193s |        |
-| ✅        | Hentai-Scantrad                                   | https://hentai-scantrad.org                  | 1.427s |        |
-| ✅        | Hentai.cat                                        | https://manga.hentai.cat                     | 4.079s |        |
-| ✅        | Hentai.yoga                                       | https://hentai.yoga                          | 1.337s |        |
-| ✅        | Hentai1.io                                        | https://hentai1.io                           | 1.576s |        |
-| ✅        | Hentai18                                          | https://hentai18.net                         | 1.036s |        |
-| ✅        | Hentai20 (Unoriginal)                             | https://hentai20.lol                         | 1.735s |        |
-| ✅        | Hentai20.ink (unoriginal)                         | https://www.hentai20.ink                     | 3.510s |        |
-| ✅        | Hentai4Free                                       | https://hentai4free.net                      | 0.793s |        |
-| ✅        | HentaiArchive                                     | https://www.hentai-archive.com               | 8.733s |        |
-| ✅        | HentaiBox                                         | https://hentaibox.top                        | 1.450s |        |
-| ✅        | HentaiClap                                        | https://hentaiclap.com                       | 0.858s |        |
-| ✅        | HentaiDad                                         | https://hentaidad.com                        | 2.534s |        |
-| ✅        | HentaiDeck                                        | https://hentaideck.com                       | 3.361s |        |
-| ✅        | HentaiEnvy                                        | https://hentaienvy.com                       | 1.107s |        |
-| ✅        | HentaiEra                                         | https://hentaiera.com                        | 0.355s |        |
-| ✅        | HentaiFantasy                                     | https://hentaifantasy.it                     | 3.357s |        |
-| ✅        | HentaiFC                                          | https://hentaifc.com                         | 3.313s |        |
-| ✅        | HentaiFox                                         | https://hentaifox.com                        | 0.777s |        |
-| ✅        | HentaiHere                                        | https://hentaihere.com                       | 0.711s |        |
-| ✅        | HentaiKun                                         | https://hentaikun.com                        | 5.785s |        |
-| ✅        | HentaiLib                                         | https://hentailib.me                         | 1.386s |        |
-| ✅        | HentaiMode                                        | https://hentaimode.com                       | 1.169s |        |
-| ✅        | HentaiNexus                                       | https://hentainexus.com                      | 1.059s |        |
-| ✅        | HentaiPaw                                         | https://hentaipaw.com                        | 0.229s |        |
-| ✅        | HentaiRead.io                                     | https://hentairead.io                        | 1.082s |        |
-| ✅        | HentaiRox                                         | https://hentairox.com                        | 0.774s |        |
-| ✅        | HentaiRun                                         | https://hentairun.com                        | 3.526s |        |
-| ✅        | HentaiThai                                        | https://hentaithai.com                       | 0.399s |        |
-| ✅        | HentaiThai.net                                    | https://hentaithai.net                       | 1.083s |        |
-| ✅        | HentaiTnT                                         | https://hentaitnt.net                        | 1.619s |        |
-| ✅        | HentaiUkr                                         | https://hentaiukr.com                        | 0.754s |        |
-| ✅        | HentaiVNReal                                      | https://hentaivnreal.com                     | 0.704s |        |
-| ✅        | HentaiXComic                                      | https://hentaixcomic.com                     | 0.767s |        |
-| ✅        | HentaiXDickgirl                                   | https://hentaixdickgirl.com                  | 1.073s |        |
-| ✅        | HentaiXYuri                                       | https://hentaixyuri.com                      | 0.684s |        |
-| ✅        | HentaiZap                                         | https://hentaizap.com                        | 1.213s |        |
-| ✅        | HentaiZone                                        | https://hentaizone.xyz                       | 1.251s |        |
-| ✅        | HentaiZone (Beta)                                 | https://beta.hentaizone.xyz                  | 3.448s |        |
-| ✅        | Hentara                                           | https://hentara.com                          | 0.436s |        |
-| ✅        | Hikarinagi                                        | https://www.hikarinagi.org                   | 7.603s |        |
-| ✅        | Hipercool                                         | https://lerhentais.com                       | 1.486s |        |
-| ✅        | History of Hyrule                                 | https://historyofhyrule.com                  | 3.511s |        |
-| ✅        | Hive Scans                                        | https://hivetoons.org                        | 1.286s |        |
-| ✅        | Hiveworks Comics                                  | https://hiveworkscomics.com                  | 5.420s |        |
-| ✅        | HM2D                                              | https://doujindistrict.com                   | 1.587s |        |
-| ✅        | HNI-Scantrad                                      | https://hni-scantrad.net                     | 2.877s |        |
-| ✅        | HOLONOMETRIA                                      | https://holoearth.com                        | 3.015s |        |
-| ✅        | Holotoon                                          | https://holodek.run                          | 6.460s |        |
-| ✅        | Holy Scans                                        | https://holyscans.com.tr                     | 1.193s |        |
-| ✅        | HoneyManga                                        | https://honey-manga.com.ua                   | 8.355s |        |
-| ✅        | Honeytoon                                         | https://honeytoon.com                        | 0.891s |        |
-| ✅        | Honkai Impact 3rd                                 | https://manga.honkaiimpact3.com              | 4.900s |        |
-| ✅        | Hora Hentai                                       | https://horahentai.com                       | 0.928s |        |
-| ✅        | Hot Cabaret Scan                                  | https://hotcabaretscan.com                   | 3.073s |        |
-| ✅        | Hot Manga                                         | https://www.hot-manga.fr                     | 4.128s |        |
-| ✅        | Hotleak                                           | https://hotleak.vip                          | 0.884s |        |
-| ✅        | House Of Otakus                                   | https://houseofotakusv2.xyz                  | 0.817s |        |
-| ✅        | HQ de Sexo                                        | https://www.hqdesexo.com                     | 6.588s |        |
-| ✅        | Hunlight Comics                                   | https://hunlightcomics.com                   | 1.061s |        |
-| ✅        | Hunters Scan                                      | https://readhunters.xyz                      | 1.169s |        |
-| ✅        | Hwago                                             | https://01.hwago.com                         | 1.040s |        |
-| ✅        | Hyakuro Translations                              | https://hyakuro.net                          | 7.914s |        |
-| ✅        | HYPERCOMIC                                        | https://play.hypercomic.io                   | 8.968s |        |
-| ✅        | I Roved Out                                       | https://www.irovedout.com                    | 6.622s |        |
-| ✅        | I Think I Like You                                | https://ithinkilikeyou.net                   | 2.241s |        |
-| ✅        | Ichicomi                                          | https://ichicomi.com                         | 4.222s |        |
-| ✅        | Ichijou Translations                              | https://ichijoutranslations.com              | 1.119s |        |
-| ✅        | Idol. gravureprincess .date                       | https://idol.gravureprincess.date            | 0.690s |        |
-| ✅        | Ikigai Mangas                                     | https://visualikigai.cmpunjabrashancard.pk   | 1.039s |        |
-| ✅        | ILikeComix                                        | https://ilikecomix.com                       | 1.137s |        |
-| ✅        | IMHentai                                          | https://imhentai.xxx                         | 1.153s |        |
-| ✅        | Infinite-Scan                                     | https://www.infinite-scan.com                | 3.898s |        |
-| ✅        | InfinityScans                                     | https://infinityscans.org                    | 0.813s |        |
-| ✅        | Inkora                                            | https://inkora.spacely.tech                  | 1.265s |        |
-| ✅        | INKR                                              | https://comics.inkr.com                      | 0.511s |        |
-| ✅        | InkStory                                          | https://inkstory.net                         | 3.133s |        |
-| ✅        | Inkwell                                           | https://inkwelt.xyz                          | 1.527s |        |
-| ✅        | InManga                                           | https://inmanga.com                          | 0.856s |        |
-| ✅        | Inmortal Scan                                     | https://scan-inmortal.com                    | 0.930s |        |
-| ✅        | InsanosScan                                       | https://insanoslibrary.com                   | 1.073s |        |
-| ✅        | Instahentai                                       | https://instahentai.com                      | 0.958s |        |
-| ✅        | Internet Archive                                  | https://archive.org                          | 3.221s |        |
-| ✅        | Inu Manga                                         | https://www.inu-manga.net                    | 0.614s |        |
-| ✅        | Inventario Oculto                                 | https://inventariooculto.com                 | 0.740s |        |
-| ✅        | Iro Manga                                         | https://iromanga.com                         | 2.553s |        |
-| ✅        | Izanami Scans                                     | https://izanamiscans.my.id                   | 1.326s |        |
-| ✅        | J-Novel                                           | https://j-novel.club                         | 0.618s |        |
-| ✅        | JabraScan                                         | https://jabrascan.net                        | 0.571s |        |
-| ✅        | Jago Dibuja                                       | https://jagodibuja.com                       | 3.024s |        |
-| ✅        | JComic                                            | https://jcomic.net                           | 1.279s |        |
-| ✅        | Jeaz Scans                                        | https://lectorhub.j5z.xyz                    | 1.045s |        |
-| ✅        | Jelly Comics                                      | https://jellycomics.online                   | 1.015s |        |
-| ✅        | Jestful                                           | https://jestful.net                          | 1.001s |        |
-| ✅        | JJCOS                                             | https://jjcos.com                            | 0.487s |        |
-| ✅        | Joymii Hub                                        | https://www.joymiihub.com                    | 0.891s |        |
-| ✅        | Juin Jutsu Team Reader                            | https://www.juinjutsureader.ovh              | 0.911s |        |
-| ✅        | Jump Rookie!                                      | https://rookie.shonenjump.com                | 2.488s |        |
-| ✅        | Jump Toon                                         | https://jumptoon.com                         | 8.073s |        |
-| ✅        | Junmeitu                                          | https://meijuntu.com                         | 1.712s |        |
-| ✅        | K Manga                                           | https://kmanga.kodansha.com                  | 3.764s |        |
-| ✅        | Kaiji Manga Online                                | https://w9.kaijimanga.com                    | 0.780s |        |
-| ✅        | Kairatoon                                         | https://kairatoon.net                        | 1.332s |        |
-| ✅        | KakaoPage                                         | https://page.kakao.com                       | 1.710s |        |
-| ✅        | Kaktustoon                                        | https://kaktustoon.com                       | 1.110s |        |
-| ✅        | KaliScans.org (unoriginal)                        | https://kaliscans.org                        | 1.793s |        |
-| ✅        | Kami Sama Explorer                                | https://leitor.kamisama.com.br               | 1.397s |        |
-| ✅        | Kanzenin                                          | https://kanzenin.info                        | 0.837s |        |
-| ✅        | KariKari                                          | https://karikari.app                         | 1.752s |        |
-| ✅        | Kawii Manga                                       | https://kawaiimanga.org                      | 0.847s |        |
-| ✅        | Kayn Scans                                        | https://kaynscans.com                        | 4.501s |        |
-| ✅        | Kazoku Den                                        | https://www.kazokuden.com                    | 4.964s |        |
-| ✅        | Keenspot TwoKinds                                 | https://twokinds.keenspot.com                | 2.952s |        |
-| ✅        | Kemono                                            | https://kemono.cr                            | 4.514s |        |
-| ✅        | Kemono Café                                       | https://kemono.cafe                          | 3.965s |        |
-| ✅        | Kensscan                                          | https://kensscan.com                         | 1.346s |        |
-| ✅        | KeroScans                                         | https://keroscans.net                        | 1.001s |        |
-| ✅        | Kewn Scans                                        | https://kewnscans.org                        | 0.719s |        |
-| ✅        | KhoTruyen                                         | https://khotruyen.site                       | 1.636s |        |
-| ✅        | KillSixBillionDemons                              | https://killsixbilliondemons.com             | 2.911s |        |
-| ✅        | King of Shojo                                     | https://kingofshojo.com                      | 1.884s |        |
-| ✅        | KingComiX                                         | https://kingcomix.com                        | 0.943s |        |
-| ✅        | KingsManga                                        | https://www.kingsmanga.net                   | 0.725s |        |
-| ✅        | Kiraboshi                                         | https://kirapo.jp                            | 4.148s |        |
-| ✅        | KiraKira                                          | https://truyenkira.net                       | 0.246s |        |
-| ✅        | Kiryuu                                            | https://v8.kiryuu.to                         | 1.143s |        |
-| ✅        | KissLove                                          | https://klz9.com                             | 0.928s |        |
-| ✅        | Kissmanga.in                                      | https://kissmanga.in                         | 1.256s |        |
-| ✅        | KissRaw                                           | https://kissraw.com                          | 6.304s |        |
-| ✅        | Kitsune Dawn                                      | https://kitsunedawn.com                      | 1.063s |        |
-| ✅        | Kiutaku                                           | https://kiutaku.com                          | 0.360s |        |
-| ✅        | Klto9                                             | https://klto9.com                            | 5.094s |        |
-| ✅        | Kmansin09                                         | https://kmansin09.top                        | 1.060s |        |
-| ✅        | Koakuma                                           | https://koakuma.moe                          | 0.931s |        |
-| ✅        | Koakuma                                           | https://koakuma.si                           | 1.232s |        |
-| ✅        | Kodansha                                          | https://kodansha.us                          | 0.585s |        |
-| ✅        | KokoMangas                                        | https://kokomangas.com                       | 2.811s |        |
-| ✅        | Komiic                                            | https://komiic.cc                            | 1.133s |        |
-| ✅        | Komiic                                            | https://komiic.com                           | 3.058s |        |
-| ✅        | Komik AV                                          | https://komikav.net                          | 1.118s |        |
-| ✅        | Komik Dewasak                                     | https://komikdewasa.mom                      | 1.151s |        |
-| ✅        | Komik Next G Online                               | https://komiknextgonline.com                 | 1.771s |        |
-| ✅        | Komik Station                                     | https://komikstation.org                     | 0.379s |        |
-| ✅        | KomikIndoID                                       | https://komikindo.sh                         | 1.058s |        |
-| ✅        | Komikmu                                           | https://komikmu.top                          | 1.283s |        |
-| ✅        | Komiko                                            | https://www.komiko.io                        | 1.071s |        |
-| ✅        | KomikRealm                                        | https://komikrealm.org                       | 1.156s |        |
-| ✅        | Komiktap                                          | https://komiktap.info                        | 0.416s |        |
-| ✅        | Komiku.com                                        | https://01.komiku.asia                       | 1.266s |        |
-| ✅        | Komiwa                                            | https://www.komiwa.net                       | 0.571s |        |
-| ✅        | Komix                                             | https://komix.to                             | 1.636s |        |
-| ✅        | Koreli Scans                                      | https://www.nabicix.com                      | 0.563s |        |
-| ✅        | KSGroupScans                                      | https://ksgroupscans.com                     | 1.263s |        |
-| ✅        | Kumanga                                           | https://www.kumanga.com                      | 0.630s |        |
-| ✅        | KumaPoi                                           | https://kumapoi.cc                           | 0.485s |        |
-| ✅        | Kun Manga Online                                  | https://www.kunmanga.online                  | 0.528s |        |
-| ✅        | KunManga.co.uk                                    | https://www.kunmanga.co.uk                   | 0.485s |        |
-| ✅        | Kurage Bunch                                      | https://kuragebunch.com                      | 3.528s |        |
-| ✅        | KuraManga                                         | https://kuramanga.com                        | 0.516s |        |
-| ✅        | Kuro Manga                                        | https://kuromanga.id                         | 2.468s |        |
-| ✅        | Kuroi Manga                                       | https://www.kuroimanga.site                  | 2.408s |        |
-| ✅        | KuroToon                                          | https://kurotoon.com                         | 0.932s |        |
-| ✅        | Kusowanka                                         | https://kusowanka.com                        | 0.680s |        |
-| ✅        | L'orange Team                                     | https://lorangeteam.art                      | 0.928s |        |
-| ✅        | LanorTrad                                         | https://lanortrad.com                        | 1.007s |        |
-| ✅        | Lapkzone                                          | https://lapkzone.com                         | 0.565s |        |
-| ✅        | Lava Scans                                        | https://lavascans.com                        | 1.668s |        |
-| ✅        | LavibitWindroom                                   | https://lavibitwindroomgl.fun                | 4.804s |        |
-| ✅        | Lavinia Fansub                                    | https://laviniafansub.my                     | 1.347s |        |
-| ✅        | Lector Asteria                                    | https://visor.chifa-tong.online              | 1.175s |        |
-| ✅        | Lector Hentai                                     | https://lectorhentai.com                     | 2.311s |        |
-| ✅        | LectorJPG                                         | https://visorjpg.lat                         | 1.357s |        |
-| ✅        | LectorManga.lat                                   | https://lector-mangas.lat                    | 0.569s |        |
-| ✅        | LectorTMO (unoriginal)                            | https://lectortmo.vip                        | 2.141s |        |
-| ✅        | LectorXD                                          | https://lectorxd.com                         | 0.754s |        |
-| ✅        | LeerCapitulo                                      | https://www.leercapitulo.co                  | 0.744s |        |
-| ✅        | LeerMangaEsp                                      | https://mangalect.org                        | 0.698s |        |
-| ✅        | LeerManhwas                                       | https://leermanhwas.com                      | 0.596s |        |
-| ✅        | LeesinComic                                       | https://leesincomic.com                      | 1.660s |        |
-| ✅        | Leitura Mangá                                     | https://leituramanga.net                     | 0.656s |        |
-| ✅        | Lemoon                                            | https://lemoon.io                            | 3.046s |        |
-| ✅        | Les Poroiniens                                    | https://lesporoiniens.org                    | 0.244s |        |
-| ✅        | Leslie&Victims                                    | https://leslie-victims.pages.dev             | 0.438s |        |
-| ✅        | Lezhin                                            | https://www.lezhin.es                        | 3.642s |        |
-| ✅        | Lezhin                                            | https://www.lezhinde.com                     | 3.754s |        |
-| ✅        | Lezhin                                            | https://www.lezhinfr.com                     | 3.324s |        |
-| ✅        | Lezhin                                            | https://www.lezhinth.com                     | 4.246s |        |
-| ✅        | Lezhin Comics                                     | https://lezhin.jp                            | 8.915s |        |
-| ✅        | Lezhin Comics                                     | https://www.lezhin.com                       | 3.812s |        |
-| ✅        | LGBToon                                           | https://lgbtoon.com                          | 0.487s |        |
-| ✅        | lHentai (unoriginal)                              | https://lhentai.com                          | 0.761s |        |
-| ✅        | LHTranslation                                     | https://lhtranslation.net                    | 1.847s |        |
-| ✅        | LinkManga                                         | https://linkmanga.com                        | 0.966s |        |
-| ✅        | Little Tyrant                                     | https://tiraninha.world                      | 1.803s |        |
-| ✅        | Loading Artist                                    | https://loadingartist.com                    | 0.375s |        |
-| ✅        | Lolivault                                         | https://lector.lolivault.net                 | 4.685s |        |
-| ✅        | LoLoBun                                           | https://www.lolobun.com                      | 5.034s |        |
-| ✅        | LoppyToon                                         | https://loppytoonn.com                       | 1.289s |        |
-| ✅        | Love4u                                            | https://love4u.net                           | 0.678s |        |
-| ✅        | Lovesjane Scans                                   | https://lovesjane.site                       | 4.337s |        |
-| ✅        | Luminare Translations                             | https://luminaretranslations.com             | 2.154s |        |
-| ✅        | LumosKomik                                        | https://01.lumosgg.top                       | 1.342s |        |
-| ✅        | Luna Scans                                        | https://tuhafscans.com                       | 2.228s |        |
-| ✅        | Lunar Manga                                       | https://lunarx.cz                            | 0.883s |        |
-| ✅        | LuotTruyen                                        | https://luottruyen999.com                    | 1.974s |        |
-| ✅        | LupiTeam                                          | https://lupiteam.net                         | 1.395s |        |
-| ✅        | Luvaholic                                         | https://luvaholic.website                    | 9.098s |        |
-| ✅        | LuxManga                                          | https://luxmanhwa.com                        | 1.075s |        |
-| ✅        | LXManga                                           | https://lxmanga.top                          | 1.960s |        |
-| ✅        | LxManga.org (unoriginal)                          | https://lxmanga.org                          | 2.152s |        |
-| ✅        | Madara Scans                                      | https://madarascans.net                      | 2.200s |        |
-| ✅        | MadaraDex                                         | https://madaradex.org                        | 1.355s |        |
-| ✅        | Magazine Pocket                                   | https://pocket.shonenmagazine.com            | 5.616s |        |
-| ✅        | MAGCOMI                                           | https://magcomi.com                          | 2.569s |        |
-| ✅        | Magical Translators                               | https://mahoushoujobu.com                    | 1.859s |        |
-| ✅        | Magus Manga                                       | https://magustoon.org                        | 0.330s |        |
-| ✅        | Mahouirexnohentaikarte                            | https://mahouirexnohentaikarte.com           | 6.691s |        |
-| ✅        | Maid - Manga                                      | https://www.maid.my.id                       | 3.882s |        |
-| ✅        | Manga  TV                                         | https://mangatv.net                          | 0.573s |        |
-| ✅        | Manga 18x                                         | https://manga18x.net                         | 0.439s |        |
-| ✅        | Manga Bahçesi                                     | https://mangabahcesi.com                     | 1.356s |        |
-| ✅        | Manga Club                                        | https://www.mangaclub.net                    | 1.598s |        |
-| ✅        | Manga Crab                                        | https://es.mangacrab.org                     | 0.790s |        |
-| ✅        | Manga Dass                                        | https://mangadass.com                        | 0.897s |        |
-| ✅        | Manga Demon                                       | https://demonicscans.org                     | 0.702s |        |
-| ✅        | Manga District                                    | https://mangadistrict.com                    | 0.688s |        |
-| ✅        | Manga Diyarı                                      | https://mangadiyari.com                      | 0.967s |        |
-| ✅        | Manga Drama                                       | https://mangadrama.com                       | 2.250s |        |
-| ✅        | Manga Eclipse                                     | https://mangaeclipse.com                     | 0.215s |        |
-| ✅        | Manga Kingdom                                     | https://comic.k-manga.jp                     | 3.284s |        |
-| ✅        | Manga Koma                                        | https://mangakoma01.top                      | 6.477s |        |
-| ✅        | Manga Kütüphanem                                  | https://mangakutuphanem.com                  | 3.961s |        |
-| ✅        | Manga Livre Blog                                  | https://mangalivre.blog                      | 0.557s |        |
-| ✅        | Manga Livre.to                                    | https://mangalivre.to                        | 0.837s |        |
-| ✅        | Manga Lotus (unoriginal)                          | https://mangalotus.com                       | 0.809s |        |
-| ✅        | Manga Million                                     | https://mangamillion.shueisha.co.jp          | 3.656s |        |
-| ✅        | Manga Mukai                                       | https://mangamukai.com                       | 3.928s |        |
-| ✅        | Manga Omega                                       | https://mangaomega.com                       | 3.957s |        |
-| ✅        | Manga One                                         | https://manga-one.com                        | 5.665s |        |
-| ✅        | MANGA Plus by SHUEISHA                            | https://mangaplus.shueisha.co.jp             | 2.291s |        |
-| ✅        | MANGA Plus Creators by SHUEISHA                   | https://mangaplus-creators.jp                | 2.792s |        |
-| ✅        | MANGA Plus TV (unoriginal)                        | https://mangaplus.shueisha.tv                | 0.372s |        |
-| ✅        | Manga Ruhu                                        | https://ruhmanga.net                         | 0.685s |        |
-| ✅        | Manga Rw                                          | https://mangarw.com                          | 0.669s |        |
-| ✅        | Manga Saison                                      | https://mechacomi.jp                         | 2.318s |        |
-| ✅        | Manga Starz                                       | https://starzmanga.org                       | 1.003s |        |
-| ✅        | Manga Stop                                        | https://mangastop.net                        | 0.581s |        |
-| ✅        | Manga Tales                                       | https://www.mangatales.com                   | 1.323s |        |
-| ✅        | Manga Tepesi                                      | https://mangatepesi.com                      | 0.681s |        |
-| ✅        | Manga Time Square                                 | https://mangatime-square.com                 | 10s    |        |
-| ✅        | Manga Trend                                       | https://mangatrend.org                       | 3.475s |        |
-| ✅        | Manga UP!                                         | https://global.manga-up.com                  | 3.144s |        |
-| ✅        | Manga UP! (Japan)                                 | https://www.manga-up.com                     | 3.939s |        |
-| ✅        | Manga Xiao Si                                     | https://mxs13.cc                             | 0.461s |        |
-| ✅        | Manga Xiao Si                                     | https://www.jjmh.top                         | 0.815s |        |
-| ✅        | Manga Xiao Si                                     | https://www.jjmhw2.top                       | 1.820s |        |
-| ✅        | Manga-5                                           | https://manga-5.com                          | 4.224s |        |
-| ✅        | Manga-Corporation                                 | https://manga-corporation.com                | 0.849s |        |
-| ✅        | MANGA-D                                           | https://manga-d.com                          | 0.910s |        |
-| ✅        | Manga-Lc                                          | https://manga-lc.net                         | 0.364s |        |
-| ✅        | Manga-Neko                                        | https://manga-neko.com                       | 1.395s |        |
-| ✅        | Manga-Park                                        | https://manga-park.com                       | 3.625s |        |
-| ✅        | Manga-Scantrad                                    | https://manga-scantrad.com                   | 1.448s |        |
-| ✅        | Manga-shi                                         | https://manga-shi.org                        | 3.805s |        |
-| ✅        | Manga-TH.Net                                      | https://manga-th.net                         | 0.789s |        |
-| ✅        | MANGA/in/UA                                       | https://manga.in.ua                          | 0.744s |        |
-| ✅        | Manga168                                          | https://manga168x.com                        | 1.312s |        |
-| ✅        | Manga18.Club                                      | https://manga18.club                         | 0.907s |        |
-| ✅        | Manga18.me                                        | https://manga18.me                           | 0.899s |        |
-| ✅        | Manga18fx                                         | https://manga18fx.com                        | 6.359s |        |
-| ✅        | Mangabat                                          | https://www.mangabats.com                    | 1.060s |        |
-| ✅        | MangaBlackCat                                     | https://mangablackcat.com                    | 1.042s |        |
-| ✅        | MangaBolt                                         | https://mangabolt.com                        | 1.143s |        |
-| ✅        | MangaBox                                          | https://www.mangabox.me                      | 3.803s |        |
-| ✅        | Mangabz                                           | http://yymanhua.com                          | 1.162s |        |
-| ✅        | Mangabz                                           | https://mangabz.com                          | 1.091s |        |
-| ✅        | Mangabz                                           | https://xmanhua.com                          | 1.231s |        |
-| ✅        | Mangabz                                           | https://yymanhua.com                         | 1.045s |        |
-| ✅        | MangaChan                                         | https://im.manga-chan.me                     | 8.822s |        |
-| ✅        | MangaCherri                                       | https://mangacherri.com                      | 2.857s |        |
-| ✅        | MangaciX                                          | https://mangacix.net                         | 0.508s |        |
-| ✅        | Mangack                                           | https://mangack.com                          | 0.450s |        |
-| ✅        | MangaCloud                                        | https://mangacloud.org                       | 0.419s |        |
-| ✅        | MangaCrazy                                        | https://mangacrazy.net                       | 0.799s |        |
-| ✅        | MangaDE                                           | https://mangade.io                           | 4.446s |        |
-| ✅        | MangaDenizi                                       | https://mangadenizi.net                      | 1.617s |        |
-| ✅        | MangaDex                                          | https://mangadex.org                         | 2.365s |        |
-| ✅        | MangaDNA                                          | https://mangadna.com                         | 1.019s |        |
-| ✅        | MangaDraft                                        | https://www.mangadraft.com                   | 6.337s |        |
-| ✅        | Mangadusleri                                      | https://mangadusleri.mom                     | 4.349s |        |
-| ✅        | MangaFire                                         | https://mangafire.to                         | 0.414s |        |
-| ✅        | MangaFlix                                         | https://mangaflix.net                        | 2.939s |        |
-| ✅        | Mangaforfree.com                                  | https://mangaforfree.com                     | 1.066s |        |
-| ✅        | MangaForFree.net                                  | https://mangaforfree.net                     | 1.410s |        |
-| ✅        | MangaFox                                          | https://fanfox.net                           | 6.826s |        |
-| ✅        | MangaFox.fun                                      | https://mangafox.fun                         | 1.113s |        |
-| ✅        | Mangafreak                                        | https://ww3.mangafreak.me                    | 0.188s |        |
-| ✅        | MangaGeko                                         | https://www.mgeko.cc                         | 0.739s |        |
-| ✅        | MangaGG                                           | https://mangagg.com                          | 1.672s |        |
-| ✅        | Mangago                                           | https://www.mangago.me                       | 0.837s |        |
-| ✅        | Mangahere                                         | https://www.mangahere.cc                     | 1.510s |        |
-| ✅        | MangaHere.onl                                     | https://mangahere.onl                        | 1.341s |        |
-| ✅        | MangaHome                                         | https://www.mangahome.com                    | 1.016s |        |
-| ✅        | MangaHub                                          | https://mangahub.io                          | 1.652s |        |
-| ✅        | Mangahub                                          | https://mangahub.ru                          | 3.744s |        |
-| ✅        | MangaHub                                          | https://mangaxhentai.com                     | 0.653s |        |
-| ✅        | MangaIsekaiThai                                   | https://www.mangaisekaithai.net              | 0.709s |        |
-| ✅        | MangaK                                            | https://mangak.io                            | 0.586s |        |
-| ✅        | Mangakakalot                                      | https://www.mangagoku.com                    | 0.730s |        |
-| ✅        | Mangakakalot                                      | https://www.mangakakalove.com                | 0.941s |        |
-| ✅        | Mangakakalot.fun                                  | https://mangakakalot.fun                     | 1.480s |        |
-| ✅        | MangaKatana                                       | https://mangakatana.com                      | 9.766s |        |
-| ✅        | Mangakawaii                                       | https://www.mangakawaii.fr                   | 1.591s |        |
-| ✅        | MangaKimi                                         | https://www.mangakimi.com                    | 0.583s |        |
-| ✅        | MangaKo                                           | https://mangako.xyz                          | 0.334s |        |
-| ✅        | MangaKuro                                         | https://mangakuro.net                        | 1.294s |        |
-| ✅        | MangaMAC                                          | https://mangamac.com                         | 5.012s |        |
-| ✅        | MangaMachina                                      | https://mangamachina.com                     | 1.403s |        |
-| ✅        | MangaManiacs                                      | https://mangamaniacs.org                     | 0.640s |        |
-| ✅        | MangaMee                                          | https://manga-mee.jp                         | 2.497s |        |
-| ✅        | MangaMeets                                        | https://manga-meets.jp                       | 4.081s |        |
-| ✅        | MangaMelon                                        | https://mangamelon.com                       | 1.984s |        |
-| ✅        | Mangamo                                           | https://www.mangamo.com                      | 0.448s |        |
-| ✅        | MangaMori                                         | https://mangamori.dev                        | 1.197s |        |
-| ✅        | Manganato                                         | https://www.manganato.gg                     | 6.481s |        |
-| ✅        | Manganato                                         | https://www.natomanga.com                    | 0.862s |        |
-| ✅        | Manganato                                         | https://www.nelomanga.net                    | 0.895s |        |
-| ✅        | Manganato                                         | https://www.saiyanmanga.com                  | 1.273s |        |
-| ✅        | MangaNel                                          | https://manganel.me                          | 1.599s |        |
-| ✅        | MangaNo                                           | https://manga-no.com                         | 2.398s |        |
-| ✅        | MangaNova                                         | https://www.manga-nova.com                   | 6.968s |        |
-| ✅        | MangaNow                                          | https://manganow.to                          | 0.630s |        |
-| ✅        | MangaOni                                          | https://manga-oni.com                        | 2.891s |        |
-| ✅        | MangaOnline.fun                                   | https://mangaonline.fun                      | 0.618s |        |
-| ✅        | MangaOwl.io (unoriginal)                          | https://mangaowl.io                          | 2.196s |        |
-| ✅        | MangaPanda.onl                                    | https://mangapanda.onl                       | 0.996s |        |
-| ✅        | MangaPark.tv (unoriginal)                         | https://mangapark.tv                         | 1.196s |        |
-| ✅        | MangaPill                                         | https://mangapill.com                        | 0.674s |        |
-| ✅        | MangaPlaza                                        | https://mangaplaza.com                       | 3.245s |        |
-| ✅        | Mangaplexe                                        | https://www.mangaplexe.com                   | 4.954s |        |
-| ✅        | Mangarama                                         | https://mangarama.com.ua                     | 2.722s |        |
-| ✅        | MangaRaw                                          | https://mangaraw.co.uk                       | 0.620s |        |
-| ✅        | Mangaraw.ai                                       | https://mangaraw.ai                          | 0.716s |        |
-| ✅        | Mangaraw.best                                     | https://mangaraw.best                        | 1.112s |        |
-| ✅        | Mangaraw.ink                                      | https://mangaraw.ink                         | 0.782s |        |
-| ✅        | MangaRawJP                                        | https://mangarawjp.net                       | 0.620s |        |
-| ✅        | MangaRead.org                                     | https://www.mangaread.org                    | 0.372s |        |
-| ✅        | MangaReader.site                                  | https://mangareader.site                     | 1.183s |        |
-| ✅        | Mangas Brasuka                                    | https://mangasbrasuka.org                    | 0.800s |        |
-| ✅        | Mangas Kaï                                        | https://mangaskai.com                        | 0.822s |        |
-| ✅        | Mangas Sin Censura                                | https://mangasincensura.com                  | 0.561s |        |
-| ✅        | Mangas.in                                         | https://m440.in                              | 1.209s |        |
-| ✅        | MangaSpark                                        | https://sparkmanga.net                       | 1.018s |        |
-| ✅        | Mangastash                                        | https://mangastash.org                       | 1.194s |        |
-| ✅        | Mangastep                                         | https://mangastep.com                        | 0.305s |        |
-| ✅        | Mangasushi                                        | https://mangasushi.org                       | 0.801s |        |
-| ✅        | Mangasusu                                         | https://mangasusuku.com                      | 1.766s |        |
-| ✅        | MangaSwat                                         | https://meshmanga.com                        | 6.332s |        |
-| ✅        | Mangatellers                                      | https://reader.mangatellers.gr               | 1.320s |        |
-| ✅        | MangaTik                                          | https://mangatik.com                         | 1.187s |        |
-| ✅        | MangaTilkisi                                      | https://www.tilkiscans.com                   | 1.268s |        |
-| ✅        | MangaTime                                         | https://mangatime.org                        | 0.476s |        |
-| ✅        | MangaToday                                        | https://mangatoday.fun                       | 1.535s |        |
-| ✅        | MangaToon (Limited)                               | https://ar.mangatoon.mobi                    | 3.436s |        |
-| ✅        | MangaToon (Limited)                               | https://de.mangatoon.mobi                    | 3.682s |        |
-| ✅        | MangaToon (Limited)                               | https://fr.mangatoon.mobi                    | 3.570s |        |
-| ✅        | MangaToon (Limited)                               | https://it.mangatoon.mobi                    | 2.936s |        |
-| ✅        | MangaToon (Limited)                               | https://mangatoon.mobi                       | 5.265s |        |
-| ✅        | Mangatown                                         | https://www.mangatown.com                    | 1.369s |        |
-| ✅        | MangaTuk                                          | https://mangatuk.com                         | 1.869s |        |
-| ✅        | MangaVault                                        | https://mangavault.lat                       | 0.769s |        |
-| ✅        | Mangaworld                                        | https://www.mangaworld.me                    | 1.319s |        |
-| ✅        | MangaworldAdult                                   | https://www.mangaworldadult.org              | 1.334s |        |
-| ✅        | MangaWOW                                          | https://mangawow.org                         | 1.884s |        |
-| ✅        | MangaYi                                           | https://mangayi.com                          | 8.210s |        |
-| ✅        | ManGeek                                           | https://mangeek.app                          | 2.745s |        |
-| ✅        | MangoLibreria                                     | https://lectorfenix.com                      | 1.468s |        |
-| ✅        | Manhastro                                         | https://manhastro.net                        | 0.920s |        |
-| ✅        | Manhua Plus                                       | https://manhuaplus.com                       | 1.602s |        |
-| ✅        | ManhuaBug                                         | https://www.manhuabug.com                    | 0.420s |        |
-| ✅        | ManhuaHot                                         | https://manhuahot.com                        | 1.441s |        |
-| ✅        | Manhuanext                                        | https://manhuanext.com                       | 1.050s |        |
-| ✅        | ManhuaPlus (Unoriginal)                           | https://manhuaplus.org                       | 1.209s |        |
-| ✅        | ManhuaPlus.top                                    | https://manhuaplus.top                       | 0.747s |        |
-| ✅        | ManhuaTop                                         | https://manhuatop.org                        | 0.619s |        |
+| ✅        | 108Read                                           | https://www.108read.com                      | 0.948s |        |
+| ✅        | 11toon                                            | https://www.11toon.com                       | 13s    |        |
+| ✅        | 1668Manga                                         | https://1668manga.com                        | 1.997s |        |
+| ✅        | 177漫畫                                             | https://www.177pica.com                      | 1.115s |        |
+| ✅        | 18 Porn Comic                                     | https://18porncomic.com                      | 1.191s |        |
+| ✅        | 1Manga.co                                         | https://1manga.co                            | 6.843s |        |
+| ✅        | 3Hentai                                           | https://3hentai.net                          | 2.351s |        |
+| ✅        | 4KHD                                              | https://www.4khd.com                         | 0.268s |        |
+| ✅        | 4PornComic                                        | https://4porncomic.com                       | 9.664s |        |
+| ✅        | 8Muses (unoriginal)                               | https://8muses.xxx                           | 0.969s |        |
+| ✅        | 92漫画                                              | http://www.92mh.com                          | 0.241s |        |
+| ✅        | ACGN                                              | https://comic.acgn.cc                        | 0.533s |        |
+| ✅        | AchyManga                                         | https://achymanga.online                     | 0.639s |        |
+| ✅        | AComics                                           | https://acomics.ru                           | 1.188s |        |
+| ✅        | AeroToon                                          | https://aerotoon.vercel.app                  | 3.630s |        |
+| ✅        | Aethon Webcomics                                  | https://aethonwebcomics.com                  | 0.591s |        |
+| ✅        | AfterToon                                         | https://aftertoon.com                        | 1.478s |        |
+| ✅        | Ahri Gallery                                      | https://ahri-gallery.com                     | 1.107s |        |
+| ✅        | Ainz Scans                                        | https://v1.ainzscans.uk                      | 1.188s |        |
+| ✅        | Airibox                                           | https://airibox.top                          | 1.863s |        |
+| ✅        | Akaito Mangás                                     | https://akaitomangas.com                     | 0.514s |        |
+| ✅        | AKAYA                                             | https://akaya.io                             | 2.938s |        |
+| ✅        | Akaza Scans                                       | https://akazascans.org                       | 0.892s |        |
+| ✅        | Akuma                                             | https://akuma.moe                            | 3.115s |        |
+| ✅        | AllHentai                                         | https://20.allhen.online                     | 2.969s |        |
+| ✅        | AllManga                                          | https://mkissa.to                            | 0.621s |        |
+| ✅        | AllPornComic                                      | https://allporncomic.com                     | 0.822s |        |
+| ✅        | AllPornComic.io                                   | https://allporncomic.io                      | 2.005s |        |
+| ✅        | AllPornComics.co                                  | https://allporncomics.co                     | 0.242s |        |
+| ✅        | Amanga Planet                                     | https://www.amangaplanet.com.tr              | 1.613s |        |
+| ✅        | Ameba Manga                                       | https://dokusho-ojikan.jp                    | 2.882s |        |
+| ✅        | Anikiga                                           | https://anikiga.com                          | 1.942s |        |
+| ✅        | Anime GDR Club                                    | http://www.agcscanlation.it                  | 1.643s |        |
+| ✅        | AnimeBbg                                          | https://animebbg.net                         | 0.698s |        |
+| ✅        | AnimeSama                                         | https://anime-sama.tv                        | 1.125s |        |
+| ✅        | AnimeShinigami                                    | https://www.animeshinigami.com               | 1.180s |        |
+| ✅        | AnimeXNovel                                       | https://www.animexnovel.com                  | 1.396s |        |
+| ✅        | Animy                                             | https://animy.net                            | 0.766s |        |
+| ✅        | Anyone Manga                                      | https://anyonemanga.com                      | 1.033s |        |
+| ✅        | AnzManga                                          | https://www.anzmanga25.com                   | 0.969s |        |
+| ✅        | AP Comics                                         | https://apcomics.org                         | 1.362s |        |
+| ✅        | ApollComics                                       | https://apollcomics.es                       | 1.059s |        |
+| ✅        | Aqua Manga                                        | https://aquamanga.io                         | 1.559s |        |
+| ✅        | Aquellos Que Traducen Scan                        | https://aquellosquetraducen.com              | 2.033s |        |
+| ✅        | ArabManhwa                                        | https://arabmanhwa.com                       | 0.600s |        |
+| ✅        | Arabtaku                                          | https://arabtaku.com                         | 1.169s |        |
+| ✅        | AralosBD                                          | https://aralosbd.fr                          | 2.583s |        |
+| ✅        | ArazNovel                                         | https://manga.araznovel.com                  | 0.991s |        |
+| ✅        | ArbxComix                                         | https://arbxcomix.com                        | 3.155s |        |
+| ✅        | Arc-Relight                                       | https://arc-relight.com                      | 0.801s |        |
+| ✅        | Area Komik                                        | https://areakomik.com                        | 1.030s |        |
+| ✅        | Arena Scans                                       | https://arenascan.com                        | 1.321s |        |
+| ✅        | ARESManga                                         | https://fl-ares.com                          | 1.605s |        |
+| ✅        | Argos Comics                                      | https://aniargos.com                         | 1.376s |        |
+| ✅        | Argos Scan                                        | https://argoscomics.online                   | 0.739s |        |
+| ✅        | AriaToon                                          | https://ariatoon.com                         | 2.293s |        |
+| ✅        | Arknights Comics                                  | https://arknights.global                     | 1.993s |        |
+| ✅        | Art Lapsa                                         | https://artlapsa.com                         | 1.456s |        |
+| ✅        | Arthur Scan                                       | https://arthurscan.xyz                       | 1.498s |        |
+| ✅        | Arven Scans                                       | https://arventoons.com                       | 1.273s |        |
+| ✅        | Asia Lotus                                        | https://asialotuss.com                       | 3.601s |        |
+| ✅        | AsmHentai                                         | https://asmhentai.com                        | 1.089s |        |
+| ✅        | Asmodeus Scans                                    | https://asmotoon.com                         | 1.093s |        |
+| ✅        | Asmori                                            | https://asmori.my.id                         | 6.836s |        |
+| ✅        | Assorted Scans                                    | https://assortedscans.com                    | 0.815s |        |
+| ✅        | Aster Scans                                       | https://asterscans.com                       | 1.267s |        |
+| ✅        | Astral Scans                                      | https://astralscans.site                     | 1.545s |        |
+| ✅        | AstralManga                                       | https://astral-manga.fr                      | 1.213s |        |
+| ✅        | AstraManga                                        | https://astramanga.org                       | 3.278s |        |
+| ✅        | Astratoons                                        | https://astratoons.com                       | 1.829s |        |
+| ✅        | Asura Scans                                       | https://asurascans.com                       | 0.472s |        |
+| ✅        | Asuratoons (unoriginal)                           | https://www.asuratoons.info                  | 0.834s |        |
+| ✅        | Athrea Scans                                      | https://athreascans.com                      | 3.989s |        |
+| ✅        | Aurora                                            | https://comicaurora.com                      | 6.144s |        |
+| ✅        | Azora                                             | https://azorafly.com                         | 0.868s |        |
+| ✅        | Babes Rater                                       | https://babesrater.com                       | 1.001s |        |
+| ✅        | BabeSource                                        | https://babesource.com                       | 7.998s |        |
+| ✅        | BacaKomik                                         | https://bacakomik.cx                         | 0.916s |        |
+| ✅        | BacaKomik.pics                                    | https://bacakomik.pics                       | 0.738s |        |
+| ✅        | Bacami                                            | https://v1.bacami.site                       | 0.755s |        |
+| ✅        | Baetoon                                           | https://baetoon.com                          | 0.764s |        |
+| ✅        | Bakkin                                            | https://bakkin.moe/reader/                   | 1.841s |        |
+| ✅        | Bangla Manga                                      | https://www.banglamanga.com                  | 0.573s |        |
+| ✅        | BaoBua                                            | https://baobua.net                           | 0.673s |        |
+| ✅        | Baozinho                                          | https://baozinho.com                         | 6.740s |        |
+| ✅        | Bara Manga Online                                 | https://baramangaonline.com                  | 2.033s |        |
+| ✅        | BarManga                                          | https://archiviumbar.com                     | 0.454s |        |
+| ✅        | Bbato                                             | https://bato1.co.uk                          | 0.299s |        |
+| ✅        | BDplus                                            | https://bdplus.cc                            | 0.626s |        |
+| ✅        | Beltoon                                           | https://www.beltoon.jp                       | 2.268s |        |
+| ✅        | Black Army                                        | https://blackarmy.fr                         | 1.161s |        |
+| ✅        | Blitz Toons                                       | https://blitztoons.com                       | 0.511s |        |
+| ✅        | Bomtoon                                           | https://www.bomtoon.com                      | 2.297s |        |
+| ✅        | Bomtoon                                           | https://www.bomtoon.tw                       | 3.125s |        |
+| ✅        | BookLive                                          | https://booklive.jp                          | 2.935s |        |
+| ✅        | BookWalker                                        | https://bookwalker.com                       | 1.411s |        |
+| ✅        | BookWalker Japan                                  | https://bookwalker.jp                        | 2.010s |        |
+| ✅        | BookWalker Taiwan                                 | https://www.bookwalker.com.tw                | 2.859s |        |
+| ✅        | Boruto Explorer                                   | https://leitor.borutoexplorer.com.br         | 1.097s |        |
+| ✅        | BR Yaoi                                           | https://bryaoi.com                           | 0.501s |        |
+| ✅        | Brasil Hentai                                     | https://brasilhentai.com                     | 0.900s |        |
+| ✅        | Broccoli Soup                                     | https://politeandgood.com                    | 2.467s |        |
+| ✅        | BRScans                                           | https://brscans.vercel.app                   | 2.061s |        |
+| ✅        | Bully Manga                                       | https://bully-manga.com                      | 2.134s |        |
+| ✅        | Bun Manga                                         | https://bunmanga.com                         | 2.536s |        |
+| ✅        | Buon Dua                                          | https://buondua.com                          | 0.572s |        |
+| ✅        | Buttsmithy                                        | https://incase.buttsmithy.com                | 3.173s |        |
+| ✅        | Bymichi Scan                                      | https://bymichiby.com                        | 0.656s |        |
+| ✅        | Café com Yaoi                                     | https://cafecomyaoi.com.br                   | 1.741s |        |
+| ✅        | Capibara Comic                                    | https://capibaracomic.com                    | 1.099s |        |
+| ✅        | Capibara Comics (ComicFury)                       | https://capibaracomics.thecomicseries.com    | 2.818s |        |
+| ✅        | CapibaraTraductor                                 | https://capibaratraductor.com                | 0.809s |        |
+| ✅        | CapivaraTradutor                                  | https://capivaratradutor.com                 | 1.656s |        |
+| ✅        | CapybaraTranslator                                | https://capybaratranslator.com               | 1.428s |        |
+| ✅        | Cartoon18                                         | https://www.cartoon18.com                    | 0.426s |        |
+| ✅        | CartoonPorn                                       | https://cartoonporn.to                       | 0.914s |        |
+| ✅        | Cat300                                            | https://cat-300.com                          | 1.773s |        |
+| ✅        | Catharsis World                                   | https://newcatharsis.dig-it.info             | 0.369s |        |
+| ✅        | Cathexis                                          | https://www.cathexis.world                   | 2.890s |        |
+| ✅        | Catoons                                           | https://cattoons.org                         | 1.055s |        |
+| ✅        | CCC追漫台                                            | https://www.creative-comic.tw                | 3.413s |        |
+| ✅        | Celestial Moon                                    | https://lecturacelestialmoon.site            | 1.728s |        |
+| ✅        | Cerberus Series                                   | https://legionscans.com/wp                   | 1.449s |        |
+| ✅        | CGBUM                                             | https://cgbum.com                            | 0.716s |        |
+| ✅        | ChaosTrad                                         | https://chaostrad.fr                         | 1.023s |        |
+| ✅        | Character Design References                       | https://characterdesignreferences.com        | 1.912s |        |
+| ✅        | Ciao Plus                                         | https://ciao.shogakukan.co.jp                | 4.691s |        |
+| ✅        | Cin.blue                                          | https://cin.blue                             | 0.294s |        |
+| ✅        | ClanManhwa                                        | https://www.clanmanhwa.com                   | 0.258s |        |
+| ✅        | Clone Manga                                       | https://manga.clone-army.org                 | 0.961s |        |
+| ✅        | CloudInsect                                       | https://cloudinsect.com                      | 0.313s |        |
+| ✅        | Clown Corps                                       | https://clowncorps.net                       | 4.795s |        |
+| ✅        | Cocomic                                           | https://cocomic.co                           | 0.892s |        |
+| ✅        | Code Arc Mangas                                   | https://mangas.codearctraducciones.com       | 0.881s |        |
+| ✅        | Coffee Manga (Unoriginal)                         | https://coffeemanga.net                      | 0.562s |        |
+| ✅        | Collected Curios                                  | https://www.collectedcurios.com              | 2.543s |        |
+| ✅        | Colorized Mangas                                  | https://colorizedmangas.com                  | 0.622s |        |
+| ✅        | Comic Action                                      | https://comic-action.com                     | 3.939s |        |
+| ✅        | Comic Asura                                       | https://comicasura.net                       | 0.294s |        |
+| ✅        | Comic Boost                                       | https://comic-boost.com                      | 4.007s |        |
+| ✅        | Comic Border                                      | https://comicborder.com                      | 5.972s |        |
+| ✅        | Comic Days                                        | https://comic-days.com                       | 4.200s |        |
+| ✅        | Comic Earth Star                                  | https://comic-earthstar.com                  | 3.634s |        |
+| ✅        | Comic Festa                                       | https://comic.iowl.jp                        | 4.883s |        |
+| ✅        | Comic Fury                                        | https://comicfury.com                        | 0.114s |        |
+| ✅        | Comic Fury (No Text)                              | https://comicfury.com                        | 2.420s |        |
+| ✅        | COMIC FUZ                                         | https://comic-fuz.com                        | 3.510s |        |
+| ✅        | Comic Gardo                                       | https://comic-gardo.com                      | 4.946s |        |
+| ✅        | Comic Nettai                                      | https://www.comicnettai.com                  | 4.305s |        |
+| ✅        | Comic Ogyaaa                                      | https://comic-ogyaaa.com                     | 2.392s |        |
+| ✅        | Comic Seasons                                     | https://comic-seasons.com                    | 5.079s |        |
+| ✅        | Comic Trail                                       | https://comic-trail.com                      | 1.636s |        |
+| ✅        | Comic Y-OURs                                      | https://comic-y-ours.com                     | 3.400s |        |
+| ✅        | Comicaso                                          | https://comicaso.cc                          | 1.126s |        |
+| ✅        | Comicaso                                          | https://comicaso.co                          | 0.639s |        |
+| ✅        | Comicaso                                          | https://comicaso.one                         | 0.556s |        |
+| ✅        | ComicGo                                           | https://comicgo.to                           | 0.863s |        |
+| ✅        | ComicHubFree                                      | https://comichubfree.com                     | 1.268s |        |
+| ✅        | Comick (Unoriginal)                               | https://comick.art                           | 1.181s |        |
+| ✅        | Comick (Unoriginal)                               | https://comick.live                          | 0.379s |        |
+| ✅        | ComicLand                                         | https://comicland.org                        | 1.726s |        |
+| ✅        | Comico.moe                                        | https://comico.moe                           | 0.423s |        |
+| ✅        | Comics Tracker                                    | https://comics-tracker.net                   | 1.688s |        |
+| ✅        | Comics18                                          | https://comics18.org                         | 0.976s |        |
+| ✅        | Comikey                                           | https://comikey.com                          | 1.239s |        |
+| ✅        | Comikey Brasil                                    | https://br.comikey.com                       | 1.772s |        |
+| ✅        | Comix                                             | https://comix.li                             | 0.630s |        |
+| ✅        | Comix                                             | https://comix.st                             | 0.836s |        |
+| ✅        | Comix                                             | https://comix.ws                             | 1.542s |        |
+| ✅        | ComixTopia                                        | https://comixtopia.in.ua                     | 9.513s |        |
+| ✅        | Comizy                                            | https://comizy.io                            | 0.742s |        |
+| ✅        | Commit Strip                                      | https://www.commitstrip.com                  | 6.476s |        |
+| ✅        | Complex Bowler                                    | https://complexbowler.neocities.org          | 0.550s |        |
+| ✅        | Cookmana                                          | https://cookmana12.com                       | 1.144s |        |
+| ✅        | Coolmic                                           | https://coolmic.me                           | 2.993s |        |
+| ✅        | Coomer                                            | https://coomer.st                            | 4.586s |        |
+| ✅        | Corocoro Online                                   | https://www.corocoro.jp                      | 2.546s |        |
+| ✅        | Corona EX                                         | https://to-corona-ex.com                     | 2.428s |        |
+| ✅        | CosplayRule34                                     | https://cosplayrule34.com                    | 1.064s |        |
+| ✅        | CosplayTele                                       | https://cosplaytele.com                      | 0.879s |        |
+| ✅        | CoTruyenDay                                       | https://cotruyenday1.com                     | 3.132s |        |
+| ✅        | Coven Scan                                        | https://covendasbruxonas.com                 | 1.528s |        |
+| ✅        | CrotPedia                                         | https://crotpedia.net                        | 0.545s |        |
+| ✅        | Crunchyroll Manga                                 | https://www.crunchyroll.com                  | 0.437s |        |
+| ✅        | Cubari                                            | https://cubari.moe                           | 0.405s |        |
+| ✅        | Cucumber Manga                                    | https://cucumbermanga.com                    | 1.902s |        |
+| ✅        | Cutie Comics                                      | https://cutiecomics.com                      | 2.444s |        |
+| ✅        | CuuTruyen                                         | https://cuutruyen.net                        | 0.893s |        |
+| ✅        | CuuTruyen                                         | https://hetcuutruyen.net                     | 0.669s |        |
+| ✅        | CuuTruyen (unoriginal)                            | https://cuutruyen.moe                        | 1.186s |        |
+| ✅        | Cyanide & Happiness                               | https://explosm.net                          | 1.089s |        |
+| ✅        | CyComi                                            | https://cycomi.com                           | 1.107s |        |
+| ✅        | Cyrisia                                           | https://cyrisia.com                          | 2.941s |        |
+| ✅        | D9 Comics                                         | https://d9comics.com                         | 0.370s |        |
+| ✅        | DamCoNuong                                        | https://damconuong.cafe                      | 0.770s |        |
+| ✅        | Danke fürs Lesen                                  | https://danke.moe                            | 1.656s |        |
+| ✅        | Dark Legacy Comics                                | https://www.darklegacycomics.com             | 2.248s |        |
+| ✅        | Dark Science                                      | https://dresdencodak.com                     | 2.933s |        |
+| ✅        | Darths & Droids                                   | https://www.darthsanddroids.net              | 0.614s |        |
+| ✅        | Dashtoon                                          | https://dashtoon.com                         | 0.835s |        |
+| ✅        | Dassou Scan                                       | https://dassouscan.com                       | 6.567s |        |
+| ✅        | Dat-Gar Scan                                      | https://datgarscanlation.blogspot.com        | 0.785s |        |
+| ✅        | DB New Hope                                       | https://dbnewhope.com                        | 1.925s |        |
+| ✅        | DC Universe Infinite                              | https://www.dcuniverseinfinite.com           | 1.209s |        |
+| ✅        | Death Toll Scans                                  | https://reader.deathtollscans.net            | 2.586s |        |
+| ✅        | Decadence Scans                                   | https://reader.decadencescans.com            | 1.835s |        |
+| ✅        | DeDe                                              | https://www.dede.city                        | 4.644s |        |
+| ✅        | DesireScans                                       | https://desirescans.com                      | 1.082s |        |
+| ✅        | Despair Manga                                     | https://despair-world.com                    | 0.820s |        |
+| ✅        | Desu                                              | https://desu.uno                             | 2.783s |        |
+| ✅        | DGManga                                           | https://dgmanga.app                          | 0.843s |        |
+| ✅        | DiamondFansub                                     | https://diamondfansub.com                    | 1.515s |        |
+| ✅        | Digimon Web                                       | https://digimon.net                          | 5.707s |        |
+| ✅        | Dilar                                             | https://dilar.tube                           | 0.581s |        |
+| ✅        | Dilib                                             | https://dilib.vn                             | 6.503s |        |
+| ✅        | Diva Scans                                        | https://divascans.org                        | 1.301s |        |
+| ✅        | DLsite                                            | https://www.dlsite.com                       | 0.573s |        |
+| ✅        | DocTruyen5s                                       | https://manga.io.vn                          | 1.603s |        |
+| ✅        | Dojing.net                                        | https://dojing.net                           | 0.278s |        |
+| ✅        | DokiBL                                            | https://dokibl.com                           | 0.495s |        |
+| ✅        | DokiBL                                            | https://dokibl.com/id                        | 0.281s |        |
+| ✅        | Dongman Manhua                                    | https://www.dongmanmanhua.cn                 | 6.332s |        |
+| ✅        | Doodmanga                                         | https://www.doodmanga.com                    | 11s    |        |
+| ✅        | Doro Toons                                        | https://dorotoons.com                        | 3.940s |        |
+| ✅        | DouDouDoujin                                      | https://doudoudoujin.com                     | 3.473s |        |
+| ✅        | Doujin Moon                                       | https://doujinmoon.com                       | 0.471s |        |
+| ✅        | Doujin-Lc                                         | https://doujin-lc.net                        | 0.561s |        |
+| ✅        | Doujin69                                          | https://doujin69.com                         | 0.469s |        |
+| ✅        | Doujindesu                                        | https://doujin.desu.xxx                      | 0.781s |        |
+| ✅        | DoujinHentai                                      | https://doujinhentai.net                     | 1.204s |        |
+| ✅        | Doujins                                           | https://doujins.com                          | 2.472s |        |
+| ✅        | DoujinsHell                                       | https://doujinshell.net                      | 2.907s |        |
+| ✅        | Doujinx-H                                         | https://doujinx-h.com                        | 0.557s |        |
+| ✅        | DoujinZa                                          | https://doujinza.com                         | 0.716s |        |
+| ✅        | Doujiva                                           | https://doujiva.com                          | 0.995s |        |
+| ✅        | Dragon Ball Multiverse                            | https://www.dragonball-multiverse.com        | 3.986s |        |
+| ✅        | Dragon Ball Multiverse Parody                     | https://www.dragonball-multiverse.com        | 2.175s |        |
+| ✅        | DragonTranslation.org                             | https://dragontranslation.org                | 0.672s |        |
+| ✅        | Drake Scans                                       | https://drakecomic.net                       | 1.165s |        |
+| ✅        | DreamTeams Scans                                  | https://dreamteams.ink                       | 1.485s |        |
+| ✅        | Drope Scan                                        | https://beta.dropescan.com                   | 1.115s |        |
+| ✅        | Duck Scans                                        | https://duckscans.com                        | 1.597s |        |
+| ✅        | Duskoryvile                                       | https://duskoryvile.com                      | 1.409s |        |
+| ✅        | DxD Fansub                                        | https://dxdfansub.com                        | 2.222s |        |
+| ✅        | Dynasty                                           | https://manhuako.net                         | 1.381s |        |
+| ✅        | Dynasty Scans                                     | https://dynasty-scans.com                    | 2.314s |        |
+| ✅        | e621                                              | https://e621.net                             | 0.484s |        |
+| ✅        | EAHentai                                          | https://eahentai.com                         | 0.413s |        |
+| ✅        | eBookJapan                                        | https://ebookjapan.yahoo.co.jp               | 4.965s |        |
+| ✅        | Ecchi-Doujin                                      | https://ecchi-doujin.com                     | 1.732s |        |
+| ✅        | Eggplants                                         | https://eggplants.net                        | 0.914s |        |
+| ✅        | Ego Toons                                         | https://egotoons.com                         | 0.412s |        |
+| ✅        | El Goonish Shive                                  | https://www.egscomics.com                    | 4.294s |        |
+| ✅        | El Shonen Semanal                                 | https://mangas.shonensemanal.cc              | 0.780s |        |
+| ✅        | El Vosque                                         | https://elvosque.es                          | 3.123s |        |
+| ✅        | Elan School                                       | https://elan.school                          | 2.214s |        |
+| ✅        | Elf Toon                                          | https://elftoon.net                          | 6.765s |        |
+| ✅        | Elite Babes                                       | https://www.elitebabes.com                   | 0.679s |        |
+| ✅        | emaqi                                             | https://emaqi.com                            | 2.128s |        |
+| ✅        | Emperor Scan                                      | https://imperiomanhwa.com                    | 0.443s |        |
+| ✅        | Empire Webtoon                                    | https://webtoonempire-bl.com                 | 1.192s |        |
+| ✅        | EnchiladaScan                                     | https://enchiladascan.github.io/enchiladaweb | 0.482s |        |
+| ✅        | Eris Scans                                        | https://erisscans.com                        | 1.208s |        |
+| ✅        | Erofus                                            | https://www.erofus.com                       | 6.182s |        |
+| ✅        | EShadow                                           | https://shadowss.net                         | 2.540s |        |
+| ✅        | EternalMangas                                     | https://eternalmangas.org                    | 0.621s |        |
+| ✅        | Euphoria Scan                                     | https://euphoriascan.com                     | 1.349s |        |
+| ✅        | Eva Scans                                         | https://evascans.net                         | 0.907s |        |
+| ✅        | Everia.club                                       | https://everia.club                          | 0.560s |        |
+| ✅        | EveriaClub (unoriginal)                           | https://www.everiaclub.com                   | 4.600s |        |
+| ✅        | ExHentai.net.br                                   | https://exhentai.net.br                      | 0.909s |        |
+| ✅        | Existential Comics                                | https://existentialcomics.com                | 3.886s |        |
+| ✅        | Extra Fabulous Comics                             | https://www.extrafabulouscomics.com          | 0.413s |        |
+| ✅        | EZmanga                                           | https://ezmanga.org                          | 0.774s |        |
+| ✅        | FaichiSubs                                        | https://faichisubs.com                       | 1.200s |        |
+| ✅        | Falco Scan                                        | https://falcoscan.net                        | 1.455s |        |
+| ✅        | Fanon                                             | https://www.fanon.co                         | 2.672s |        |
+| ✅        | Fansubs.cat                                       | https://manga.fansubs.cat                    | 8.543s |        |
+| ✅        | FapManga                                          | https://fapmanga.com                         | 0.843s |        |
+| ✅        | Fastest Manga                                     | https://www.fastestmanga.com/ar              | 1.857s |        |
+| ✅        | Fastest Manga                                     | https://www.fastestmanga.com/en              | 0.833s |        |
+| ✅        | Fastest Manga                                     | https://www.fastestmanga.com/tr              | 1.488s |        |
+| ✅        | Faust                                             | https://faust-web.com                        | 0.876s |        |
+| ✅        | Feel Web                                          | https://feelweb.jp                           | 5.659s |        |
+| ✅        | Femjoy Hunter                                     | https://www.femjoyhunter.com                 | 0.989s |        |
+| ✅        | Fenix Project                                     | https://fenixproject.website                 | 2.679s |        |
+| ✅        | Fin Manga                                         | https://www.fin-manga.com                    | 0.834s |        |
+| ✅        | Flame Comics                                      | https://flamecomics.xyz                      | 0.808s |        |
+| ✅        | Flash-Manga                                       | https://www.flash-manga.net                  | 0.913s |        |
+| ✅        | Fleur Blanche                                     | https://squadxfbs.com                        | 7.162s |        |
+| ✅        | Fliptru                                           | https://fliptru.com.br                       | 1.006s |        |
+| ✅        | Flores Scans                                      | https://floresscans.com                      | 1.735s |        |
+| ✅        | Flower Comics                                     | https://flowercomics.jp                      | 2.705s |        |
+| ✅        | FlowerManga.net                                   | https://flowermangas.net                     | 1.365s |        |
+| ✅        | FMTEAM                                            | https://fmteam.fr                            | 3.862s |        |
+| ✅        | FoamGirl                                          | https://foamgirl.net                         | 0.910s |        |
+| ✅        | FokaScans                                         | https://fokascans.pages.dev                  | 0.398s |        |
+| ✅        | Free Adult Comix                                  | https://freeadultcomix.com                   | 1.445s |        |
+| ✅        | Fropi                                             | https://fropi.net                            | 1.307s |        |
+| ✅        | FSI Comics                                        | https://de.fsicomics.com                     | 1.207s |        |
+| ✅        | FSI Comics                                        | https://es.fsicomics.com                     | 1.071s |        |
+| ✅        | FSI Comics                                        | https://fr.fsicomics.com                     | 2.151s |        |
+| ✅        | FSI Comics                                        | https://fsicomics.com                        | 0.838s |        |
+| ✅        | FSI Comics                                        | https://it.fsicomics.com                     | 1.309s |        |
+| ✅        | FSI Comics                                        | https://pt.fsicomics.com                     | 1.731s |        |
+| ✅        | FTV Hunter                                        | https://www.ftvhunter.com                    | 0.311s |        |
+| ✅        | Funktoon                                          | https://funktoon.com                         | 3.489s |        |
+| ✅        | FuryoSquad                                        | https://www.furyosociety.com                 | 1.048s |        |
+| ✅        | Futapo                                            | https://futapo.com                           | 0.442s |        |
+| ✅        | GakaMangas                                        | https://gakamangas.com                       | 3.494s |        |
+| ✅        | Gallery Epic                                      | https://galleryepic.com                      | 1.573s |        |
+| ✅        | Gangan Online                                     | https://www.ganganonline.com                 | 5.837s |        |
+| ✅        | GANMA!                                            | https://ganma.jp                             | 2.043s |        |
+| ✅        | Gaoqingpao                                        | https://www.gaoqingpao.com                   | 2.555s |        |
+| ✅        | Gcomics                                           | https://gcomics.online                       | 1.757s |        |
+| ✅        | Geass Comics                                      | https://geasscomics.xyz                      | 1.315s |        |
+| ✅        | GEDE Comix                                        | https://gedecomix.com                        | 0.528s |        |
+| ✅        | Gelbooru                                          | https://gelbooru.com                         | 1.829s |        |
+| ✅        | Gensura                                           | https://gensura.net                          | 2.418s |        |
+| ✅        | Genz Toons                                        | https://genztoons.net                        | 1.432s |        |
+| ✅        | GhosToon                                          | https://ghostoon.com                         | 1.827s |        |
+| ✅        | Gibiverso                                         | https://gibiverso.com                        | 1.711s |        |
+| ✅        | GlobalComix                                       | https://globalcomix.com                      | 0.544s |        |
+| ✅        | GoComics                                          | https://www.gocomics.com                     | 1.732s |        |
+| ✅        | God-Doujin                                        | https://god-doujin.com                       | 1.241s |        |
+| ✅        | Goda                                              | https://manhuascans.org                      | 0.645s |        |
+| ✅        | GoDa漫画                                            | https://baozimh.org                          | 0.752s |        |
+| ✅        | GoDa漫画                                            | https://bzmh.org                             | 0.284s |        |
+| ✅        | GoDa漫画                                            | https://g-mh.org                             | 0.939s |        |
+| ✅        | GoDa漫画                                            | https://godamh.com                           | 0.655s |        |
+| ✅        | GoDa漫画                                            | https://m.baozimh.one                        | 0.552s |        |
+| ✅        | GoDa漫画                                            | https://m.g-mh.org                           | 0.493s |        |
+| ✅        | GodhMan                                           | https://www.godhman.net                      | 0.533s |        |
+| ✅        | GoodToon                                          | https://www.goodtoon018.com                  | 2.099s |        |
+| ✅        | Goon Scans                                        | https://goonscans.org                        | 0.943s |        |
+| ✅        | Goraku Web                                        | https://gorakuweb.com                        | 0.677s |        |
+| ✅        | Gourmet Scans                                     | https://gourmetsupremacy.com                 | 1.059s |        |
+| ✅        | Grabber Zone                                      | https://grabber.zone                         | 1.529s |        |
+| ✅        | Grrl Power Comic                                  | https://www.grrlpowercomic.com               | 8.434s |        |
+| ✅        | GTO The Great Site                                | https://reader.gtothegreatsite.net           | 0.391s |        |
+| ✅        | Gunnerkrigg Court                                 | https://www.gunnerkrigg.com                  | 0.875s |        |
+| ✅        | Guya                                              | https://guya.cubari.moe                      | 0.508s |        |
+| ✅        | Gölge Bahçesi                                     | https://golgebahcesi.com                     | 1.163s |        |
+| ✅        | H-Comic                                           | https://h-comic.com                          | 2.603s |        |
+| ✅        | Hachirumi                                         | https://hachirumi.com                        | 1.143s |        |
+| ✅        | Hades no Fansub                                   | https://lectorhades.latamtoon.com            | 2.286s |        |
+| ✅        | Hakusensha e-net                                  | https://www.hakusensha-e.net                 | 2.627s |        |
+| ✅        | Hana Book                                         | https://www.hana-book.fr                     | 1.174s |        |
+| ✅        | HangTruyenOnline                                  | https://hangtruyen.online                    | 4.038s |        |
+| ✅        | HANMAN18                                          | https://hanman18.com                         | 0.725s |        |
+| ✅        | HariManga.co.uk                                   | https://www.harimanga.co.uk                  | 0.603s |        |
+| ✅        | Hatsu                                             | https://new.hatsu.to                         | 1.499s |        |
+| ✅        | Hayalistic                                        | https://hayalistic.online                    | 1.619s |        |
+| ✅        | HD Porn Comics                                    | https://hdporncomics.com                     | 1.044s |        |
+| ✅        | HeavenManga                                       | https://heavenmanga.com                      | 1.042s |        |
+| ✅        | HenChan                                           | https://xxl.hentaichan.live                  | 3.373s |        |
+| ✅        | Hentai Comics                                     | https://hentaicomics.biz                     | 0.506s |        |
+| ✅        | Hentai Crot                                       | https://hentaicrot.com                       | 0.798s |        |
+| ✅        | Hentai da Tia                                     | https://hentaidatia.com                      | 1.029s |        |
+| ✅        | Hentai Desi                                       | https://hentaidesi.com                       | 1.769s |        |
+| ✅        | Hentai Fusion                                     | https://hentaifusion.me                      | 0.549s |        |
+| ✅        | Hentai ITA                                        | https://hentai-ita.net                       | 4.511s |        |
+| ✅        | Hentai Kai                                        | https://hentaikai.com                        | 1.374s |        |
+| ✅        | Hentai Origines                                   | https://hentai-origines.com                  | 0.642s |        |
+| ✅        | Hentai Scan Reader                                | https://hentai.scanreader.net                | 2.200s |        |
+| ✅        | Hentai Season                                     | https://hentaiseason.com                     | 0.953s |        |
+| ✅        | Hentai Teca                                       | https://hentaiteca.online                    | 1.437s |        |
+| ✅        | Hentai Tokyo                                      | https://hentaitokyo.net                      | 1.495s |        |
+| ✅        | Hentai Yaoi                                       | https://hentaiyaoi.net                       | 0.953s |        |
+| ✅        | Hentai Zone                                       | https://hentaizone.me                        | 0.556s |        |
+| ✅        | Hentai-One                                        | https://hentai-one.com                       | 0.882s |        |
+| ✅        | Hentai-Scantrad                                   | https://hentai-scantrad.org                  | 0.904s |        |
+| ✅        | Hentai.cat                                        | https://manga.hentai.cat                     | 4.501s |        |
+| ✅        | Hentai.yoga                                       | https://hentai.yoga                          | 1.273s |        |
+| ✅        | Hentai1.io                                        | https://hentai1.io                           | 1.424s |        |
+| ✅        | Hentai18                                          | https://hentai18.net                         | 0.890s |        |
+| ✅        | Hentai20 (Unoriginal)                             | https://hentai20.lol                         | 1.325s |        |
+| ✅        | Hentai20.ink (unoriginal)                         | https://www.hentai20.ink                     | 1.543s |        |
+| ✅        | Hentai4Free                                       | https://hentai4free.net                      | 0.628s |        |
+| ✅        | HentaiArchive                                     | https://www.hentai-archive.com               | 2.534s |        |
+| ✅        | HentaiBox                                         | https://hentaibox.top                        | 1.072s |        |
+| ✅        | HentaiClap                                        | https://hentaiclap.com                       | 0.542s |        |
+| ✅        | HentaiDad                                         | https://hentaidad.com                        | 0.937s |        |
+| ✅        | HentaiDeck                                        | https://hentaideck.com                       | 1.587s |        |
+| ✅        | HentaiEnvy                                        | https://hentaienvy.com                       | 1.134s |        |
+| ✅        | HentaiEra                                         | https://hentaiera.com                        | 1.046s |        |
+| ✅        | HentaiFantasy                                     | https://hentaifantasy.it                     | 2.843s |        |
+| ✅        | HentaiFC                                          | https://hentaifc.com                         | 7.118s |        |
+| ✅        | HentaiForce                                       | https://hentaiforce.net                      | 3.149s |        |
+| ✅        | HentaiFox                                         | https://hentaifox.com                        | 0.792s |        |
+| ✅        | HentaiHere                                        | https://hentaihere.com                       | 0.446s |        |
+| ✅        | HentaiKun                                         | https://hentaikun.com                        | 0.275s |        |
+| ✅        | HentaiLib                                         | https://hentailib.me                         | 3.333s |        |
+| ✅        | HentaiMode                                        | https://hentaimode.com                       | 0.677s |        |
+| ✅        | HentaiNexus                                       | https://hentainexus.com                      | 1.061s |        |
+| ✅        | HentaiPaw                                         | https://hentaipaw.com                        | 0.392s |        |
+| ✅        | HentaiPill                                        | https://hentaipill.com                       | 4.254s |        |
+| ✅        | HentaiRead.io                                     | https://hentairead.io                        | 1.003s |        |
+| ✅        | HentaiRox                                         | https://hentairox.com                        | 1.556s |        |
+| ✅        | HentaiRun                                         | https://hentairun.com                        | 0.742s |        |
+| ✅        | HentaiThai                                        | https://hentaithai.com                       | 0.162s |        |
+| ✅        | HentaiThai.net                                    | https://hentaithai.net                       | 0.387s |        |
+| ✅        | HentaiTnT                                         | https://hentaitnt.net                        | 1.834s |        |
+| ✅        | HentaiUkr                                         | https://hentaiukr.com                        | 1.365s |        |
+| ✅        | HentaiVNReal                                      | https://hentaivnreal.com                     | 1.163s |        |
+| ✅        | HentaiXComic                                      | https://hentaixcomic.com                     | 0.901s |        |
+| ✅        | HentaiXDickgirl                                   | https://hentaixdickgirl.com                  | 1.026s |        |
+| ✅        | HentaiXYuri                                       | https://hentaixyuri.com                      | 0.888s |        |
+| ✅        | HentaiZap                                         | https://hentaizap.com                        | 1.030s |        |
+| ✅        | HentaiZone                                        | https://hentaizone.xyz                       | 1.172s |        |
+| ✅        | HentaiZone (Beta)                                 | https://beta.hentaizone.xyz                  | 1.212s |        |
+| ✅        | Hentara                                           | https://hentara.com                          | 0.579s |        |
+| ✅        | Hikarinagi                                        | https://www.hikarinagi.org                   | 2.736s |        |
+| ✅        | Hipercool                                         | https://lerhentais.com                       | 1.062s |        |
+| ✅        | History of Hyrule                                 | https://historyofhyrule.com                  | 2.833s |        |
+| ✅        | Hive Scans                                        | https://hivetoons.org                        | 1.099s |        |
+| ✅        | Hiveworks Comics                                  | https://hiveworkscomics.com                  | 2.484s |        |
+| ✅        | HM2D                                              | https://doujindistrict.com                   | 0.994s |        |
+| ✅        | HNI-Scantrad                                      | https://hni-scantrad.net                     | 2.730s |        |
+| ✅        | HOLONOMETRIA                                      | https://holoearth.com                        | 1.959s |        |
+| ✅        | Holotoon                                          | https://holodek.run                          | 1.990s |        |
+| ✅        | Holy Scans                                        | https://holyscans.com.tr                     | 0.601s |        |
+| ✅        | HoneyManga                                        | https://honey-manga.com.ua                   | 2.637s |        |
+| ✅        | Honeytoon                                         | https://honeytoon.com                        | 5.874s |        |
+| ✅        | Honkai Impact 3rd                                 | https://manga.honkaiimpact3.com              | 2.206s |        |
+| ✅        | Hora Hentai                                       | https://horahentai.com                       | 0.893s |        |
+| ✅        | Hot Cabaret Scan                                  | https://hotcabaretscan.com                   | 1.520s |        |
+| ✅        | Hot Manga                                         | https://www.hot-manga.fr                     | 5.718s |        |
+| ✅        | Hotleak                                           | https://hotleak.vip                          | 1.117s |        |
+| ✅        | House Of Otakus                                   | https://houseofotakusv2.xyz                  | 0.480s |        |
+| ✅        | HQ de Sexo                                        | https://www.hqdesexo.com                     | 2.023s |        |
+| ✅        | Hunlight Comics                                   | https://hunlightcomics.com                   | 1.271s |        |
+| ✅        | Hunters Scan                                      | https://readhunters.xyz                      | 0.880s |        |
+| ✅        | Hwago                                             | https://01.hwago.com                         | 0.990s |        |
+| ✅        | Hyakuro Translations                              | https://hyakuro.net                          | 2.483s |        |
+| ✅        | HYPERCOMIC                                        | https://play.hypercomic.io                   | 9.286s |        |
+| ✅        | I Roved Out                                       | https://www.irovedout.com                    | 11s    |        |
+| ✅        | I Think I Like You                                | https://ithinkilikeyou.net                   | 2.818s |        |
+| ✅        | Ichicomi                                          | https://ichicomi.com                         | 2.452s |        |
+| ✅        | Ichijou Translations                              | https://ichijoutranslations.com              | 0.999s |        |
+| ✅        | Idol. gravureprincess .date                       | https://idol.gravureprincess.date            | 0.658s |        |
+| ✅        | Ikigai Mangas                                     | https://visualikigai.cmpunjabrashancard.pk   | 0.628s |        |
+| ✅        | Ikiru                                             | https://v1.ikiru.ws                          | 1.538s |        |
+| ✅        | ILikeComix                                        | https://ilikecomix.com                       | 1.315s |        |
+| ✅        | IMHentai                                          | https://imhentai.xxx                         | 0.984s |        |
+| ✅        | IndianManga                                       | https://indianmanga.com                      | 1.981s |        |
+| ✅        | IndiManga                                         | https://indimanga.in                         | 17s    |        |
+| ✅        | Infinite-Scan                                     | https://www.infinite-scan.com                | 4.271s |        |
+| ✅        | InfinityScans                                     | https://infinityscans.org                    | 1.134s |        |
+| ✅        | Inkora                                            | https://inkora.spacely.tech                  | 1.196s |        |
+| ✅        | INKR                                              | https://comics.inkr.com                      | 5.981s |        |
+| ✅        | InkStory                                          | https://inkstory.net                         | 3.011s |        |
+| ✅        | Inkwell                                           | https://inkwelt.xyz                          | 1.696s |        |
+| ✅        | InManga                                           | https://inmanga.com                          | 1.728s |        |
+| ✅        | Inmortal Scan                                     | https://scan-inmortal.com                    | 1.247s |        |
+| ✅        | InsanosScan                                       | https://insanoslibrary.com                   | 0.671s |        |
+| ✅        | Instahentai                                       | https://instahentai.com                      | 0.589s |        |
+| ✅        | Internet Archive                                  | https://archive.org                          | 1.418s |        |
+| ✅        | Inventario Oculto                                 | https://inventariooculto.com                 | 0.605s |        |
+| ✅        | Iro Manga                                         | https://iromanga.com                         | 0.597s |        |
+| ✅        | J-Novel                                           | https://j-novel.club                         | 0.585s |        |
+| ✅        | JabraScan                                         | https://jabrascan.net                        | 5.869s |        |
+| ✅        | Jago Dibuja                                       | https://jagodibuja.com                       | 2.443s |        |
+| ✅        | JComic                                            | https://jcomic.net                           | 1.178s |        |
+| ✅        | Jeaz Scans                                        | https://lectorhub.j5z.xyz                    | 1.263s |        |
+| ✅        | Jelly Comics                                      | https://jellycomics.online                   | 1.193s |        |
+| ✅        | Jestful                                           | https://jestful.net                          | 0.900s |        |
+| ✅        | JJCOS                                             | https://jjcos.com                            | 0.903s |        |
+| ✅        | Jmanga                                            | https://jmanga.review                        | 1.194s |        |
+| ✅        | Joymii Hub                                        | https://www.joymiihub.com                    | 1.068s |        |
+| ✅        | Juin Jutsu Team Reader                            | https://www.juinjutsureader.ovh              | 1.308s |        |
+| ✅        | Jump Rookie!                                      | https://rookie.shonenjump.com                | 2.179s |        |
+| ✅        | Jump Toon                                         | https://jumptoon.com                         | 3.250s |        |
+| ✅        | Junmeitu                                          | https://meijuntu.com                         | 1.339s |        |
+| ✅        | K Manga                                           | https://kmanga.kodansha.com                  | 3.500s |        |
+| ✅        | Kaiji Manga Online                                | https://w9.kaijimanga.com                    | 1.139s |        |
+| ✅        | Kairatoon                                         | https://kairatoon.net                        | 1.611s |        |
+| ✅        | KakaoPage                                         | https://page.kakao.com                       | 0.914s |        |
+| ✅        | Kaktustoon                                        | https://kaktustoon.com                       | 1.210s |        |
+| ✅        | KaliScans.org (unoriginal)                        | https://kaliscans.org                        | 1.066s |        |
+| ✅        | Kami Sama Explorer                                | https://leitor.kamisama.com.br               | 1.149s |        |
+| ✅        | Kanzenin                                          | https://kanzenin.info                        | 1.236s |        |
+| ✅        | Karh Scans                                        | https://karh.org                             | 0.977s |        |
+| ✅        | KariKari                                          | https://karikari.app                         | 1.175s |        |
+| ✅        | Kawii Manga                                       | https://kawaiimanga.org                      | 0.831s |        |
+| ✅        | Kayn Scans                                        | https://kaynscans.com                        | 1.470s |        |
+| ✅        | Kazoku Den                                        | https://www.kazokuden.com                    | 2.645s |        |
+| ✅        | Keenspot TwoKinds                                 | https://twokinds.keenspot.com                | 2.407s |        |
+| ✅        | Kemono                                            | https://kemono.cr                            | 5.070s |        |
+| ✅        | Kemono Café                                       | https://kemono.cafe                          | 1.792s |        |
+| ✅        | Kensscan                                          | https://kensscan.com                         | 0.759s |        |
+| ✅        | KeroScans                                         | https://keroscans.net                        | 0.985s |        |
+| ✅        | Kewn Scans                                        | https://kewnscans.org                        | 0.345s |        |
+| ✅        | KhoTruyen                                         | https://khotruyen.site                       | 1.504s |        |
+| ✅        | KillSixBillionDemons                              | https://killsixbilliondemons.com             | 3.006s |        |
+| ✅        | King of Shojo                                     | https://kingofshojo.com                      | 1.122s |        |
+| ✅        | KingComiX                                         | https://kingcomix.com                        | 1.083s |        |
+| ✅        | KingsManga                                        | https://www.kingsmanga.net                   | 1.174s |        |
+| ✅        | Kiraboshi                                         | https://kirapo.jp                            | 3.189s |        |
+| ✅        | KiraKira                                          | https://truyenkira.net                       | 0.829s |        |
+| ✅        | Kiryuu                                            | https://v8.kiryuu.to                         | 0.704s |        |
+| ✅        | KissLove                                          | https://klz9.com                             | 1.045s |        |
+| ✅        | Kissmanga.in                                      | https://kissmanga.in                         | 1.878s |        |
+| ✅        | KissRaw                                           | https://kissraw.com                          | 5.343s |        |
+| ✅        | Kitsune Dawn                                      | https://kitsunedawn.com                      | 1.210s |        |
+| ✅        | Kiutaku                                           | https://kiutaku.com                          | 5.804s |        |
+| ✅        | Klmanga                                           | https://klmanga.bond                         | 1.966s |        |
+| ✅        | Klto9                                             | https://klto9.com                            | 0.967s |        |
+| ✅        | Kmansin09                                         | https://kmansin09.top                        | 1.452s |        |
+| ✅        | Koakuma                                           | https://koakuma.moe                          | 0.654s |        |
+| ✅        | Koakuma                                           | https://koakuma.si                           | 0.819s |        |
+| ✅        | Kodansha                                          | https://kodansha.us                          | 0.229s |        |
+| ✅        | Kokkokutei Scan KT                                | https://kokkokuteisukyankt.blogspot.com      | 0.379s |        |
+| ✅        | KokoMangas                                        | https://kokomangas.com                       | 1.995s |        |
+| ✅        | Komiic                                            | https://komiic.cc                            | 0.717s |        |
+| ✅        | Komiic                                            | https://komiic.com                           | 1.029s |        |
+| ✅        | Komik AV                                          | https://komikav.net                          | 1.001s |        |
+| ✅        | Komik Dewasak                                     | https://komikdewasa.mom                      | 1.163s |        |
+| ✅        | Komik Next G Online                               | https://komiknextgonline.com                 | 1.284s |        |
+| ✅        | Komik Station                                     | https://komikstation.org                     | 2.907s |        |
+| ✅        | Komikindo                                         | https://komikindo.blog                       | 1.247s |        |
+| ✅        | KomikIndoID                                       | https://komikindo.sh                         | 0.543s |        |
+| ✅        | Komikmu                                           | https://komikmu.top                          | 2.286s |        |
+| ✅        | Komiko                                            | https://www.komiko.io                        | 2.497s |        |
+| ✅        | KomikRealm                                        | https://komikrealm.org                       | 1.131s |        |
+| ✅        | Komiktap                                          | https://komiktap.info                        | 1.676s |        |
+| ✅        | Komiku.com                                        | https://01.komiku.asia                       | 1.169s |        |
+| ✅        | Komiwa                                            | https://www.komiwa.net                       | 0.212s |        |
+| ✅        | Komix                                             | https://komix.to                             | 2.060s |        |
+| ✅        | Koreli Scans                                      | https://www.nabicix.com                      | 1.007s |        |
+| ✅        | KSGroupScans                                      | https://ksgroupscans.com                     | 1.710s |        |
+| ✅        | Kumanga                                           | https://www.kumanga.com                      | 0.883s |        |
+| ✅        | KumaPoi                                           | https://kumapoi.cc                           | 0.537s |        |
+| ✅        | Kun Manga Online                                  | https://www.kunmanga.online                  | 0.555s |        |
+| ✅        | KunManga.co.uk                                    | https://www.kunmanga.co.uk                   | 0.881s |        |
+| ✅        | Kurage Bunch                                      | https://kuragebunch.com                      | 4.026s |        |
+| ✅        | KuraManga                                         | https://kuramanga.com                        | 0.820s |        |
+| ✅        | Kuro Manga                                        | https://kuromanga.id                         | 1.996s |        |
+| ✅        | Kuroi Manga                                       | https://www.kuroimanga.site                  | 2.316s |        |
+| ✅        | KuroToon                                          | https://kurotoon.com                         | 0.864s |        |
+| ✅        | Kusowanka                                         | https://kusowanka.com                        | 1.211s |        |
+| ✅        | L'orange Team                                     | https://lorangeteam.art                      | 1.110s |        |
+| ✅        | LanorTrad                                         | https://lanortrad.com                        | 0.361s |        |
+| ✅        | Lapkzone                                          | https://lapkzone.com                         | 0.742s |        |
+| ✅        | Lava Scans                                        | https://lavascans.com                        | 1.440s |        |
+| ✅        | Lavinia Fansub                                    | https://laviniafansub.my                     | 1.666s |        |
+| ✅        | Lector Asteria                                    | https://visor.chifa-tong.online              | 2.019s |        |
+| ✅        | Lector Hentai                                     | https://lectorhentai.com                     | 2.024s |        |
+| ✅        | LectorJPG                                         | https://visorjpg.lat                         | 0.770s |        |
+| ✅        | LectorManga.lat                                   | https://lector-mangas.lat                    | 1.033s |        |
+| ✅        | LectorXD                                          | https://lectorxd.com                         | 0.839s |        |
+| ✅        | LeerCapitulo                                      | https://www.leercapitulo.co                  | 0.851s |        |
+| ✅        | LeerMangaEsp                                      | https://mangalect.org                        | 1.624s |        |
+| ✅        | LeerManhwas                                       | https://leermanhwas.com                      | 0.798s |        |
+| ✅        | LeesinComic                                       | https://leesincomic.com                      | 1.061s |        |
+| ✅        | Leitura Mangá                                     | https://leituramanga.net                     | 1.010s |        |
+| ✅        | Lemoon                                            | https://lemoon.io                            | 1.713s |        |
+| ✅        | Les Poroiniens                                    | https://lesporoiniens.org                    | 0.377s |        |
+| ✅        | Leslie&Victims                                    | https://leslie-victims.pages.dev             | 0.456s |        |
+| ✅        | Lethe Scans                                       | https://www.lethescans.com                   | 3.529s |        |
+| ✅        | Lezhin                                            | https://www.lezhin.es                        | 8.763s |        |
+| ✅        | Lezhin                                            | https://www.lezhinde.com                     | 3.612s |        |
+| ✅        | Lezhin                                            | https://www.lezhinfr.com                     | 2.193s |        |
+| ✅        | Lezhin                                            | https://www.lezhinth.com                     | 3.179s |        |
+| ✅        | Lezhin Comics                                     | https://lezhin.jp                            | 3.013s |        |
+| ✅        | Lezhin Comics                                     | https://www.lezhin.com                       | 3.073s |        |
+| ✅        | Lezhin Comics                                     | https://www.lezhinus.com                     | 3.078s |        |
+| ✅        | LGBToon                                           | https://lgbtoon.com                          | 0.469s |        |
+| ✅        | lHentai (unoriginal)                              | https://lhentai.com                          | 1.111s |        |
+| ✅        | LHTranslation                                     | https://lhtranslation.net                    | 1.715s |        |
+| ✅        | LikeMangas (unoriginal)                           | https://likemangas.org                       | 1.301s |        |
+| ✅        | Lily Manga                                        | https://lilymanga.net                        | 2.579s |        |
+| ✅        | LinkManga                                         | https://linkmanga.com                        | 1.295s |        |
+| ✅        | Little Tyrant                                     | https://tiraninha.world                      | 3.968s |        |
+| ✅        | Loading Artist                                    | https://loadingartist.com                    | 5.937s |        |
+| ✅        | Lolivault                                         | https://lector.lolivault.net                 | 5.623s |        |
+| ✅        | LoLoBun                                           | https://www.lolobun.com                      | 3.541s |        |
+| ✅        | LoppyToon                                         | https://loppytoonn.com                       | 1.717s |        |
+| ✅        | Love4u                                            | https://love4u.net                           | 1.016s |        |
+| ✅        | Lovesjane Scans                                   | https://lovesjane.site                       | 3.367s |        |
+| ✅        | Luminare Translations                             | https://luminaretranslations.com             | 1.671s |        |
+| ✅        | LumosKomik                                        | https://01.lumosgg.top                       | 2.020s |        |
+| ✅        | Luna Scans                                        | https://tuhafscans.com                       | 1.971s |        |
+| ✅        | Lunar Manga                                       | https://lunarx.cz                            | 1.340s |        |
+| ✅        | LuotTruyen                                        | https://luottruyen999.com                    | 1.878s |        |
+| ✅        | LupiTeam                                          | https://lupiteam.net                         | 1.049s |        |
+| ✅        | Luvaholic                                         | https://luvaholic.website                    | 2.924s |        |
+| ✅        | LXManga                                           | https://lxmanga.top                          | 2.213s |        |
+| ✅        | LxManga.org (unoriginal)                          | https://lxmanga.org                          | 1.809s |        |
+| ✅        | Madara Scans                                      | https://madarascans.net                      | 2.271s |        |
+| ✅        | MadaraDex                                         | https://madaradex.org                        | 1.672s |        |
+| ✅        | Magazine Pocket                                   | https://pocket.shonenmagazine.com            | 4.545s |        |
+| ✅        | MAGCOMI                                           | https://magcomi.com                          | 2.829s |        |
+| ✅        | Magical Translators                               | https://mahoushoujobu.com                    | 0.938s |        |
+| ✅        | Magus Manga                                       | https://magustoon.org                        | 0.559s |        |
+| ✅        | Mahouirexnohentaikarte                            | https://mahouirexnohentaikarte.com           | 1.504s |        |
+| ✅        | Maid - Manga                                      | https://www.maid.my.id                       | 2.672s |        |
+| ✅        | Manga  TV                                         | https://mangatv.net                          | 0.695s |        |
+| ✅        | Manga 18x                                         | https://manga18x.net                         | 0.602s |        |
+| ✅        | Manga Bahçesi                                     | https://mangabahcesi.com                     | 0.896s |        |
+| ✅        | Manga Club                                        | https://www.mangaclub.net                    | 1.705s |        |
+| ✅        | Manga Crab                                        | https://es.mangacrab.org                     | 0.358s |        |
+| ✅        | Manga Dass                                        | https://mangadass.com                        | 0.759s |        |
+| ✅        | Manga Demon                                       | https://demonicscans.org                     | 1.144s |        |
+| ✅        | Manga District                                    | https://mangadistrict.com                    | 1.008s |        |
+| ✅        | Manga Diyarı                                      | https://mangadiyari.com                      | 7.016s |        |
+| ✅        | Manga Drama                                       | https://mangadrama.com                       | 2.353s |        |
+| ✅        | Manga Eclipse                                     | https://mangaeclipse.com                     | 0.175s |        |
+| ✅        | Manga Kingdom                                     | https://comic.k-manga.jp                     | 4.608s |        |
+| ✅        | Manga Koma                                        | https://mangakoma01.top                      | 1.225s |        |
+| ✅        | Manga Kütüphanem                                  | https://mangakutuphanem.com                  | 1.985s |        |
+| ✅        | Manga Livre Blog                                  | https://mangalivre.blog                      | 0.543s |        |
+| ✅        | Manga Livre.to                                    | https://mangalivre.to                        | 0.717s |        |
+| ✅        | Manga Lotus (unoriginal)                          | https://mangalotus.com                       | 0.550s |        |
+| ✅        | Manga Million                                     | https://mangamillion.shueisha.co.jp          | 2.997s |        |
+| ✅        | Manga Mukai                                       | https://mangamukai.com                       | 2.953s |        |
+| ✅        | Manga Omega                                       | https://mangaomega.com                       | 3.813s |        |
+| ✅        | Manga One                                         | https://manga-one.com                        | 2.465s |        |
+| ✅        | Manga Online                                      | https://mangabr.blog                         | 1.188s |        |
+| ✅        | MANGA Plus by SHUEISHA                            | https://mangaplus.shueisha.co.jp             | 3.813s |        |
+| ✅        | MANGA Plus Creators by SHUEISHA                   | https://mangaplus-creators.jp                | 4.775s |        |
+| ✅        | MANGA Plus TV (unoriginal)                        | https://mangaplus.shueisha.tv                | 2.480s |        |
+| ✅        | Manga Ruhu                                        | https://ruhmanga.net                         | 1.455s |        |
+| ✅        | Manga Rw                                          | https://mangarw.com                          | 0.695s |        |
+| ✅        | Manga Saison                                      | https://mechacomi.jp                         | 2.368s |        |
+| ✅        | Manga Starz                                       | https://starzmanga.org                       | 0.777s |        |
+| ✅        | Manga Stop                                        | https://mangastop.net                        | 0.559s |        |
+| ✅        | Manga Tales                                       | https://www.mangatales.com                   | 6.280s |        |
+| ✅        | Manga Tepesi                                      | https://mangatepesi.com                      | 0.788s |        |
+| ✅        | Manga Time Square                                 | https://mangatime-square.com                 | 3.258s |        |
+| ✅        | Manga Trend                                       | https://mangatrend.org                       | 2.654s |        |
+| ✅        | Manga UP!                                         | https://global.manga-up.com                  | 2.649s |        |
+| ✅        | Manga UP! (Japan)                                 | https://www.manga-up.com                     | 3.285s |        |
+| ✅        | Manga Xiao Si                                     | https://mxs13.cc                             | 1.221s |        |
+| ✅        | Manga Xiao Si                                     | https://www.jjmh.top                         | 0.986s |        |
+| ✅        | Manga Xiao Si                                     | https://www.jjmhw2.top                       | 1.936s |        |
+| ✅        | Manga-5                                           | https://manga-5.com                          | 2.476s |        |
+| ✅        | Manga-Corporation                                 | https://manga-corporation.com                | 0.832s |        |
+| ✅        | MANGA-D                                           | https://manga-d.com                          | 1.468s |        |
+| ✅        | Manga-Lc                                          | https://manga-lc.net                         | 0.729s |        |
+| ✅        | Manga-Neko                                        | https://manga-neko.com                       | 1.487s |        |
+| ✅        | Manga-Park                                        | https://manga-park.com                       | 3.261s |        |
+| ✅        | Manga-Scantrad                                    | https://manga-scantrad.com                   | 1.079s |        |
+| ✅        | Manga-shi                                         | https://manga-shi.org                        | 2.764s |        |
+| ✅        | Manga-TH.Net                                      | https://manga-th.net                         | 0.260s |        |
+| ✅        | MANGA/in/UA                                       | https://manga.in.ua                          | 1.531s |        |
+| ✅        | Manga168                                          | https://manga168x.com                        | 1.180s |        |
+| ✅        | Manga18.Club                                      | https://manga18.club                         | 0.665s |        |
+| ✅        | Manga18.me                                        | https://manga18.me                           | 0.999s |        |
+| ✅        | Manga18fx                                         | https://manga18fx.com                        | 0.798s |        |
+| ✅        | Mangabat                                          | https://www.mangabats.com                    | 0.896s |        |
+| ✅        | MangaBlackCat                                     | https://mangablackcat.com                    | 1.566s |        |
+| ✅        | MangaBolt                                         | https://mangabolt.com                        | 0.959s |        |
+| ✅        | MangaBox                                          | https://www.mangabox.me                      | 4.339s |        |
+| ✅        | Mangabz                                           | http://yymanhua.com                          | 0.696s |        |
+| ✅        | Mangabz                                           | https://mangabz.com                          | 0.933s |        |
+| ✅        | Mangabz                                           | https://xmanhua.com                          | 1.483s |        |
+| ✅        | Mangabz                                           | https://yymanhua.com                         | 1.033s |        |
+| ✅        | MangaChan                                         | https://im.manga-chan.me                     | 4.008s |        |
+| ✅        | MangaCherri                                       | https://mangacherri.com                      | 3.032s |        |
+| ✅        | MangaciX                                          | https://mangacix.net                         | 0.919s |        |
+| ✅        | Mangack                                           | https://mangack.com                          | 0.531s |        |
+| ✅        | MangaCloud                                        | https://mangacloud.org                       | 1.688s |        |
+| ✅        | MangaCrazy                                        | https://mangacrazy.net                       | 0.491s |        |
+| ✅        | MangaDE                                           | https://mangade.io                           | 2.691s |        |
+| ✅        | MangaDenizi                                       | https://mangadenizi.net                      | 1.844s |        |
+| ✅        | MangaDex                                          | https://mangadex.org                         | 2.119s |        |
+| ✅        | MangaDNA                                          | https://mangadna.com                         | 1.288s |        |
+| ✅        | MangaDraft                                        | https://www.mangadraft.com                   | 4.126s |        |
+| ✅        | Mangadusleri                                      | https://mangadusleri.mom                     | 5.100s |        |
+| ✅        | MangaFire                                         | https://mangafire.to                         | 0.429s |        |
+| ✅        | MangaFlix                                         | https://mangaflix.net                        | 3.207s |        |
+| ✅        | Mangaforfree.com                                  | https://mangaforfree.com                     | 0.984s |        |
+| ✅        | MangaForFree.net                                  | https://mangaforfree.net                     | 1.608s |        |
+| ✅        | MangaFox                                          | https://fanfox.net                           | 0.924s |        |
+| ✅        | MangaFox.fun                                      | https://mangafox.fun                         | 1.304s |        |
+| ✅        | Mangafreak                                        | https://ww3.mangafreak.me                    | 6.050s |        |
+| ✅        | MangaGeko                                         | https://www.mgeko.cc                         | 0.939s |        |
+| ✅        | MangaGG                                           | https://mangagg.com                          | 4.268s |        |
+| ✅        | Mangago                                           | https://www.mangago.me                       | 1.001s |        |
+| ✅        | Mangahere                                         | https://www.mangahere.cc                     | 1.278s |        |
+| ✅        | MangaHere.onl                                     | https://mangahere.onl                        | 2.343s |        |
+| ✅        | MangaHome                                         | https://www.mangahome.com                    | 6.691s |        |
+| ✅        | MangaHub                                          | https://mangahub.io                          | 1.678s |        |
+| ✅        | Mangahub                                          | https://mangahub.ru                          | 3.468s |        |
+| ✅        | MangaHub                                          | https://mangaxhentai.com                     | 0.940s |        |
+| ✅        | MangaIsekaiThai                                   | https://www.mangaisekaithai.net              | 0.717s |        |
+| ✅        | MangaK                                            | https://mangak.io                            | 0.943s |        |
+| ✅        | Mangakakalot                                      | https://www.mangagoku.com                    | 0.335s |        |
+| ✅        | Mangakakalot                                      | https://www.mangakakalove.com                | 0.886s |        |
+| ✅        | Mangakakalot.fun                                  | https://mangakakalot.fun                     | 1.494s |        |
+| ✅        | MangaKatana                                       | https://mangakatana.com                      | 4.140s |        |
+| ✅        | Mangakawaii                                       | https://www.mangakawaii.fr                   | 1.521s |        |
+| ✅        | MangaKimi                                         | https://www.mangakimi.com                    | 0.563s |        |
+| ✅        | MangaKo                                           | https://mangako.xyz                          | 0.583s |        |
+| ✅        | MangaKuro                                         | https://mangakuro.net                        | 1.437s |        |
+| ✅        | MangaMAC                                          | https://mangamac.com                         | 4.353s |        |
+| ✅        | MangaMachina                                      | https://mangamachina.com                     | 1.140s |        |
+| ✅        | MangaManiacs                                      | https://mangamaniacs.org                     | 1.309s |        |
+| ✅        | MangaMee                                          | https://manga-mee.jp                         | 2.615s |        |
+| ✅        | MangaMeets                                        | https://manga-meets.jp                       | 1.903s |        |
+| ✅        | MangaMelon                                        | https://mangamelon.com                       | 1.974s |        |
+| ✅        | Mangamo                                           | https://www.mangamo.com                      | 0.388s |        |
+| ✅        | MangaMori                                         | https://mangamori.dev                        | 1.892s |        |
+| ✅        | Manganato                                         | https://www.manganato.gg                     | 0.328s |        |
+| ✅        | Manganato                                         | https://www.natomanga.com                    | 0.525s |        |
+| ✅        | Manganato                                         | https://www.nelomanga.net                    | 1.111s |        |
+| ✅        | Manganato                                         | https://www.saiyanmanga.com                  | 0.969s |        |
+| ✅        | MangaNel                                          | https://manganel.me                          | 1.058s |        |
+| ✅        | MangaNo                                           | https://manga-no.com                         | 2.636s |        |
+| ✅        | MangaNova                                         | https://www.manga-nova.com                   | 3.776s |        |
+| ✅        | MangaNow                                          | https://manganow.to                          | 0.787s |        |
+| ✅        | MangaOni                                          | https://manga-oni.com                        | 1.661s |        |
+| ✅        | MangaOnline.fun                                   | https://mangaonline.fun                      | 1.314s |        |
+| ✅        | MangaOwl.io (unoriginal)                          | https://mangaowl.io                          | 2.337s |        |
+| ✅        | MangaPanda.onl                                    | https://mangapanda.onl                       | 2.017s |        |
+| ✅        | MangaPark.tv (unoriginal)                         | https://mangapark.tv                         | 1.369s |        |
+| ✅        | MangaPill                                         | https://mangapill.com                        | 0.852s |        |
+| ✅        | MangaPlaza                                        | https://mangaplaza.com                       | 2.935s |        |
+| ✅        | Mangaplexe                                        | https://www.mangaplexe.com                   | 13s    |        |
+| ✅        | MangaPoisk                                        | https://mangapoisk.dev                       | 2.880s |        |
+| ✅        | Mangarama                                         | https://mangarama.com.ua                     | 2.933s |        |
+| ✅        | MangaRaw                                          | https://mangaraw.co.uk                       | 0.329s |        |
+| ✅        | Mangaraw.ai                                       | https://mangaraw.ai                          | 1.321s |        |
+| ✅        | Mangaraw.best                                     | https://mangaraw.best                        | 1.229s |        |
+| ✅        | Mangaraw.ink                                      | https://mangaraw.ink                         | 0.423s |        |
+| ✅        | MangaRawJP                                        | https://mangarawjp.net                       | 0.793s |        |
+| ✅        | MangaRead.org                                     | https://www.mangaread.org                    | 0.402s |        |
+| ✅        | MangaReader.site                                  | https://mangareader.site                     | 1.074s |        |
+| ✅        | Mangas Kaï                                        | https://mangaskai.com                        | 0.866s |        |
+| ✅        | Mangas Sin Censura                                | https://mangasincensura.com                  | 0.233s |        |
+| ✅        | Mangas.in                                         | https://m440.in                              | 0.945s |        |
+| ✅        | MangaShelter                                      | https://mangashelter.com                     | 1.184s |        |
+| ✅        | MangaSpark                                        | https://sparkmanga.net                       | 1.183s |        |
+| ✅        | Mangastash                                        | https://mangastash.org                       | 0.907s |        |
+| ✅        | Mangastep                                         | https://mangastep.com                        | 0.738s |        |
+| ✅        | Mangasushi                                        | https://mangasushi.org                       | 0.638s |        |
+| ✅        | Mangasusu                                         | https://mangasusuku.com                      | 1.505s |        |
+| ✅        | MangaSwat                                         | https://meshmanga.com                        | 1.082s |        |
+| ✅        | MangaTaro                                         | https://mangataro.org                        | 0.839s |        |
+| ✅        | Mangatellers                                      | https://reader.mangatellers.gr               | 1.192s |        |
+| ✅        | MangaTik                                          | https://mangatik.com                         | 1.072s |        |
+| ✅        | MangaTilkisi                                      | https://www.tilkiscans.com                   | 1.830s |        |
+| ✅        | MangaTime                                         | https://mangatime.org                        | 1.348s |        |
+| ✅        | MangaToday                                        | https://mangatoday.fun                       | 0.856s |        |
+| ✅        | MangaToon (Limited)                               | https://ar.mangatoon.mobi                    | 4.278s |        |
+| ✅        | MangaToon (Limited)                               | https://de.mangatoon.mobi                    | 3.802s |        |
+| ✅        | MangaToon (Limited)                               | https://fr.mangatoon.mobi                    | 2.805s |        |
+| ✅        | MangaToon (Limited)                               | https://it.mangatoon.mobi                    | 4.379s |        |
+| ✅        | MangaToon (Limited)                               | https://mangatoon.mobi                       | 3.055s |        |
+| ✅        | Mangatown                                         | https://www.mangatown.com                    | 0.894s |        |
+| ✅        | MangaTuk                                          | https://mangatuk.com                         | 2.021s |        |
+| ✅        | MangaVault                                        | https://mangavault.lat                       | 0.612s |        |
+| ✅        | Mangaworld                                        | https://www.mangaworld.me                    | 0.410s |        |
+| ✅        | MangaworldAdult                                   | https://www.mangaworldadult.org              | 0.827s |        |
+| ✅        | MangaYi                                           | https://mangayi.com                          | 4.013s |        |
+| ✅        | ManGeek                                           | https://mangeek.app                          | 2.595s |        |
+| ✅        | MangoLibreria                                     | https://lectorfenix.com                      | 0.694s |        |
+| ✅        | Manhastro                                         | https://manhastro.net                        | 0.605s |        |
+| ✅        | Manhua Plus                                       | https://manhuaplus.com                       | 1.538s |        |
+| ✅        | ManhuaBug                                         | https://www.manhuabug.com                    | 0.411s |        |
+| ✅        | ManhuaHot                                         | https://manhuahot.com                        | 1.240s |        |
+| ✅        | Manhuanext                                        | https://manhuanext.com                       | 1.098s |        |
+| ✅        | ManhuaPlus (Unoriginal)                           | https://manhuaplus.org                       | 1.638s |        |
+| ✅        | ManhuaPlus.top                                    | https://manhuaplus.top                       | 1.069s |        |
+| ✅        | ManhuaTop                                         | https://manhuatop.org                        | 1.022s |        |
 | ✅        | ManhuaUS (Unoriginal)                             | https://manhuaus.club                        | 0.598s |        |
-| ✅        | Manhwa Comics                                     | https://manhwacomics.com                     | 1.067s |        |
-| ✅        | Manhwa Indo                                       | https://www.manhwaindo.my                    | 1.414s |        |
-| ✅        | Manhwa List                                       | https://m1.manhwalist.my.id                  | 1.544s |        |
-| ✅        | Manhwa Reads                                      | https://manhwareads.com                      | 1.360s |        |
-| ✅        | Manhwa18                                          | https://manhwa18.com                         | 1.013s |        |
-| ✅        | Manhwa18.cc                                       | https://manhwa18.cc                          | 1.047s |        |
-| ✅        | Manhwa18.Net                                      | https://manhwa18.net                         | 1.321s |        |
-| ✅        | Manhwa18Dash                                      | https://manhwa18dash.com                     | 1.358s |        |
-| ✅        | Manhwa18TX                                        | https://manhwa18tx.com                       | 0.800s |        |
-| ✅        | Manhwa210                                         | https://manhwa210.com                        | 1.557s |        |
-| ✅        | ManhwaBreakup                                     | https://www.manhwabreakup.com                | 0.551s |        |
-| ✅        | ManhwaBuddy                                       | https://manhwabuddy.com                      | 1.913s |        |
-| ✅        | ManhwaClub.net                                    | https://manhwaclub.net                       | 1.247s |        |
-| ✅        | Manhwaddict                                       | https://manhwaddict.com                      | 2.030s |        |
-| ✅        | ManhwaDen                                         | https://www.manhwaden.com                    | 1.344s |        |
-| ✅        | ManhwaFan                                         | https://www.manhwafan.com                    | 0.604s |        |
-| ✅        | ManhwaGalaxy                                      | https://manhwagalaxy.com                     | 1.222s |        |
-| ✅        | ManhwaHub.to                                      | https://manhwahub.to                         | 5.980s |        |
-| ✅        | ManhwaLand.baby (unoriginal)                      | https://www.manhwaland.baby                  | 1.231s |        |
-| ✅        | ManhwaLand.mom                                    | https://link.manhwaland.land                 | 0.949s |        |
-| ✅        | ManhwaOnline                                      | https://manhwaonline.org                     | 1.275s |        |
-| ✅        | Manhwatop                                         | https://manhwatop.com                        | 1.311s |        |
-| ✅        | ManhwaUS                                          | https://manhwaus.net                         | 1.026s |        |
-| ✅        | ManhwaWeb                                         | https://manhwaweb.com                        | 0.469s |        |
-| ✅        | ManhwaX (unoriginal)                              | https://manhwax.pro                          | 36s    |        |
-| ✅        | ManhwaZ                                           | https://manhwaz.cc                           | 0.815s |        |
-| ✅        | Manta                                             | https://manta.net/en                         | 0.390s |        |
-| ✅        | Manta                                             | https://manta.net/es                         | 0.104s |        |
-| ✅        | Manwame                                           | https://manwame.com                          | 1.021s |        |
-| ✅        | Marmota                                           | https://marmota.me                           | 1.610s |        |
-| ✅        | MayoTune                                          | https://mayochuu.xyz                         | 1.269s |        |
-| ✅        | Mecha Comic                                       | https://mechacomic.jp                        | 3.696s |        |
-| ✅        | MeDamTruyen                                       | https://saytongtaii.site                     | 1.653s |        |
-| ✅        | MegaBanana                                        | https://megabanana.mx                        | 1.675s |        |
-| ✅        | MegaHentai                                        | https://megahentai.biz                       | 0.850s |        |
-| ✅        | Megatokyo                                         | https://megatokyo.com                        | 4.054s |        |
-| ✅        | MeHentai                                          | https://mehentai.live                        | 1.842s |        |
-| ✅        | Mehgazone                                         | https://mehgazone.com                        | 3.441s |        |
-| ✅        | Melapela Comics                                   | https://melapelacomics.com                   | 0.561s |        |
-| ✅        | Menudo-Fansub                                     | https://www.menudo-fansub.com                | 5.334s |        |
-| ✅        | MeoSSS                                            | https://meosss.com                           | 0.259s |        |
-| ✅        | MeoSua                                            | https://meosua.org                           | 1.579s |        |
-| ✅        | Merlin Manga                                      | https://merlinmanga.com                      | 0.484s |        |
-| ✅        | Merlin Shoujo                                     | https://merlinshoujo.com                     | 1.115s |        |
-| ✅        | Metart Hunter                                     | https://www.metarthunter.com                 | 0.996s |        |
-| ✅        | MG Komik                                          | https://one.mgkomik.to                       | 1.012s |        |
-| ✅        | MHScans                                           | https://mhscans.com                          | 0.812s |        |
-| ✅        | Miau Scan                                         | https://leer.lectovela.com                   | 1.306s |        |
-| ✅        | Mihentai                                          | https://mihentai.net                         | 1.036s |        |
-| ✅        | MikoRoku                                          | https://mikoroku.com                         | 0.529s |        |
-| ✅        | MikoRoku                                          | https://mikoroku.top                         | 0.546s |        |
-| ✅        | Mikrokosmos Fansub                                | https://mikrokosmos.fans                     | 1.009s |        |
-| ✅        | MikuDoujin                                        | https://miku-doujin.com                      | 0.209s |        |
-| ✅        | Milftoon                                          | https://milftoon.xxx                         | 1.043s |        |
-| ✅        | MiMiHentai                                        | https://mimihentai.net                       | 1.049s |        |
-| ✅        | Minda Fansub                                      | https://mindafansub.nl                       | 1.691s |        |
-| ✅        | MinoTruyen Comics                                 | https://minotruyenv5.xyz                     | 0.300s |        |
-| ✅        | MinoTruyen Hentai                                 | https://minotruyenv5.xyz                     | 0.931s |        |
-| ✅        | MinoTruyen Manga                                  | https://minotruyenv5.xyz                     | 1.316s |        |
-| ✅        | MintManga                                         | https://2.mintmanga.one                      | 3.129s |        |
-| ✅        | Minus Creators                                    | https://minuscreators.com                    | 0.755s |        |
-| ✅        | MirrorKomik                                       | https://mirrorkomik.info                     | 2.700s |        |
-| ✅        | MissKon                                           | https://misskon.com                          | 0.988s |        |
-| ✅        | Mist Scans                                        | https://mistscans.to                         | 1.274s |        |
-| ✅        | MOJOIN                                            | https://mojoin.com                           | 3.382s |        |
-| ✅        | Mokuro                                            | https://mokuro.moe                           | 3.228s |        |
-| ✅        | momon:GA                                          | https://momon-ga.la                          | 1.274s |        |
-| ✅        | Mono Manga                                        | https://monomanga.com.tr                     | 1.578s |        |
-| ✅        | Monochrome Custom                                 | https://monochromecms.netlify.app            | 0.496s |        |
-| ✅        | Monochrome Scans                                  | https://manga.d34d.one                       | 0.797s |        |
-| ✅        | Monopoly Scan                                     | https://monopolymanhua.com                   | 5.437s |        |
-| ✅        | Monte Tai                                         | https://montetaiscanlator.xyz                | 1.706s |        |
-| ✅        | MR Tenzus                                         | https://mrtenzus.com                         | 0.776s |        |
-| ✅        | Mugiwara-no Streaming                             | https://www.mugiwara-no-streaming.com        | 0.744s |        |
-| ✅        | Mugiwaras Oficial                                 | https://mugiwarasoficial.org                 | 1.481s |        |
-| ✅        | Muito Hentai                                      | https://www.muitohentai.com                  | 1.105s |        |
-| ✅        | Multporn                                          | https://multporn.net                         | 0.947s |        |
-| ✅        | Mundo Hentai                                      | https://mundohentaioficial.com               | 0.854s |        |
-| ✅        | Mundo Manhwa                                      | https://mundomanhwa.com                      | 1.155s |        |
-| ✅        | Music Book Japan                                  | https://music-book.jp                        | 5.818s |        |
-| ✅        | MyAdultComics                                     | https://myadultcomics.com                    | 4.167s |        |
-| ✅        | MyComic                                           | https://mycomic.com                          | 0.368s |        |
-| ✅        | MyHentaiComics                                    | https://myhentaicomics.com                   | 1.069s |        |
-| ✅        | MyHentaiGallery                                   | https://myhentaigallery.com                  | 0.744s |        |
-| ✅        | MyMangaList                                       | https://www5.mymangalist.org                 | 0.675s |        |
-| ✅        | MyNimeku                                          | https://www.mynimeku.com                     | 1.342s |        |
-| ✅        | MyReadingComic                                    | https://myreadingcomic.com                   | 1.228s |        |
-| ✅        | Myth Toons                                        | https://mythtoons.org                        | 0.871s |        |
-| ✅        | Nairatoon                                         | https://nairatoon.com                        | 1.268s |        |
-| ✅        | Naisho                                            | https://naisho.moe                           | 3.613s |        |
-| ✅        | NamiComi                                          | https://namicomi.com                         | 3.164s |        |
-| ✅        | Nanase Project                                    | https://nanaseproject.com                    | 1.192s |        |
-| ✅        | Nano-Manga                                        | https://nano-manga.com                       | 0.902s |        |
-| ✅        | NarasiNinja                                       | https://narasininja.net                      | 1.487s |        |
-| ✅        | Natsu                                             | https://natsu.one                            | 7.081s |        |
-| ✅        | Naver Webtoon                                     | https://comic.naver.com                      | 3.136s |        |
-| ✅        | Naver Webtoon Best Challenge                      | https://comic.naver.com                      | 4.525s |        |
-| ✅        | Naver Webtoon Challenge                           | https://comic.naver.com                      | 7.209s |        |
-| ✅        | NavyTeam                                          | https://navyteams.com                        | 0.964s |        |
-| ✅        | Nebula Scans                                      | https://www.nebula-scans.kdns.fr             | 2.731s |        |
-| ✅        | Nebulosa Scan                                     | https://nebulosascan.com                     | 1.251s |        |
-| ✅        | Nekopost                                          | https://www.nekopost.net                     | 2.698s |        |
-| ✅        | NekoScans                                         | https://nekoproject.org                      | 0.708s |        |
-| ✅        | Nemesisscans                                      | https://nemesisscans.com                     | 1.600s |        |
-| ✅        | Neon Ichiban                                      | https://neonichiban.com                      | 3.860s |        |
-| ✅        | NetTruyenS (unoriginal)                           | https://nettruyen17s.com                     | 1.514s |        |
-| ✅        | NetTruyenZZ (unoriginal)                          | https://nettruyen.com.co                     | 0.860s |        |
-| ✅        | NewXToon                                          | https://newxtoon5.com                        | 1.892s |        |
-| ✅        | NexComic                                          | https://nexcomic.com                         | 1.477s |        |
-| ✅        | Nexus Mangás                                      | https://www.nexusmangas.com                  | 0.488s |        |
-| ✅        | NexusScanlation                                   | https://nexusscanlation.com                  | 1.077s |        |
-| ✅        | Ngomik (unoriginal)                               | https://02.ngomik.cc                         | 1.659s |        |
-| ✅        | nHentai Yaoi                                      | https://nhentaiyaoi.com                      | 1.541s |        |
-| ✅        | NHentai.to                                        | https://nhentai.to                           | 0.494s |        |
-| ✅        | NHentai.website                                   | https://9hentai.uk                           | 5.506s |        |
-| ✅        | NHentai.website                                   | https://9hentai.us                           | 0.830s |        |
-| ✅        | NHentai.website                                   | https://hitomi.uk                            | 0.887s |        |
-| ✅        | NHentai.website                                   | https://nhentai.jp.net                       | 0.898s |        |
-| ✅        | NHentai.website                                   | https://nhentai.website                      | 0.448s |        |
-| ✅        | NHentai.xxx                                       | https://nhentai.xxx                          | 0.796s |        |
-| ✅        | Niceoppai                                         | https://www.niceoppai.net                    | 2.542s |        |
-| ✅        | Nicomanga                                         | https://nicomanga.com                        | 0.659s |        |
-| ✅        | Nicovideo Seiga                                   | https://sp.manga.nicovideo.jp                | 8.087s |        |
-| ✅        | NihonKuni                                         | https://nihonkuni.com                        | 1.032s |        |
-| ✅        | Niji Translations                                 | https://niji-translations.com                | 2.676s |        |
-| ✅        | Nikkangecchan                                     | https://nikkangecchan.jp                     | 3.859s |        |
-| ✅        | NineGrid                                          | https://9grid.cc                             | 3.057s |        |
-| ✅        | NineHentai                                        | https://9hentai.so                           | 6.788s |        |
-| ✅        | Ninko Comics                                      | https://ninkocomics.com                      | 6.164s |        |
-| ✅        | Noble Scans                                       | https://noble-scans.com                      | 4.951s |        |
-| ✅        | Nona Fansub                                       | https://nonafansub.com                       | 2.178s |        |
-| ✅        | Nora no Fansub                                    | https://www.noranofansub.com                 | 36s    |        |
-| ✅        | Noromax                                           | https://noromax02.my.id                      | 3.570s |        |
-| ✅        | Novatoon                                          | https://novatoon.com                         | 1.415s |        |
-| ✅        | NovelDex                                          | https://noveldex.io                          | 1.491s |        |
-| ✅        | NSFWalbum                                         | https://nsfwalbum.com                        | 1.554s |        |
-| ✅        | NTR-Manga                                         | https://www.ntr-manga.net                    | 0.541s |        |
-| ✅        | Nuvia Toon                                        | https://nuviatoon.org                        | 0.959s |        |
-| ✅        | Nyanu Kafe                                        | https://nyanukafe.com                        | 1.030s |        |
-| ✅        | Nyx Scans                                         | https://nyxscans.com                         | 0.404s |        |
-| ✅        | O Translations                                    | https://otl.moe                              | 0.995s |        |
-| ✅        | Oblivion Scans                                    | https://oblivionscans.com                    | 0.721s |        |
-| ✅        | OceComic                                          | https://ocecomic.com                         | 6.106s |        |
-| ✅        | OctopusManga                                      | https://octopusmanga.com                     | 1.228s |        |
-| ✅        | Oglaf                                             | https://www.oglaf.com                        | 0.445s |        |
-| ✅        | Oh Joy Sex Toy                                    | https://www.ohjoysextoy.com                  | 0.588s |        |
-| ✅        | Ohta Web Comic                                    | https://webcomic.ohtabooks.com               | 4.930s |        |
-| ✅        | OkuScans                                          | https://okuscans.com                         | 0.849s |        |
-| ✅        | Olympus Scanlation                                | https://olympusxyz.com                       | 0.645s |        |
-| ✅        | Omega Scans                                       | https://omegascans.org                       | 0.881s |        |
-| ✅        | Omniscient Scan                                   | https://omniscan.site                        | 1.528s |        |
-| ✅        | Omoi                                              | https://www.omoi.com                         | 0.576s |        |
-| ✅        | One Punch Man Online                              | https://w21.1punchman.com                    | 4.513s |        |
-| ✅        | OneManga.info                                     | https://onemanga.info                        | 1.139s |        |
-| ✅        | OnePiece-Tube                                     | https://onepiece.tube                        | 0.681s |        |
-| ✅        | OneReader                                         | https://onereader.net                        | 0.339s |        |
-| ✅        | ONF MANGAS                                        | https://onfmangas.com                        | 0.795s |        |
-| ✅        | Only The Best Hentai                              | https://onlythebesthentai.com                | 0.459s |        |
-| ✅        | OnlyHaven                                         | https://cum.st                               | 2.518s |        |
-| ✅        | Opiatoon                                          | https://opiatoon.shop                        | 2.893s |        |
-| ✅        | Oppai Stream                                      | https://read.oppai.stream                    | 0.456s |        |
-| ✅        | Orchisasia                                        | https://www.orchisasia.org                   | 6.372s |        |
-| ✅        | OreManga                                          | https://www.oremanga.net                     | 0.416s |        |
-| ✅        | Orion Scans                                       | https://orion-scans.com                      | 1.116s |        |
-| ✅        | OriYami                                           | https://oriyami.com                          | 0.857s |        |
-| ✅        | Ortega Scans                                      | https://ortegascans.fr                       | 1.051s |        |
-| ✅        | OSOSEDKI                                          | https://ososedki.com                         | 0.947s |        |
-| ✅        | Ota Scans                                         | https://yurilab.top                          | 1.120s |        |
-| ✅        | OtakuAngel                                        | https://otakuangel.com                       | 1.111s |        |
-| ✅        | Otakusic                                          | https://otakusic.com                         | 1.614s |        |
-| ✅        | Our Feel                                          | https://ourfeel.jp                           | 4.509s |        |
-| ✅        | Outcats Scans                                     | https://outcatscans.net                      | 1.384s |        |
-| ✅        | Panda Suki                                        | https://pandasuki.net                        | 3.786s |        |
-| ✅        | PandaChaika                                       | https://panda.chaika.moe                     | 1.024s |        |
-| ✅        | PandaToons                                        | https://pandatoons.com                       | 0.622s |        |
-| ✅        | Pantheon Scan                                     | https://pantheon-scan.com                    | 3.212s |        |
-| ✅        | Paradise Scans                                    | https://paradisescans.com                    | 1.890s |        |
-| ✅        | Paradox Scans                                     | https://paradoxscans.com                     | 1.199s |        |
-| ✅        | Paritehaber                                       | https://www.paritehaber.com                  | 1.099s |        |
-| ✅        | Pash Up!                                          | https://pash-up.jp                           | 3.629s |        |
-| ✅        | Patch Friday                                      | https://patchfriday.com                      | 4.559s |        |
-| ✅        | Pawchive                                          | https://pawchive.pw                          | 0.329s |        |
-| ✅        | Peach BL                                          | https://peach-bl.com                         | 1.044s |        |
-| ✅        | PelaTeam                                          | https://pelateam.org                         | 1.013s |        |
-| ✅        | Pepper&Carrot                                     | https://www.peppercarrot.com                 | 0.616s |        |
-| ✅        | Petrotechsociety                                  | https://www.petrotechsociety.org             | 1.996s |        |
-| ✅        | Philia Scans                                      | https://philiascans.org                      | 0.983s |        |
-| ✅        | Phoenix Scans                                     | https://www.phoenixscans.com                 | 0.946s |        |
-| ✅        | Photos18                                          | https://www.photos18.com                     | 0.226s |        |
-| ✅        | PIE COMICS                                        | https://comics.pie.co.jp                     | 5.467s |        |
-| ✅        | Piescans                                          | https://piescans.com                         | 1.291s |        |
-| ✅        | Pix Hentai                                        | https://pixhentai.com                        | 0.724s |        |
-| ✅        | Pixiv                                             | https://www.pixiv.net                        | 1.857s |        |
-| ✅        | Pixivコミック                                         | https://comic.pixiv.net                      | 3.160s |        |
-| ✅        | PizzariaScan                                      | https://pizzariacomics.com                   | 11s    |        |
-| ✅        | Platinum Lily Scan                                | https://platinumlilyscan.com                 | 7.919s |        |
-| ✅        | Playmate Hunter                                   | https://pmatehunter.com                      | 0.410s |        |
-| ✅        | Plot Twist No Fansub                              | https://plotnofansub.com                     | 1.037s |        |
-| ✅        | Plumics                                           | https://plumics.com                          | 3.034s |        |
-| ✅        | Point Zero Toons                                  | https://kitsuneyako.com                      | 1.202s |        |
-| ✅        | PornComix                                         | https://bestporncomix.com                    | 1.085s |        |
-| ✅        | Pornhwa.me                                        | https://pornhwa.me                           | 1.391s |        |
-| ✅        | Pornhwa.pro                                       | https://pornhwa.pro                          | 1.333s |        |
-| ✅        | Pornhwa18                                         | https://pornhwa18.com                        | 0.900s |        |
-| ✅        | Pornhwaz                                          | https://www.pornhwaz.com                     | 0.340s |        |
-| ✅        | Portal Yaoi                                       | https://portalyaoi.com                       | 1.667s |        |
-| ✅        | Poseidon Scans                                    | https://poseidon-scans.net                   | 1.240s |        |
-| ✅        | ProComic                                          | https://procomic.pro                         | 4.172s |        |
-| ✅        | Project Suki                                      | https://projectsuki.com                      | 1.070s |        |
-| ✅        | Punk Records                                      | https://punkrecordz.com                      | 1.248s |        |
-| ✅        | PureManga                                         | https://v1.puremanga.me                      | 11s    |        |
-| ✅        | Pzykosis666HFansub                                | https://lector.pzykosis666hfansub.com        | 7.283s |        |
-| ✅        | QiScans                                           | https://qimanga.com                          | 0.443s |        |
-| ✅        | Qtoon (unoriginal)                                | https://qtoon.org                            | 2.050s |        |
-| ✅        | Quadrinhos de Sexo                                | https://www.quadrinhosdesexo.com             | 2.640s |        |
-| ✅        | Questionable Content                              | https://www.questionablecontent.net          | 0.533s |        |
-| ✅        | Rackus                                            | https://rackusreads.com                      | 5.987s |        |
-| ✅        | Ragna Scans                                       | https://lector.ragnascan.xyz                 | 4.282s |        |
-| ✅        | Ragnarok Scanlation                               | https://ragnarokscanlation.org               | 0.426s |        |
-| ✅        | Rakuen Translations                               | https://rakuentranslations.com               | 0.847s |        |
-| ✅        | Randowiz                                          | https://randowis.com                         | 2.888s |        |
-| ✅        | Ranker-Manga                                      | https://www.ranker-manga.com                 | 0.452s |        |
-| ✅        | Ranoa                                             | https://www.ranoa.lat                        | 3.285s |        |
-| ✅        | RavenManga                                        | https://raventard.xyz                        | 0.971s |        |
-| ✅        | Raw Otaku                                         | https://rawotaku.com                         | 1.071s |        |
-| ✅        | Raw UwU                                           | https://rawuwu.net                           | 0.479s |        |
-| ✅        | Raw1001                                           | https://raw1001.net                          | 1.002s |        |
-| ✅        | Raw1001                                           | https://rawkuro.net                          | 1.652s |        |
-| ✅        | RawBaka                                           | https://rawbaka.site                         | 0.363s |        |
-| ✅        | Rawdevart.art                                     | https://rawdevart.art                        | 0.632s |        |
-| ✅        | RawDEX                                            | https://rawdex.net                           | 0.900s |        |
-| ✅        | RawINU                                            | https://rawinu.com                           | 1.254s |        |
-| ✅        | Rawkuma                                           | https://rawkuma.net                          | 1.231s |        |
-| ✅        | RawLazy                                           | https://rawlazy.io                           | 1.991s |        |
-| ✅        | RawSakura                                         | https://rawsakura.org                        | 0.910s |        |
-| ✅        | Read Attack on Titan Shingeki no Kyojin Manga     | https://ww13.readsnk.com                     | 1.111s |        |
-| ✅        | Read Berserk Manga                                | https://readberserk.com                      | 1.095s |        |
-| ✅        | Read Black Clover Manga Online                    | https://readblackclover.com                  | 1.114s |        |
-| ✅        | Read Bleach Manga Online                          | https://ww8.readbleachmanga.com              | 1.016s |        |
-| ✅        | Read Blue Lock Manga Online                       | https://ww3.bluelockread.com                 | 0.903s |        |
-| ✅        | Read Chainsaw Man Manga Online                    | https://ww7.readchainsawman.com              | 0.866s |        |
-| ✅        | Read Fairy Tail & Edens Zero Manga Online         | https://ww9.readfairytail.com                | 1.031s |        |
-| ✅        | Read Hindi Manga                                  | https://readhindimanga.app                   | 2.488s |        |
-| ✅        | Read Horimiya Online                              | https://read-horimiya.online                 | 0.884s |        |
-| ✅        | Read Ichi the Witch Manga Online                  | https://ww2.readichithewitch.com             | 1.100s |        |
-| ✅        | Read Jujutsu Kaisen Manga Online                  | https://ww7.readjujutsukaisen.com            | 1.085s |        |
-| ✅        | Read Kagurabachi Manga Online                     | https://ww2.readkagurabachimanga.com         | 0.791s |        |
-| ✅        | Read Kingdom Manga Online                         | https://ww6.readkingdom.com                  | 1.311s |        |
-| ✅        | Read Maid Sama Manga Online                       | https://w14.maid-sama.com                    | 0.917s |        |
-| ✅        | Read Nanatsu no Taizai 7 Deadly Sins Manga Online | https://ww8.read7deadlysins.com              | 1.606s |        |
-| ✅        | Read One Piece Manga Online                       | https://ww13.readonepiece.com                | 1.190s |        |
-| ✅        | Read One-Punch Man Manga Online                   | https://ww7.readopm.com                      | 1.408s |        |
-| ✅        | Read Sakamoto Days Manga Online                   | https://ww3.readsakadays.com                 | 1.287s |        |
-| ✅        | Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online    | https://ww12.tokyoghoulre.com                | 0.770s |        |
-| ✅        | Read Vagabond Manga                               | https://readbagabondo.com                    | 0.114s |        |
-| ✅        | ReadComicsOnline.lol                              | https://readcomicsonline.lol                 | 0.600s |        |
-| ✅        | Reader Store                                      | https://ebookstore.sony.jp                   | 3.880s |        |
-| ✅        | ReadManga                                         | https://a.zazaza.me                          | 9.001s |        |
-| ✅        | ReadManga18                                       | https://readmanga18.com                      | 0.936s |        |
-| ✅        | ReadRealm                                         | https://readrealm.co                         | 0.660s |        |
-| ✅        | Real Life Comics                                  | https://reallifecomics.com                   | 3.549s |        |
-| ✅        | Rehanman                                          | https://rehanman.com                         | 1.491s |        |
-| ✅        | ReiManga                                          | https://reimanga.net                         | 2.460s |        |
-| ✅        | Reinbach Art                                      | https://reinbachart.com                      | 0.631s |        |
-| ✅        | Reizu Comics                                      | https://reizucomics.com                      | 2.001s |        |
-| ✅        | Revistas e Quadrinhos                             | https://revistasequadrinhos.com              | 1.938s |        |
-| ✅        | Revival Scans                                     | https://www.revivalscans.com                 | 0.311s |        |
-| ✅        | RF Dragon Scan                                    | https://rfdragonscan.net                     | 1.238s |        |
-| ✅        | RichtoScan                                        | https://r1.richtoon.top                      | 1.853s |        |
-| ✅        | RidiBooks                                         | https://ridibooks.com                        | 2.432s |        |
-| ✅        | Rinko Comics                                      | https://rinkocomics.com                      | 1.264s |        |
-| ✅        | Risentoons                                        | https://risentoons.xyz                       | 0.684s |        |
-| ✅        | RitharScans                                       | https://ritharscans.com                      | 1.205s |        |
-| ✅        | Ritto                                             | https://ritto.cc                             | 6.382s |        |
-| ✅        | Riztranslation                                    | https://riztranslation.pages.dev             | 0.498s |        |
-| ✅        | Rizz Comic                                        | https://rizzfables.com                       | 0.346s |        |
-| ✅        | Roads Team                                        | https://nhaduong.com                         | 0.326s |        |
-| ✅        | Rocks Manga                                       | https://rocksmanga.com                       | 1.185s |        |
-| ✅        | RokariComics                                      | https://rokaricomics.com                     | 1.048s |        |
-| ✅        | Roku Hentai                                       | https://rokuhentai.com                       | 1.221s |        |
-| ✅        | Rolia Scan                                        | https://roliascan.com                        | 0.824s |        |
-| ✅        | Rose Squad Scans                                  | https://rosesquadscans.aishiteru.org         | 4.445s |        |
-| ✅        | Roseveil                                          | https://roseveil.my.id                       | 1.575s |        |
-| ✅        | Rosyscans                                         | https://rosyscans.com                        | 1.307s |        |
-| ✅        | Ruby Comics                                       | https://rubycomics.net                       | 1.376s |        |
-| ✅        | Rule34Comic                                       | https://rule34comic.party                    | 3.604s |        |
-| ✅        | RuriDragon Manga Online                           | https://w2.ruridragon.com                    | 0.964s |        |
-| ✅        | Rutoki                                            | https://rutoki.com                           | 3.526s |        |
-| ✅        | Ryukomik                                          | https://ryukomik.com                         | 1.378s |        |
-| ✅        | Rùa Hấp Chanh Dây                                 | https://ruahapchanhday2.com                  | 7.837s |        |
-| ✅        | Rüya Manga                                        | https://www.ruyamanga2.com                   | 1.393s |        |
-| ✅        | Sabrina Online                                    | https://www.sabrina-online.com               | 3.950s |        |
-| ✅        | SACACHISPA                                        | https://sacachispa.site                      | 1.055s |        |
-| ✅        | Sagrado Império da Britannia                      | https://imperiodabritannia.net               | 0.967s |        |
-| ✅        | Sana Scans                                        | https://sanascans.com                        | 2.055s |        |
-| ✅        | Sandra and Woo                                    | https://www.sandraandwoo.com                 | 3.986s |        |
-| ✅        | Sandra und Woo                                    | https://www.sandraandwoo.com                 | 0.635s |        |
-| ✅        | SangChanhTeam                                     | https://sangchanhteam.com                    | 0.862s |        |
-| ✅        | Sany Team                                         | https://teamsany.com                         | 1.466s |        |
-| ✅        | Sasangeyou                                        | https://sasangeyou.net                       | 2.298s |        |
-| ✅        | Saturday Morning Breakfast Comics                 | https://smbc-comics.com                      | 3.569s |        |
-| ✅        | SayHentai                                         | https://sayhentai.cx                         | 2.500s |        |
-| ✅        | SayManhwa                                         | https://saymanhwa.net                        | 1.251s |        |
-| ✅        | Saç Güzellik                                      | https://www.sacguzellik.com                  | 1.364s |        |
-| ✅        | Scan Reader                                       | https://scanreader.net                       | 1.196s |        |
-| ✅        | Scan VF                                           | https://www.scan-vf.net                      | 1.069s |        |
-| ✅        | ScanR                                             | https://teamscanr.fr                         | 0.421s |        |
-| ✅        | Scantrad Union                                    | https://scantrad-union.com                   | 5.364s |        |
-| ✅        | Schale Scans                                      | https://www.schalescans.com                  | 3.622s |        |
-| ✅        | Schlock Mercenary                                 | https://www.schlockmercenary.com             | 2.992s |        |
-| ✅        | Scythe Scans                                      | https://scythescans.com                      | 1.658s |        |
-| ✅        | SeiManga                                          | https://1.seimanga.me                        | 8.580s |        |
-| ✅        | Seinagi                                           | https://online.seinagi.org.es                | 12s    |        |
-| ✅        | Seinagi                                           | https://reader.seinagi.org.es                | 9.432s |        |
-| ✅        | Seinagi Adulto                                    | https://adulto.seinagi.org.es                | 9.889s |        |
-| ✅        | Seitoon                                           | https://seitoon.com.tr                       | 1.292s |        |
-| ✅        | Sekte Doujin                                      | https://sektedoujin.cc                       | 0.951s |        |
-| ✅        | SelfManga                                         | https://1.selfmanga.live                     | 3.937s |        |
-| ✅        | Senkognito                                        | https://senkognito.com                       | 0.778s |        |
-| ✅        | Senkuro                                           | https://senkuro.com                          | 0.973s |        |
-| ✅        | SeraphicDeviltry                                  | https://seraphic-deviltry.com                | 0.579s |        |
-| ✅        | SeraphicDeviltry                                  | https://spanish.seraphic-deviltry.com        | 1.047s |        |
-| ✅        | Serein Scan                                       | https://sereinscan.com                       | 1.644s |        |
-| ✅        | SexKomix2                                         | https://sexkomix2.com                        | 1.060s |        |
-| ✅        | Shadow Manga                                      | https://shademanga.com                       | 0.211s |        |
-| ✅        | Shadow Manga (+18)                                | https://shademanga.com                       | 0.639s |        |
-| ✅        | Shinobi Scans                                     | https://shinobiscans.com                     | 3.296s |        |
-| ✅        | Shiro Doujin                                      | https://shirodoujin.com                      | 3.324s |        |
-| ✅        | Shonen Jump+                                      | https://shonenjumpplus.com                   | 2.162s |        |
-| ✅        | Siikomik                                          | https://siikomik.com                         | 3.123s |        |
-| ✅        | SingManga                                         | https://www.sing-manga.com                   | 0.706s |        |
-| ✅        | Siren Scans                                       | https://sirenscans.net                       | 1.054s |        |
-| ✅        | SkyMangas                                         | https://skymangas.com                        | 2.623s |        |
-| ✅        | SlashLib                                          | https://v2.shlib.life                        | 6.936s |        |
-| ✅        | Sleepy Translations                               | https://sleepytranslations.com               | 4.385s |        |
-| ✅        | Slept Manga                                       | https://sleptmanga.com.tr                    | 0.318s |        |
-| ✅        | Snafu Comics                                      | https://www.snafu-comics.com                 | 4.349s |        |
-| ✅        | SoaiCaComic                                       | https://soaicacomic2.top                     | 1.313s |        |
-| ✅        | Softkomik                                         | https://softkomik.app                        | 3.514s |        |
-| ✅        | Sokuyomi                                          | https://sokuyomi.jp                          | 6.691s |        |
-| ✅        | Soul Scans                                        | https://s2.soulscans.fit                     | 0.820s |        |
-| ✅        | Speed Manga                                       | https://speed-manga.com                      | 1.275s |        |
-| ✅        | Spicy Scan                                        | https://spicyseries.com                      | 1.045s |        |
-| ✅        | SpoilerPlus                                       | https://spoilerplus.sc                       | 0.948s |        |
-| ✅        | SpyFakku                                          | https://hentalk.pw                           | 0.691s |        |
-| ✅        | StoneScape                                        | https://stonescape.xyz                       | 0.908s |        |
-| ✅        | Story About Us                                    | https://storyabout-us.com                    | 1.518s |        |
-| ✅        | Stray Fansub                                      | https://strayfansub.buzz                     | 0.252s |        |
-| ✅        | Sugo Comics                                       | https://nadeshiko-shoten.jp                  | 11s    |        |
-| ✅        | Sunday Web Every                                  | https://www.sunday-webry.com                 | 3.295s |        |
-| ✅        | Sunset Manga                                      | https://sunsetscans.com.tr                   | 1.027s |        |
-| ✅        | Sunshine Butterfly Scans                          | https://wings.sbs                            | 0.483s |        |
-| ✅        | Super Ecchi                                       | https://superecchi.com                       | 5.762s |        |
-| ✅        | Super Hentai                                      | https://superhentai.blog                     | 0.863s |        |
-| ✅        | SUPER MEGA                                        | https://www.supermegacomics.com              | 3.699s |        |
-| ✅        | SuperHQ                                           | https://www.superhq.net                      | 1.108s |        |
-| ✅        | Sushi-Scan                                        | https://sushiscan.net                        | 0.690s |        |
-| ✅        | Susunova                                          | https://susunova.xyz                         | 1.000s |        |
-| ✅        | Swarm                                             | https://swarm.ws                             | 2.410s |        |
-| ✅        | SwordMangas                                       | https://swordmangas.com                      | 0.860s |        |
-| ✅        | Swords Comic                                      | https://swordscomic.com                      | 0.780s |        |
-| ✅        | Taddy INK (Webtoons)                              | https://taddy.org                            | 0.362s |        |
-| ✅        | Tailspace                                         | https://tailspace.com                        | 0.682s |        |
-| ✅        | Taiyō                                             | https://taiyo.moe                            | 1.293s |        |
-| ✅        | Tankou Hentai                                     | https://tankouhentai.com                     | 0.524s |        |
-| ✅        | Tanuki-Manga                                      | https://www.tanuki-manga.net                 | 1.334s |        |
-| ✅        | Tapas                                             | https://tapas.io                             | 4.378s |        |
-| ✅        | Tappytoon                                         | https://www.tappytoon.com/de                 | 0.491s |        |
-| ✅        | Tappytoon                                         | https://www.tappytoon.com/en                 | 2.263s |        |
-| ✅        | Tappytoon                                         | https://www.tappytoon.com/fr                 | 3.180s |        |
-| ✅        | Tarot Scans                                       | https://www.tarotscans.com                   | 1.592s |        |
-| ✅        | Taurus Fansub                                     | https://lectortaurus.com                     | 0.807s |        |
-| ✅        | TCB Scans                                         | https://tcbonepiecechapters.com              | 0.732s |        |
-| ✅        | Team Lạnh Lùng                                    | https://lanhlungteam3.top                    | 1.114s |        |
-| ✅        | Team X                                            | https://fareeqx.com                          | 0.674s |        |
-| ✅        | TeleTruyen                                        | https://teletruyen.com                       | 1.734s |        |
-| ✅        | Tempest Manga                                     | https://mangatempest.com                     | 0.772s |        |
-| ✅        | Temple Scan                                       | https://templecomic.com                      | 1.033s |        |
-| ✅        | The Draw Play                                     | https://www.thedrawplay.com                  | 3.230s |        |
-| ✅        | The Duck Webcomics                                | https://www.theduckwebcomics.com             | 1.250s |        |
-| ✅        | The Girl from Random Chatting Manga Online        | https://thegirlfromrandomchatting.com        | 1.448s |        |
-| ✅        | The Hentai                                        | https://en.thehentai.net                     | 0.741s |        |
-| ✅        | The Hentai                                        | https://thehentai.net                        | 0.805s |        |
-| ✅        | The Interpretation of Shadows                     | https://tioscomic.com                        | 0.873s |        |
-| ✅        | The Library of Ohara                              | https://thelibraryofohara.com                | 7.603s |        |
-| ✅        | The Order Of The Stick (OOTS)                     | https://www.giantitp.com                     | 0.271s |        |
-| ✅        | The Property of Hate                              | https://jolleycomics.com                     | 3.345s |        |
-| ✅        | The Wandering Inn                                 | https://webcomic.wanderinginn.com            | 0.416s |        |
-| ✅        | ThienThaiTruyen                                   | https://thienthaitruyen17.com                | 0.493s |        |
-| ✅        | Thrive.moe                                        | https://thrive.moe                           | 0.548s |        |
-| ✅        | Thunder Scans                                     | https://en-thunderscans.com                  | 1.457s |        |
-| ✅        | Tia Manhwa                                        | https://tiamanhwa.com                        | 1.510s |        |
-| ✅        | TIBIU漫画                                           | https://comic.tibiu.net                      | 1.246s |        |
-| ✅        | TimelessToons                                     | https://timelesstoons.net                    | 1.450s |        |
-| ✅        | Tinyview                                          | https://tinyview.com                         | 3.006s |        |
-| ✅        | TMOHentai (unoriginal)                            | https://tmohentai.app                        | 1.092s |        |
-| ✅        | TmoManhwa                                         | https://tmomanhwa.com                        | 0.631s |        |
-| ✅        | Tomilo-lib                                        | https://tomilo-lib.ru                        | 3.997s |        |
-| ✅        | Tonari no Young Jump                              | https://tonarinoyj.jp                        | 3.219s |        |
-| ✅        | TonizuToon                                        | https://tonizu.top                           | 1.902s |        |
-| ✅        | Toomics                                           | https://global.toomics.com                   | 3.095s |        |
-| ✅        | ToomTam-Manga                                     | https://toomtam-manga.com                    | 1.255s |        |
-| ✅        | Toon Hub                                          | https://toon-hub.com                         | 1.274s |        |
-| ✅        | Toondex                                           | https://toondex.xyz                          | 3.300s |        |
-| ✅        | ToonGod (Unoriginal)                              | https://toongod.cc                           | 0.912s |        |
-| ✅        | ToonGrab                                          | https://toongrab.com                         | 0.368s |        |
-| ✅        | ToonHunter                                        | https://toonhunter.com                       | 1.355s |        |
-| ✅        | Toonily                                           | https://toonily.com                          | 0.741s |        |
-| ✅        | Toonizy                                           | https://toonizy.com                          | 4.837s |        |
-| ✅        | ToonLook                                          | https://toonlook.com                         | 0.279s |        |
-| ✅        | ToonSpace                                         | https://toon.space                           | 0.398s |        |
-| ✅        | Toonsutra                                         | https://www.toonsutra.com                    | 5.900s |        |
-| ✅        | Toontaku                                          | https://toontaku.com                         | 1.829s |        |
-| ✅        | ToonTop                                           | https://toontop.io                           | 0.558s |        |
-| ✅        | Top Manhua                                        | https://mangatop.org                         | 2.803s |        |
-| ✅        | TopComicPorno                                     | https://topcomicporno.com                    | 0.632s |        |
-| ✅        | TopManhua.fan                                     | https://www.topmanhua.fan                    | 0.527s |        |
-| ✅        | Toptoon                                           | https://global.toptoon.com                   | 3.375s |        |
-| ✅        | Toptoon                                           | https://toptoon.com                          | 7.648s |        |
-| ✅        | TOPTOON頂通                                         | https://www.toptoon.net                      | 2.158s |        |
-| ✅        | Torch Comics                                      | https://to-ti.in                             | 4.735s |        |
-| ✅        | Tortuga Ceviri                                    | https://tortugaceviri.com                    | 3.466s |        |
-| ✅        | Tower Of God Manga Online                         | https://w85.thetowerofgod.com                | 1.413s |        |
-| ✅        | Traducciones Moonlight                            | https://traduccionesmoonlight.com            | 1.257s |        |
-| ✅        | Transfusions                                      | https://transfusionscomic.com                | 3.349s |        |
-| ✅        | TritiniaScans                                     | https://tritinia.org                         | 2.232s |        |
-| ✅        | TrManga                                           | https://trmanga.com                          | 1.177s |        |
-| ✅        | Truyen18                                          | https://truyen18.co                          | 1.046s |        |
-| ✅        | TruyenHentaiz                                     | https://truyenhentaiz.net                    | 1.550s |        |
-| ✅        | TruyenQQ                                          | https://truyenqqko.com                       | 0.769s |        |
-| ✅        | TruyenTuoiTho                                     | https://truyentuoitho.com                    | 1.919s |        |
-| ✅        | TruyenTVN                                         | https://truyentvn.net                        | 1.475s |        |
-| ✅        | Truyện Hentai 18+                                 | https://truyenhentai18.net                   | 1.513s |        |
-| ✅        | Truyện tranh đam mỹ                               | https://truyentranhdammy.site                | 1.934s |        |
-| ✅        | Tsuki Comics                                      | https://tsukicomics.com                      | 1.214s |        |
-| ✅        | Tsundoku Traduções                                | https://tsundoku.com.br                      | 1.167s |        |
-| ✅        | TuSachXinhXinh                                    | https://tusachxinhxinh12.online              | 3.128s |        |
-| ✅        | TuttoAnimeManga                                   | https://tuttoanimemanga.net                  | 3.680s |        |
-| ✅        | Twi4                                              | https://sai-zen-sen.jp/comics/twi4           | 2.279s |        |
-| ✅        | Twicomi                                           | https://twicomi.com                          | 3.250s |        |
-| ✅        | Türkçe Manga Oku                                  | https://trmangaoku.com                       | 5.373s |        |
-| ✅        | U-NEXT                                            | https://video.unext.jp                       | 1.472s |        |
-| ✅        | Uchuujin Projects                                 | https://uchuujinmangas.com                   | 0.666s |        |
-| ✅        | Uncensored Manga                                  | https://uncensoredmanga.com                  | 0.610s |        |
-| ✅        | UnderTranslations                                 | https://undertranslations.com                | 4.412s |        |
-| ✅        | UniComics                                         | https://unicomics.ru                         | 3.362s |        |
-| ✅        | Universo Hentai                                   | https://universohentai.com                   | 0.970s |        |
-| ✅        | Usagi                                             | https://web.usagi.one                        | 2.485s |        |
-| ✅        | Utifa                                             | https://bx.yaimer.com                        | 1.270s |        |
-| ✅        | Utsukushii                                        | https://utsukushii-bg.com                    | 13s    |        |
-| ✅        | V2PH                                              | https://www.v2ph.com                         | 0.888s |        |
-| ✅        | Valir Scans                                       | https://valirscans.org                       | 1.985s |        |
-| ✅        | Vegitoons                                         | https://vegitoons.black                      | 5.835s |        |
-| ✅        | Verdinha                                          | https://verdinha.wtf                         | 0.186s |        |
-| ✅        | vgperson                                          | https://vgperson.com                         | 5.114s |        |
-| ✅        | VietManhwa                                        | https://vietmanhwa.org                       | 1.216s |        |
-| ✅        | VinaHentai                                        | https://vinahentai.love                      | 0.653s |        |
-| ✅        | Vinnie Veritas - CCC                              | https://ccc.vinnieveritas.com                | 0.684s |        |
-| ✅        | Violet Scans                                      | https://violetmanga.com                      | 0.968s |        |
-| ✅        | VisorManga (unoriginal)                           | https://visormanga.com                       | 1.059s |        |
-| ✅        | ViTruyen                                          | https://vitruyen1.com                        | 1.203s |        |
-| ✅        | Vixen Logic                                       | https://www.vixenlogic.com                   | 3.194s |        |
-| ✅        | VIZ Manga                                         | https://www.viz.com                          | 0.323s |        |
-| ✅        | VIZ Shonen Jump                                   | https://www.viz.com                          | 3.136s |        |
-| ✅        | Vortex Scans                                      | https://vortexscans.org                      | 0.605s |        |
-| ✅        | VoyceMe                                           | https://www.voyce.me                         | 1.840s |        |
-| ✅        | VyvyManga                                         | https://mangavyvy.com                        | 6.167s |        |
-| ✅        | VyvyManga                                         | https://mangavyvy.net                        | 0.978s |        |
-| ✅        | W Porn Comics                                     | https://de.wporncomics.com                   | 0.773s |        |
-| ✅        | W Porn Comics                                     | https://es.wporncomics.com                   | 1.395s |        |
-| ✅        | W Porn Comics                                     | https://pt.wporncomics.com                   | 0.861s |        |
-| ✅        | W Porn Comics                                     | https://wporncomics.com                      | 0.786s |        |
-| ✅        | WaManga                                           | https://wamanga.ru                           | 3.471s |        |
-| ✅        | Web Fandom                                        | https://webfandom.ru                         | 3.899s |        |
-| ✅        | Webcomics                                         | https://webcomicsapp.com                     | 1.041s |        |
-| ✅        | Webdex Scans                                      | https://webdexscans.com                      | 0.832s |        |
-| ✅        | Webnex                                            | https://webnex.cc                            | 1.206s |        |
-| ✅        | Webtoon Hentai (unoriginal)                       | https://webtoonhentai.org                    | 33s    |        |
-| ✅        | Webtoonia                                         | https://webtoonia.fun                        | 1.264s |        |
-| ✅        | WebtoonOku                                        | https://webtoonoku.org                       | 0.945s |        |
-| ✅        | Webtoons.com                                      | https://www.webtoons.com                     | 6.108s |        |
-| ✅        | WebtoonScan                                       | https://webtoonscan.org                      | 0.373s |        |
-| ✅        | Weeb Central                                      | https://weebcentral.com                      | 0.683s |        |
-| ✅        | WeLoveManga                                       | https://weloma.net                           | 0.727s |        |
-| ✅        | West Manga                                        | https://v1.westmanga.my                      | 0.586s |        |
-| ✅        | West Manga                                        | https://v1.westmanga.top                     | 5.975s |        |
-| ✅        | Writer Scans                                      | https://writerscans.com                      | 0.862s |        |
-| ✅        | Wurmz                                             | https://wurmz.net                            | 5.925s |        |
-| ✅        | XArt Hunter                                       | https://www.xarthunter.com                   | 1.115s |        |
-| ✅        | XCOMIC                                            | https://comik.to                             | 1.205s |        |
-| ✅        | XCOMIC                                            | https://xcomic.me                            | 1.232s |        |
-| ✅        | Xiaoaitoon                                        | https://xiaoaitoon.org.tr                    | 1.501s |        |
-| ✅        | Xiutaku                                           | https://xiutaku.com                          | 0.951s |        |
-| ✅        | xkcd                                              | https://es.xkcd.com                          | 9.599s |        |
-| ✅        | xkcd                                              | https://xkcd.com                             | 0.167s |        |
-| ✅        | xkcd                                              | https://xkcd.lapin.org                       | 4.970s |        |
-| ✅        | xkcd                                              | https://xkcd.ru                              | 0.484s |        |
-| ✅        | xkcd                                              | https://xkcd.tw                              | 4.376s |        |
-| ✅        | XlecX                                             | https://xlecx.one                            | 0.448s |        |
-| ✅        | XOXO Comics                                       | https://xoxocomic.com                        | 0.860s |        |
-| ✅        | XYZ Comics                                        | https://xyzcomics.com                        | 0.993s |        |
-| ✅        | YagamiProject                                     | https://read.yagami.me                       | 8.874s |        |
-| ✅        | YakshaComics                                      | https://yakshacomics.com                     | 1.763s |        |
-| ✅        | Yaoi Fan Club                                     | https://yaoifanclub.com                      | 1.410s |        |
-| ✅        | Yaoi Flix                                         | https://yaoiflix.nl                          | 1.106s |        |
-| ✅        | Yaoi Haven Reborn                                 | https://yaoihavenreborn.com                  | 1.030s |        |
-| ✅        | Yaoi Manga Oku                                    | https://yaoimangaoku.net                     | 5.145s |        |
-| ✅        | Yaoi Manga Online                                 | https://yaoimangaonline.com                  | 0.505s |        |
-| ✅        | YaoiScan (Unoriginal)                             | https://yaoiscan.me                          | 1.172s |        |
-| ✅        | Yiff Comics (unoriginal)                          | https://yiff-comics.com                      | 0.143s |        |
-| ✅        | Yomonga                                           | https://www.yomonga.com                      | 3.819s |        |
-| ✅        | Yomu Comics                                       | https://yomu.com.br                          | 1.209s |        |
-| ✅        | Yona Bar                                          | https://yonaber.com                          | 2.253s |        |
-| ✅        | Young Jump+                                       | https://ynjn.jp                              | 6.637s |        |
-| ✅        | YSK Comics                                        | https://www.ysk-comics.com                   | 2.595s |        |
-| ✅        | YuKomik                                           | https://v1.yukomik.com                       | 1.384s |        |
-| ✅        | Yuri on Air                                       | https://yurionair.top                        | 1.466s |        |
-| ✅        | Yuri-Online                                       | https://yuri-online.com                      | 0.277s |        |
-| ✅        | YuriGarden                                        | https://yurigarden.moe                       | 1.287s |        |
-| ✅        | YuriIsland                                        | https://yuri-island.com                      | 0.479s |        |
-| ✅        | YuriNeko                                          | https://yurinekoz.com                        | 0.915s |        |
-| ✅        | Yurivan                                           | https://www.yurivan.com                      | 0.753s |        |
-| ✅        | Zazamanga                                         | https://www.zazamanga.com                    | 0.886s |        |
-| ✅        | ZealPlane                                         | https://www.zealplane.com                    | 0.990s |        |
-| ✅        | Zebrack                                           | https://zebrack-comic.shueisha.co.jp         | 3.670s |        |
-| ✅        | Zenko                                             | https://zenko.online                         | 1.308s |        |
-| ✅        | Zenon                                             | https://comic-zenon.com                      | 11s    |        |
-| ✅        | Zerosum Online                                    | https://zerosumonline.com                    | 3.407s |        |
-| ✅        | zero搬运网                                           | http://www.zerobyw33.com                     | 0.852s |        |
-| ✅        | ZettaHQ                                           | https://zettahq.com                          | 0.648s |        |
-| ✅        | ZetTruyen                                         | https://www.zettruyen6.com                   | 0.982s |        |
-| ✅        | ZeurelScan                                        | https://www.zeurelscan.com                   | 0.931s |        |
-| ✅        | ZinManga.art                                      | https://www.zinmanga.art                     | 1.201s |        |
-| ✅        | Zinmanga.net                                      | https://www.zinmanga.net                     | 0.669s |        |
-| ✅        | ZonaTMO.org (unoriginal)                          | https://zonatmo.org                          | 0.913s |        |
-| ✅        | Zonatmo.to (unoriginal)                           | https://otakuteca.net                        | 1.317s |        |
-| ✅        | Zonatmo.to (unoriginal)                           | https://zonatmo.to                           | 0.762s |        |
-| ✅        | Ưng Tỷ Comics                                     | https://ungtycomics.net                      | 1.984s |        |
-| ✅        | آر هنتاي                                          | https://arhentai.net                         | 1.571s |        |
-| ✅        | مانجا العاشق                                      | https://3asq.online                          | 1.841s |        |
-| ✅        | مانجا اون لاين                                    | https://www.onma.me                          | 1.555s |        |
-| ✅        | مانجا باب                                         | https://mangabab.com                         | 0.503s |        |
-| ✅        | مانجا ليك                                         | https://lekmanga.online                      | 1.532s |        |
-| ✅        | مانجا ليك                                         | https://lekmanga.site                        | 1.237s |        |
-| ✅        | مانجا ليك                                         | https://like-manga.net                       | 0.836s |        |
-| ✅        | مانجا ليك                                         | https://manga-leko.site                      | 1.055s |        |
-| ✅        | مانجا ليك                                         | https://mangaleknet.com                      | 1.103s |        |
-| ✅        | مانجا لينك                                        | https://link-manga.net                       | 0.694s |        |
-| ✅        | مانغا عربي                                        | https://mangaar.com                          | 0.947s |        |
-| ✅        | هنتاي سلاير                                       | https://hentaislayer.net                     | 5.908s |        |
-| ✅        | هنتاي ليك                                         | https://hentailek.com                        | 0.805s |        |
-| ✅        | ดองมังงะ                                          | https://dongmanga.com                        | 1.315s |        |
-| ✅        | สดใสเมะ                                           | https://www.xn--l3c0azab5a2gta.com           | 0.365s |        |
-| ✅        | 《崩坏3》IP站                                          | https://comic.bh3.com                        | 7.673s |        |
-| ✅        | がうがうモンスター＋                                        | https://gaugau.futabanet.jp                  | 2.791s |        |
-| ✅        | やわらかスピリッツ                                         | https://yawaspi.com                          | 3.271s |        |
-| ✅        | カドコミ                                              | https://comic-walker.com                     | 3.553s |        |
-| ✅        | ヌキブックス                                            | https://nukibooks.com                        | 0.521s |        |
-| ✅        | マンガほっと                                            | https://web.mangahot.jp                      | 4.323s |        |
-| ✅        | マンガ図書館Z                                           | https://www.mangaz.com                       | 2.091s |        |
-| ✅        | ヤンマガ（グラビア）                                        | https://yanmaga.jp                           | 3.944s |        |
-| ✅        | ヤンマガ（マンガ）                                         | https://yanmaga.jp                           | 4.193s |        |
-| ✅        | ワンパンマン                                            | http://galaxyheavyblow.web.fc2.com           | 9.936s |        |
-| ✅        | 一本漫画                                              | https://www.yibenmanhua.com                  | 6.409s |        |
-| ✅        | 优酷漫画                                              | https://www.ykmh.net                         | 0.169s |        |
-| ✅        | 再漫画                                               | https://manhua.zaimanhua.com                 | 3.438s |        |
-| ✅        | 动漫屋                                               | https://www.dm5.cn                           | 4.042s |        |
-| ✅        | 动漫屋                                               | https://www.dm5.com                          | 13s    |        |
-| ✅        | 包子漫画                                              | https://cn.dinnerku.com                      | 3.145s |        |
-| ✅        | 包子漫画                                              | https://cn.kukuc.co                          | 4.454s |        |
-| ✅        | 包子漫画                                              | https://cn.twmanga.com                       | 3.903s |        |
-| ✅        | 包子漫画                                              | https://cn.webmota.com                       | 1.481s |        |
-| ✅        | 包子漫画                                              | https://tw.dinnerku.com                      | 8.875s |        |
-| ✅        | 包子漫画                                              | https://tw.kukuc.co                          | 2.668s |        |
-| ✅        | 包子漫画                                              | https://tw.twmanga.com                       | 4.357s |        |
-| ✅        | 包子漫画                                              | https://tw.webmota.com                       | 3.724s |        |
-| ✅        | 包子漫画                                              | https://www.dinnerku.com                     | 2.946s |        |
-| ✅        | 包子漫画                                              | https://www.kukuc.co                         | 3.809s |        |
-| ✅        | 包子漫画                                              | https://www.twmanga.com                      | 2.545s |        |
-| ✅        | 包子漫画                                              | https://www.webmota.com                      | 3.034s |        |
-| ✅        | 咕咚漫画                                              | https://www.kutoon.com                       | 1.068s |        |
-| ✅        | 咕咚漫畫                                              | https://www.kutoon.com                       | 0.823s |        |
-| ✅        | 哔咔漫画                                              | https://manhuabika.com                       | 0.457s |        |
-| ✅        | 哔哩哔哩漫画                                            | https://manga.bilibili.com                   | 3.827s |        |
-| ✅        | 嗶哩漫畫                                              | https://www.bilimanga.net                    | 3.725s |        |
-| ✅        | 国漫吧                                               | https://www.guoman8.cc                       | 1.864s |        |
-| ✅        | 嬉皮漫畫                                              | https://m.hipmh.com                          | 0.382s |        |
-| ✅        | 小黄书                                               | https://en.xchina.co                         | 0.593s |        |
-| ✅        | 小黄书                                               | https://es.xchina.co                         | 1.291s |        |
-| ✅        | 小黄书                                               | https://kr.xchina.co                         | 0.905s |        |
-| ✅        | 小黄书                                               | https://tw.xchina.co                         | 1.061s |        |
-| ✅        | 小黄书                                               | https://xchina.co                            | 1.508s |        |
-| ✅        | 布丁漫画                                              | https://hxy10.com                            | 1.695s |        |
-| ✅        | 布丁漫画                                              | https://hxy4.com                             | 7.052s |        |
-| ✅        | 布丁漫画                                              | https://qimeitj.com                          | 1.451s |        |
-| ✅        | 快看漫画                                              | https://www.kuaikanmanhua.com                | 3.316s |        |
-| ✅        | 我爱漫画                                              | https://www.woimh.com                        | 8.258s |        |
-| ✅        | 拷貝漫畫                                              | https://www.copy20.com                       | 2.986s |        |
-| ✅        | 拷貝漫畫                                              | https://www.copy4000.com                     | 1.257s |        |
-| ✅        | 拷貝漫畫                                              | https://www.copy5000.com                     | 1.294s |        |
-| ✅        | 拷貝漫畫                                              | https://www.copymanga.fun                    | 1.704s |        |
-| ✅        | 拷貝漫畫                                              | https://www.mangacopy.com                    | 0.999s |        |
-| ✅        | 杂志迷                                               | https://www.zazhimi.net                      | 6.864s |        |
-| ✅        | 東立                                                | https://ebook.tongli.com.tw                  | 2.392s |        |
-| ✅        | 极速漫画                                              | https://www.1kkk.com                         | 8.119s |        |
-| ✅        | 泰拉记事社                                             | https://comic.hypergryph.com                 | 5.201s |        |
-| ✅        | 漫客栈                                               | https://www.mkzhan.com                       | 8.918s |        |
-| ✅        | 漫小肆韓漫                                             | https://ikanmh.cc                            | 1.432s |        |
-| ✅        | 漫小肆韓漫                                             | https://ikanmh.xyz                           | 1.438s |        |
-| ✅        | 漫本                                                | https://www.manben.com                       | 4.016s |        |
-| ✅        | 漫画1234                                            | https://m.wmh1234.com                        | 2.337s |        |
-| ✅        | 漫画160                                             | https://www.mh160mh.com                      | 0.490s |        |
-| ✅        | 漫画manga                                           | https://www.mh03.com                         | 3.804s |        |
-| ✅        | 漫画屋                                               | https://www.mhua5.com                        | 0.537s |        |
-| ✅        | 漫画柜                                               | https://tw.manhuagui.com                     | 2.261s |        |
-| ✅        | 漫画柜                                               | https://www.manhuagui.com                    | 1.746s |        |
-| ✅        | 漫画社                                               | https://www.311s.com                         | 5.111s |        |
-| ✅        | 漫画社                                               | https://www.m206.com                         | 4.560s |        |
-| ✅        | 無限動漫                                              | https://www.8comic.com                       | 1.178s |        |
-| ✅        | 爱奇艺叭嗒                                             | https://bud.m.iqiyi.com                      | 7.499s |        |
-| ✅        | 瓜子漫画                                              | https://www.guazimanhua.com                  | 4.640s |        |
-| ✅        | 禁漫天堂                                              | https://18comic.ink                          | 6.542s |        |
-| ✅        | 米卡插画                                              | https://mikagogo.com                         | 5.844s |        |
-| ✅        | 紳士漫畫                                              | https://www.cloudwn.shop                     | 0.597s |        |
-| ✅        | 紳士漫畫                                              | https://www.wn01.cfd                         | 1.033s |        |
-| ✅        | 紳士漫畫                                              | https://www.wnacg.buzz                       | 1.440s |        |
-| ✅        | 紳士漫畫                                              | https://www.wnacg.com                        | 0.798s |        |
-| ✅        | 紳士漫畫                                              | https://www.wnacg.site                       | 2.969s |        |
-| ✅        | 紳士漫畫                                              | https://www.wnmanga.shop                     | 0.776s |        |
-| ✅        | 绅士会所                                              | https://www.hentaiclub.net                   | 0.552s |        |
-| ✅        | 肉漫屋                                               | https://rouman5.com                          | 0.652s |        |
-| ✅        | 艾米漫画                                              | https://www.aymry.com                        | 6.938s |        |
-| ✅        | 花咔漫畫                                              | https://app.huakacomic.com                   | 1.938s |        |
-| ✅        | 電脳マヴォ                                             | https://mavo.takekuma.jp                     | 5.453s |        |
-| ✅        | 顶漫画                                               | https://www.dingmanhua.com                   | 1.330s |        |
-| ✅        | 香香腐宅                                              | https://boylove.cc                           | 6.299s |        |
-| ✅        | 香香腐宅                                              | https://boylove4.xyz                         | 0.905s |        |
-| ✅        | 鸟鸟韩漫                                              | https://nnhanman.xyz                         | 1.129s |        |
-| ✅        | 龙禁漫                                               | https://52longjm.com                         | 1.088s |        |
-| ✅        | 龙禁漫                                               | https://long5.org                            | 1.079s |        |
-| ✅        | 龙禁漫                                               | https://long52.com                           | 0.989s |        |
-| ✅        | 龙禁漫                                               | https://long6.xyz                            | 1.014s |        |
-| ✅        | 龙禁漫                                               | https://long7.org                            | 0.795s |        |
-| ✅        | 龙禁漫                                               | https://long7.xyz                            | 1.423s |        |
-| ✅        | 龙禁漫                                               | https://long81.com                           | 0.891s |        |
-| ✅        | 龙禁漫                                               | https://long82.com                           | 0.963s |        |
-| ✅        | 龙禁漫                                               | https://long9.xyz                            | 0.881s |        |
-| ✅        | 龙禁漫                                               | https://long91.com                           | 0.925s |        |
-| ✅        | 龙禁漫                                               | https://long91.org                           | 0.857s |        |
-| ✅        | 龙禁漫                                               | https://long91.xyz                           | 1.294s |        |
-| ✅        | 龙禁漫                                               | https://long92.org                           | 6.305s |        |
-| ✅        | 龙禁漫                                               | https://longjm.com                           | 1.090s |        |
-| ✅        | 龙禁漫                                               | https://longjm.org                           | 1.037s |        |
-| ✅        | 망가24                                              | https://ko.manga24.net                       | 4.166s |        |
-| ✅        | 망가토끼                                              | https://mg.mangatoki2.com                    | 0.627s |        |
-| ✅        | 짭툰                                                | https://www.jjaptoon011.com                  | 1.649s |        |
+| ✅        | Manhwa Comics                                     | https://manhwacomics.com                     | 0.656s |        |
+| ✅        | Manhwa Indo                                       | https://www.manhwaindo.my                    | 1.331s |        |
+| ✅        | Manhwa List                                       | https://m1.manhwalist.my.id                  | 2.332s |        |
+| ✅        | Manhwa Reads                                      | https://manhwareads.com                      | 3.040s |        |
+| ✅        | Manhwa Toon                                       | https://www.manhwatoon.com                   | 1.210s |        |
+| ✅        | Manhwa18                                          | https://manhwa18.com                         | 1.195s |        |
+| ✅        | Manhwa18.cc                                       | https://manhwa18.cc                          | 1.310s |        |
+| ✅        | Manhwa18.Net                                      | https://manhwa18.net                         | 0.890s |        |
+| ✅        | Manhwa18Dash                                      | https://manhwa18dash.com                     | 2.284s |        |
+| ✅        | Manhwa18TX                                        | https://manhwa18tx.com                       | 1.079s |        |
+| ✅        | Manhwa210                                         | https://manhwa210.com                        | 1.942s |        |
+| ✅        | ManhwaBreakup                                     | https://www.manhwabreakup.com                | 0.690s |        |
+| ✅        | ManhwaBuddy                                       | https://manhwabuddy.com                      | 0.796s |        |
+| ✅        | ManhwaClub.net                                    | https://manhwaclub.net                       | 1.222s |        |
+| ✅        | Manhwaddict                                       | https://manhwaddict.com                      | 0.646s |        |
+| ✅        | ManhwaDen                                         | https://www.manhwaden.com                    | 1.464s |        |
+| ✅        | ManhwaFan                                         | https://www.manhwafan.com                    | 0.676s |        |
+| ✅        | ManhwaGalaxy                                      | https://manhwagalaxy.com                     | 0.896s |        |
+| ✅        | ManhwaHub.to                                      | https://manhwahub.to                         | 0.733s |        |
+| ✅        | ManhwaLand.baby (unoriginal)                      | https://www.manhwaland.baby                  | 1.412s |        |
+| ✅        | ManhwaLand.mom                                    | https://link.manhwaland.land                 | 1.335s |        |
+| ✅        | ManhwaOnline                                      | https://manhwaonline.org                     | 0.924s |        |
+| ✅        | Manhwatop                                         | https://manhwatop.com                        | 2.794s |        |
+| ✅        | ManhwaUS                                          | https://manhwaus.net                         | 0.996s |        |
+| ✅        | ManhwaWeb                                         | https://manhwaweb.com                        | 0.349s |        |
+| ✅        | ManhwaX (unoriginal)                              | https://manhwax.pro                          | 7.281s |        |
+| ✅        | ManhwaZ                                           | https://manhwaz.cc                           | 1.083s |        |
+| ✅        | Manta                                             | https://manta.net/en                         | 0.375s |        |
+| ✅        | Manta                                             | https://manta.net/es                         | 0.209s |        |
+| ✅        | Manwame                                           | https://manwame.com                          | 1.588s |        |
+| ✅        | Marmota                                           | https://marmota.me                           | 1.403s |        |
+| ✅        | MayoTune                                          | https://mayochuu.xyz                         | 1.323s |        |
+| ✅        | Mcomics                                           | https://www.mcomics.co.kr                    | 1.838s |        |
+| ✅        | Mecha Comic                                       | https://mechacomic.jp                        | 2.476s |        |
+| ✅        | MeDamTruyen                                       | https://saytongtaii.site                     | 1.657s |        |
+| ✅        | MegaBanana                                        | https://megabanana.mx                        | 0.649s |        |
+| ✅        | MegaHentai                                        | https://megahentai.biz                       | 1.026s |        |
+| ✅        | Megatokyo                                         | https://megatokyo.com                        | 0.953s |        |
+| ✅        | MeHentai                                          | https://mehentai.live                        | 7.130s |        |
+| ✅        | Mehgazone                                         | https://mehgazone.com                        | 2.089s |        |
+| ✅        | Melapela Comics                                   | https://melapelacomics.com                   | 0.557s |        |
+| ✅        | Menudo-Fansub                                     | https://www.menudo-fansub.com                | 4.037s |        |
+| ✅        | MeoSSS                                            | https://meosss.com                           | 0.626s |        |
+| ✅        | MeoSua                                            | https://meosua.org                           | 1.450s |        |
+| ✅        | Merlin Manga                                      | https://merlinmanga.com                      | 0.738s |        |
+| ✅        | Merlin Shoujo                                     | https://merlinshoujo.com                     | 1.629s |        |
+| ✅        | Metart Hunter                                     | https://www.metarthunter.com                 | 5.661s |        |
+| ✅        | MG Komik                                          | https://one.mgkomik.to                       | 0.940s |        |
+| ✅        | MHScans                                           | https://mhscans.com                          | 1.293s |        |
+| ✅        | Miau Scan                                         | https://leer.lectovela.com                   | 6.287s |        |
+| ✅        | Mihentai                                          | https://mihentai.net                         | 0.537s |        |
+| ✅        | MikoRoku                                          | https://mikoroku.com                         | 0.897s |        |
+| ✅        | MikoRoku                                          | https://mikoroku.top                         | 0.332s |        |
+| ✅        | Mikrokosmos Fansub                                | https://mikrokosmos.fans                     | 0.341s |        |
+| ✅        | MikuDoujin                                        | https://miku-doujin.com                      | 1.223s |        |
+| ✅        | Milftoon                                          | https://milftoon.xxx                         | 0.850s |        |
+| ✅        | MiMiHentai                                        | https://mimihentai.net                       | 1.098s |        |
+| ✅        | Minda Fansub                                      | https://mindafansub.nl                       | 0.893s |        |
+| ✅        | MinoTruyen Comics                                 | https://minotruyenv5.xyz                     | 0.962s |        |
+| ✅        | MinoTruyen Hentai                                 | https://minotruyenv5.xyz                     | 0.895s |        |
+| ✅        | MinoTruyen Manga                                  | https://minotruyenv5.xyz                     | 0.292s |        |
+| ✅        | MintManga                                         | https://2.mintmanga.one                      | 1.964s |        |
+| ✅        | Minus Creators                                    | https://minuscreators.com                    | 0.305s |        |
+| ✅        | MirrorKomik                                       | https://mirrorkomik.info                     | 4.732s |        |
+| ✅        | MissKon                                           | https://misskon.com                          | 1.088s |        |
+| ✅        | Mist Scans                                        | https://mistscans.to                         | 1.106s |        |
+| ✅        | Mitaku                                            | https://mitaku.net                           | 0.372s |        |
+| ✅        | MOJOIN                                            | https://mojoin.com                           | 1.913s |        |
+| ✅        | Mokuro                                            | https://mokuro.moe                           | 2.702s |        |
+| ✅        | momon:GA                                          | https://momon-ga.la                          | 0.727s |        |
+| ✅        | Mono Manga                                        | https://monomanga.com.tr                     | 1.545s |        |
+| ✅        | Monochrome Custom                                 | https://monochromecms.netlify.app            | 0.871s |        |
+| ✅        | Monochrome Scans                                  | https://manga.d34d.one                       | 0.526s |        |
+| ✅        | Monopoly Scan                                     | https://monopolymanhua.com                   | 3.306s |        |
+| ✅        | Monte Tai                                         | https://montetaiscanlator.xyz                | 1.780s |        |
+| ✅        | Moon Daisy Scans                                  | https://moondaisyscans.xyz                   | 1.279s |        |
+| ✅        | MR Tenzus                                         | https://mrtenzus.com                         | 2.387s |        |
+| ✅        | Mr. Blue                                          | https://m.mrblue.com                         | 5.417s |        |
+| ✅        | MToon                                             | https://mtoon.win                            | 0.766s |        |
+| ✅        | Mugiwara-no Streaming                             | https://www.mugiwara-no-streaming.com        | 0.966s |        |
+| ✅        | Muito Hentai                                      | https://www.muitohentai.com                  | 0.448s |        |
+| ✅        | Multporn                                          | https://multporn.net                         | 1.079s |        |
+| ✅        | Mundo Hentai                                      | https://mundohentaioficial.com               | 0.554s |        |
+| ✅        | Mundo Manhwa                                      | https://mundomanhwa.com                      | 1.250s |        |
+| ✅        | Music Book Japan                                  | https://music-book.jp                        | 8.481s |        |
+| ✅        | MyAdultComics                                     | https://myadultcomics.com                    | 3.760s |        |
+| ✅        | MyComic                                           | https://mycomic.com                          | 1.395s |        |
+| ✅        | MyHentaiComics                                    | https://myhentaicomics.com                   | 0.716s |        |
+| ✅        | MyHentaiGallery                                   | https://myhentaigallery.com                  | 0.918s |        |
+| ✅        | MyMangaList                                       | https://www5.mymangalist.org                 | 0.475s |        |
+| ✅        | MyNimeku                                          | https://www.mynimeku.com                     | 0.796s |        |
+| ✅        | MyReadingComic                                    | https://myreadingcomic.com                   | 1.166s |        |
+| ✅        | Myth Toons                                        | https://mythtoons.org                        | 1.494s |        |
+| ✅        | Nairatoon                                         | https://nairatoon.com                        | 0.985s |        |
+| ✅        | Naisho                                            | https://naisho.moe                           | 1.312s |        |
+| ✅        | NamiComi                                          | https://namicomi.com                         | 2.156s |        |
+| ✅        | Nanase Project                                    | https://nanaseproject.com                    | 3.164s |        |
+| ✅        | Nano-Manga                                        | https://nano-manga.com                       | 0.183s |        |
+| ✅        | NarasiNinja                                       | https://narasininja.net                      | 1.633s |        |
+| ✅        | Natsu                                             | https://natsu.one                            | 1.524s |        |
+| ✅        | Naver Webtoon                                     | https://comic.naver.com                      | 3.809s |        |
+| ✅        | Naver Webtoon Best Challenge                      | https://comic.naver.com                      | 1.301s |        |
+| ✅        | Naver Webtoon Challenge                           | https://comic.naver.com                      | 8.630s |        |
+| ✅        | NavyTeam                                          | https://navyteams.com                        | 1.849s |        |
+| ✅        | Nebula Scans                                      | https://www.nebula-scans.kdns.fr             | 1.080s |        |
+| ✅        | Nebulosa Scan                                     | https://nebulosascan.com                     | 1.327s |        |
+| ✅        | Nekopost                                          | https://www.nekopost.net                     | 3.425s |        |
+| ✅        | NekoScans                                         | https://nekoproject.org                      | 0.455s |        |
+| ✅        | Nemesisscans                                      | https://nemesisscans.com                     | 1.448s |        |
+| ✅        | Neon Ichiban                                      | https://neonichiban.com                      | 2.430s |        |
+| ✅        | NetTruyenS (unoriginal)                           | https://nettruyen17s.com                     | 1.356s |        |
+| ✅        | NetTruyenZZ (unoriginal)                          | https://nettruyen.com.co                     | 1.181s |        |
+| ✅        | NewXToon                                          | https://newxtoon5.com                        | 2.239s |        |
+| ✅        | NexComic                                          | https://nexcomic.com                         | 6.535s |        |
+| ✅        | Nexus Mangás                                      | https://www.nexusmangas.com                  | 0.506s |        |
+| ✅        | NexusScanlation                                   | https://nexusscanlation.com                  | 1.481s |        |
+| ✅        | Ngomik (unoriginal)                               | https://02.ngomik.cc                         | 2.296s |        |
+| ✅        | nHentai Yaoi                                      | https://nhentaiyaoi.com                      | 0.932s |        |
+| ✅        | NHentai.to                                        | https://nhentai.to                           | 0.557s |        |
+| ✅        | NHentai.website                                   | https://9hentai.uk                           | 6.776s |        |
+| ✅        | NHentai.website                                   | https://9hentai.us                           | 1.637s |        |
+| ✅        | NHentai.website                                   | https://hitomi.uk                            | 0.974s |        |
+| ✅        | NHentai.website                                   | https://nhentai.jp.net                       | 1.356s |        |
+| ✅        | NHentai.website                                   | https://nhentai.website                      | 0.873s |        |
+| ✅        | NHentai.xxx                                       | https://nhentai.xxx                          | 0.999s |        |
+| ✅        | Niceoppai                                         | https://www.niceoppai.net                    | 1.812s |        |
+| ✅        | Nicomanga                                         | https://nicomanga.com                        | 0.591s |        |
+| ✅        | Nicovideo Seiga                                   | https://sp.manga.nicovideo.jp                | 2.667s |        |
+| ✅        | NihonKuni                                         | https://nihonkuni.com                        | 1.283s |        |
+| ✅        | Niji Translations                                 | https://niji-translations.com                | 4.759s |        |
+| ✅        | Nikkangecchan                                     | https://nikkangecchan.jp                     | 3.670s |        |
+| ✅        | NineGrid                                          | https://9grid.cc                             | 3.530s |        |
+| ✅        | NineHentai                                        | https://9hentai.so                           | 1.338s |        |
+| ✅        | Ninko Comics                                      | https://ninkocomics.com                      | 0.911s |        |
+| ✅        | Noble Scans                                       | https://noble-scans.com                      | 3.283s |        |
+| ✅        | Nona Fansub                                       | https://nonafansub.com                       | 1.263s |        |
+| ✅        | Nora no Fansub                                    | https://www.noranofansub.com                 | 30s    |        |
+| ✅        | Noromax                                           | https://noromax02.my.id                      | 3.226s |        |
+| ✅        | Novatoon                                          | https://novatoon.com                         | 0.895s |        |
+| ✅        | NovelDex                                          | https://noveldex.io                          | 1.833s |        |
+| ✅        | Nox Subs                                          | https://noxsubs.net                          | 1.287s |        |
+| ✅        | NSFWalbum                                         | https://nsfwalbum.com                        | 0.808s |        |
+| ✅        | NTR-Manga                                         | https://www.ntr-manga.net                    | 0.415s |        |
+| ✅        | Nuvia Toon                                        | https://nuviatoon.org                        | 1.015s |        |
+| ✅        | Nyanu Kafe                                        | https://nyanukafe.com                        | 6.892s |        |
+| ✅        | Nyrax Manga                                       | https://nyraxmanga.com                       | 2.760s |        |
+| ✅        | Nyx Scans                                         | https://nyxscans.com                         | 0.364s |        |
+| ✅        | O Translations                                    | https://otl.moe                              | 1.321s |        |
+| ✅        | Oblivion Scans                                    | https://oblivionscans.com                    | 1.075s |        |
+| ✅        | OceComic                                          | https://ocecomic.com                         | 7.080s |        |
+| ✅        | OctopusManga                                      | https://octopusmanga.com                     | 2.348s |        |
+| ✅        | Oglaf                                             | https://www.oglaf.com                        | 0.896s |        |
+| ✅        | Oh Joy Sex Toy                                    | https://www.ohjoysextoy.com                  | 0.508s |        |
+| ✅        | Ohta Web Comic                                    | https://webcomic.ohtabooks.com               | 5.016s |        |
+| ✅        | OkuScans                                          | https://okuscans.com                         | 0.697s |        |
+| ✅        | Olympus Scanlation                                | https://olympusxyz.com                       | 1.048s |        |
+| ✅        | Omega Scans                                       | https://omegascans.org                       | 0.947s |        |
+| ✅        | Omniscient Scan                                   | https://omniscan.site                        | 0.870s |        |
+| ✅        | Omoi                                              | https://www.omoi.com                         | 1.874s |        |
+| ✅        | One Punch Man Online                              | https://w21.1punchman.com                    | 1.157s |        |
+| ✅        | OneManga.info                                     | https://onemanga.info                        | 1.615s |        |
+| ✅        | OnePiece-Tube                                     | https://onepiece.tube                        | 0.949s |        |
+| ✅        | OneReader                                         | https://onereader.net                        | 0.625s |        |
+| ✅        | ONF MANGAS                                        | https://onfmangas.com                        | 0.851s |        |
+| ✅        | Only The Best Hentai                              | https://onlythebesthentai.com                | 0.462s |        |
+| ✅        | OnlyHaven                                         | https://cum.st                               | 3.264s |        |
+| ✅        | Opiatoon                                          | https://opiatoon.shop                        | 2.088s |        |
+| ✅        | Oppai Stream                                      | https://read.oppai.stream                    | 0.522s |        |
+| ✅        | Orchisasia                                        | https://www.orchisasia.org                   | 0.939s |        |
+| ✅        | OreManga                                          | https://www.oremanga.net                     | 0.388s |        |
+| ✅        | Orion Scans                                       | https://orion-scans.com                      | 1.350s |        |
+| ✅        | OriYami                                           | https://oriyami.com                          | 1.148s |        |
+| ✅        | Ortega Scans                                      | https://ortegascans.fr                       | 6.127s |        |
+| ✅        | OSOSEDKI                                          | https://ososedki.com                         | 0.332s |        |
+| ✅        | Ota Scans                                         | https://yurilab.top                          | 1.663s |        |
+| ✅        | OtakuAngel                                        | https://otakuangel.com                       | 1.350s |        |
+| ✅        | Otakusic                                          | https://otakusic.com                         | 1.563s |        |
+| ✅        | Our Feel                                          | https://ourfeel.jp                           | 4.365s |        |
+| ✅        | Outcats Scans                                     | https://outcatscans.net                      | 1.478s |        |
+| ✅        | PALScans                                          | https://palscans.org                         | 1.053s |        |
+| ✅        | Panda Suki                                        | https://pandasuki.net                        | 2.056s |        |
+| ✅        | PandaToons                                        | https://pandatoons.com                       | 1.146s |        |
+| ✅        | Pantheon Scan                                     | https://pantheon-scan.com                    | 3.068s |        |
+| ✅        | Paradise Scans                                    | https://paradisescans.com                    | 1.534s |        |
+| ✅        | Paradox Scans                                     | https://paradoxscans.com                     | 1.285s |        |
+| ✅        | Paritehaber                                       | https://www.paritehaber.com                  | 6.535s |        |
+| ✅        | Pash Up!                                          | https://pash-up.jp                           | 3.122s |        |
+| ✅        | Patch Friday                                      | https://patchfriday.com                      | 2.088s |        |
+| ✅        | Pawchive                                          | https://pawchive.pw                          | 0.701s |        |
+| ✅        | Peach BL                                          | https://peach-bl.com                         | 0.729s |        |
+| ✅        | PelaTeam                                          | https://pelateam.org                         | 1.239s |        |
+| ✅        | Pepper&Carrot                                     | https://www.peppercarrot.com                 | 6.622s |        |
+| ✅        | Petrotechsociety                                  | https://www.petrotechsociety.org             | 1.429s |        |
+| ✅        | Philia Scans                                      | https://philiascans.org                      | 1.375s |        |
+| ✅        | Phoenix Scans                                     | https://www.phoenixscans.com                 | 1.407s |        |
+| ✅        | Photos18                                          | https://www.photos18.com                     | 0.444s |        |
+| ✅        | PIE COMICS                                        | https://comics.pie.co.jp                     | 4.778s |        |
+| ✅        | Piescans                                          | https://piescans.com                         | 1.517s |        |
+| ✅        | Pix Hentai                                        | https://pixhentai.com                        | 1.054s |        |
+| ✅        | Pixiv                                             | https://www.pixiv.net                        | 3.783s |        |
+| ✅        | Pixivコミック                                         | https://comic.pixiv.net                      | 2.025s |        |
+| ✅        | PizzariaScan                                      | https://pizzariacomics.com                   | 2.826s |        |
+| ✅        | Platinum Lily Scan                                | https://platinumlilyscan.com                 | 9.036s |        |
+| ✅        | Playmate Hunter                                   | https://pmatehunter.com                      | 0.653s |        |
+| ✅        | Plot Twist No Fansub                              | https://plotnofansub.com                     | 1.753s |        |
+| ✅        | Plumics                                           | https://plumics.com                          | 1.350s |        |
+| ✅        | Point Zero Toons                                  | https://kitsuneyako.com                      | 1.131s |        |
+| ✅        | PornComix                                         | https://bestporncomix.com                    | 0.911s |        |
+| ✅        | Pornhwa.me                                        | https://pornhwa.me                           | 1.007s |        |
+| ✅        | Pornhwa.pro                                       | https://pornhwa.pro                          | 1.130s |        |
+| ✅        | Pornhwa18                                         | https://pornhwa18.com                        | 1.005s |        |
+| ✅        | Pornhwaz                                          | https://www.pornhwaz.com                     | 0.504s |        |
+| ✅        | Portal Yaoi                                       | https://portalyaoi.com                       | 1.610s |        |
+| ✅        | Poseidon Scans                                    | https://poseidon-scans.net                   | 0.862s |        |
+| ✅        | ProComic                                          | https://procomic.pro                         | 8.540s |        |
+| ✅        | Project Suki                                      | https://projectsuki.com                      | 1.345s |        |
+| ✅        | Punk Records                                      | https://punkrecordz.com                      | 1.094s |        |
+| ✅        | PureManga                                         | https://v1.puremanga.me                      | 2.718s |        |
+| ✅        | Pzykosis666HFansub                                | https://lector.pzykosis666hfansub.com        | 14s    |        |
+| ✅        | QiScans                                           | https://qimanga.com                          | 6.055s |        |
+| ✅        | Qtoon (unoriginal)                                | https://qtoon.org                            | 1.409s |        |
+| ✅        | Quadrinhos de Sexo                                | https://www.quadrinhosdesexo.com             | 3.538s |        |
+| ✅        | Questionable Content                              | https://www.questionablecontent.net          | 0.380s |        |
+| ✅        | Rackus                                            | https://rackusreads.com                      | 3.834s |        |
+| ✅        | Ragna Scans                                       | https://lector.ragnascan.xyz                 | 3.323s |        |
+| ✅        | Ragnarok Scanlation                               | https://ragnarokscanlation.org               | 6.278s |        |
+| ✅        | Rakuen Translations                               | https://rakuentranslations.com               | 0.980s |        |
+| ✅        | Randowiz                                          | https://randowis.com                         | 3.201s |        |
+| ✅        | Ranoa                                             | https://www.ranoa.lat                        | 2.492s |        |
+| ✅        | RavenManga                                        | https://raventard.xyz                        | 0.819s |        |
+| ✅        | Raw Otaku                                         | https://rawotaku.com                         | 0.699s |        |
+| ✅        | Raw UwU                                           | https://rawuwu.net                           | 0.834s |        |
+| ✅        | Raw1001                                           | https://raw1001.net                          | 6.222s |        |
+| ✅        | Raw1001                                           | https://rawkuro.net                          | 1.821s |        |
+| ✅        | Raw18                                             | https://raw18.moe                            | 0.908s |        |
+| ✅        | RawBaka                                           | https://rawbaka.site                         | 0.623s |        |
+| ✅        | Rawdevart.art                                     | https://rawdevart.art                        | 0.512s |        |
+| ✅        | RawDEX                                            | https://rawdex.net                           | 0.575s |        |
+| ✅        | Rawfree                                           | https://rawfree.mobi                         | 1.462s |        |
+| ✅        | RawINU                                            | https://rawinu.com                           | 1.907s |        |
+| ✅        | Rawkuma                                           | https://rawkuma.net                          | 1.161s |        |
+| ✅        | RawLazy                                           | https://rawlazy.io                           | 2.184s |        |
+| ✅        | RawSakura                                         | https://rawsakura.org                        | 1.177s |        |
+| ✅        | Read Attack on Titan Shingeki no Kyojin Manga     | https://ww13.readsnk.com                     | 1.324s |        |
+| ✅        | Read Berserk Manga                                | https://readberserk.com                      | 1.559s |        |
+| ✅        | Read Black Clover Manga Online                    | https://readblackclover.com                  | 0.747s |        |
+| ✅        | Read Bleach Manga Online                          | https://ww8.readbleachmanga.com              | 2.169s |        |
+| ✅        | Read Blue Lock Manga Online                       | https://ww3.bluelockread.com                 | 0.881s |        |
+| ✅        | Read Chainsaw Man Manga Online                    | https://ww7.readchainsawman.com              | 0.876s |        |
+| ✅        | Read Fairy Tail & Edens Zero Manga Online         | https://ww9.readfairytail.com                | 1.020s |        |
+| ✅        | Read Hindi Manga                                  | https://readhindimanga.app                   | 1.390s |        |
+| ✅        | Read Horimiya Online                              | https://read-horimiya.online                 | 1.010s |        |
+| ✅        | Read Ichi the Witch Manga Online                  | https://ww2.readichithewitch.com             | 1.043s |        |
+| ✅        | Read Jujutsu Kaisen Manga Online                  | https://ww7.readjujutsukaisen.com            | 0.753s |        |
+| ✅        | Read Kagurabachi Manga Online                     | https://ww2.readkagurabachimanga.com         | 1.070s |        |
+| ✅        | Read Kingdom Manga Online                         | https://ww6.readkingdom.com                  | 1.079s |        |
+| ✅        | Read Maid Sama Manga Online                       | https://w14.maid-sama.com                    | 1.171s |        |
+| ✅        | Read Nanatsu no Taizai 7 Deadly Sins Manga Online | https://ww8.read7deadlysins.com              | 0.879s |        |
+| ✅        | Read One Piece Manga Online                       | https://ww13.readonepiece.com                | 6.401s |        |
+| ✅        | Read One-Punch Man Manga Online                   | https://ww7.readopm.com                      | 1.446s |        |
+| ✅        | Read Sakamoto Days Manga Online                   | https://ww3.readsakadays.com                 | 0.832s |        |
+| ✅        | Read Solo Leveling Manga Manhwa Online            | https://ww5.readsololeveling.org             | 0.692s |        |
+| ✅        | Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online    | https://ww12.tokyoghoulre.com                | 0.436s |        |
+| ✅        | Read Vagabond Manga                               | https://readbagabondo.com                    | 6.108s |        |
+| ✅        | ReadComicsOnline.lol                              | https://readcomicsonline.lol                 | 6.341s |        |
+| ✅        | Reader Store                                      | https://ebookstore.sony.jp                   | 2.922s |        |
+| ✅        | ReadManga                                         | https://a.zazaza.me                          | 3.700s |        |
+| ✅        | ReadManga18                                       | https://readmanga18.com                      | 0.930s |        |
+| ✅        | ReadRealm                                         | https://readrealm.co                         | 2.638s |        |
+| ✅        | Real Life Comics                                  | https://reallifecomics.com                   | 5.616s |        |
+| ✅        | Rehanman                                          | https://rehanman.com                         | 2.179s |        |
+| ✅        | ReiManga                                          | https://reimanga.net                         | 0.938s |        |
+| ✅        | Reinbach Art                                      | https://reinbachart.com                      | 0.713s |        |
+| ✅        | Reizu Comics                                      | https://reizucomics.com                      | 1.872s |        |
+| ✅        | Renta!                                            | https://tw.myrenta.com                       | 3.910s |        |
+| ✅        | Revistas e Quadrinhos                             | https://revistasequadrinhos.com              | 1.749s |        |
+| ✅        | Revival Scans                                     | https://www.revivalscans.com                 | 0.882s |        |
+| ✅        | RF Dragon Scan                                    | https://rfdragonscan.net                     | 1.108s |        |
+| ✅        | RichtoScan                                        | https://r1.richtoon.top                      | 2.736s |        |
+| ✅        | RidiBooks                                         | https://ridibooks.com                        | 2.115s |        |
+| ✅        | Rinko Comics                                      | https://rinkocomics.com                      | 0.941s |        |
+| ✅        | Risentoons                                        | https://risentoons.xyz                       | 0.930s |        |
+| ✅        | RitharScans                                       | https://ritharscans.com                      | 1.029s |        |
+| ✅        | Ritto                                             | https://ritto.cc                             | 1.209s |        |
+| ✅        | Riztranslation                                    | https://riztranslation.pages.dev             | 0.356s |        |
+| ✅        | Roads Team                                        | https://nhaduong.com                         | 0.508s |        |
+| ✅        | Rocks Manga                                       | https://rocksmanga.com                       | 0.944s |        |
+| ✅        | RokariComics                                      | https://rokaricomics.com                     | 1.603s |        |
+| ✅        | Roku Hentai                                       | https://rokuhentai.com                       | 0.683s |        |
+| ✅        | Rolia Scan                                        | https://roliascan.com                        | 1.851s |        |
+| ✅        | Rose Squad Scans                                  | https://rosesquadscans.aishiteru.org         | 5.555s |        |
+| ✅        | Roseveil                                          | https://roseveil.my.id                       | 1.495s |        |
+| ✅        | Rosyscans                                         | https://rosyscans.com                        | 1.160s |        |
+| ✅        | Ruby Comics                                       | https://rubycomics.net                       | 1.413s |        |
+| ✅        | Rule34Comic                                       | https://rule34comic.party                    | 2.127s |        |
+| ✅        | RuriDragon Manga Online                           | https://w2.ruridragon.com                    | 1.003s |        |
+| ✅        | Rutoki                                            | https://rutoki.com                           | 3.525s |        |
+| ✅        | Ryukomik                                          | https://ryukomik.com                         | 1.992s |        |
+| ✅        | Rùa Hấp Chanh Dây                                 | https://ruahapchanhday2.com                  | 5.238s |        |
+| ✅        | Rüya Manga                                        | https://www.ruyamanga2.com                   | 1.529s |        |
+| ✅        | Sabrina Online                                    | https://www.sabrina-online.com               | 3.797s |        |
+| ✅        | SACACHISPA                                        | https://sacachispa.site                      | 0.710s |        |
+| ✅        | Sagrado Império da Britannia                      | https://imperiodabritannia.net               | 0.723s |        |
+| ✅        | Sana Scans                                        | https://sanascans.com                        | 1.347s |        |
+| ✅        | Sandra and Woo                                    | https://www.sandraandwoo.com                 | 1.998s |        |
+| ✅        | Sandra und Woo                                    | https://www.sandraandwoo.com                 | 3.916s |        |
+| ✅        | SangChanhTeam                                     | https://sangchanhteam.com                    | 6.353s |        |
+| ✅        | Sany Team                                         | https://teamsany.com                         | 1.620s |        |
+| ✅        | Sasangeyou                                        | https://sasangeyou.net                       | 2.240s |        |
+| ✅        | Saturday Morning Breakfast Comics                 | https://smbc-comics.com                      | 2.623s |        |
+| ✅        | SayHentai                                         | https://sayhentai.cx                         | 1.049s |        |
+| ✅        | SayManhwa                                         | https://saymanhwa.net                        | 1.024s |        |
+| ✅        | Saç Güzellik                                      | https://www.sacguzellik.com                  | 1.536s |        |
+| ✅        | Scan Reader                                       | https://scanreader.net                       | 1.146s |        |
+| ✅        | Scan VF                                           | https://www.scan-vf.net                      | 0.681s |        |
+| ✅        | ScanR                                             | https://teamscanr.fr                         | 0.350s |        |
+| ✅        | Scantrad Union                                    | https://scantrad-union.com                   | 3.454s |        |
+| ✅        | Schale Scans                                      | https://www.schalescans.com                  | 2.401s |        |
+| ✅        | Schlock Mercenary                                 | https://www.schlockmercenary.com             | 3.854s |        |
+| ✅        | Scythe Scans                                      | https://scythescans.com                      | 0.796s |        |
+| ✅        | SeiManga                                          | https://1.seimanga.me                        | 5.618s |        |
+| ✅        | Seinagi                                           | https://online.seinagi.org.es                | 9.958s |        |
+| ✅        | Seinagi                                           | https://reader.seinagi.org.es                | 7.041s |        |
+| ✅        | Seinagi Adulto                                    | https://adulto.seinagi.org.es                | 7.916s |        |
+| ✅        | Seitoon                                           | https://seitoon.com.tr                       | 1.264s |        |
+| ✅        | Sekte Doujin                                      | https://sektedoujin.cc                       | 0.809s |        |
+| ✅        | SelfManga                                         | https://1.selfmanga.live                     | 3.089s |        |
+| ✅        | Senkognito                                        | https://senkognito.com                       | 1.202s |        |
+| ✅        | Senkuro                                           | https://senkuro.com                          | 0.952s |        |
+| ✅        | SeraphicDeviltry                                  | https://seraphic-deviltry.com                | 1.105s |        |
+| ✅        | SeraphicDeviltry                                  | https://spanish.seraphic-deviltry.com        | 1.357s |        |
+| ✅        | Serein Scan                                       | https://sereinscan.com                       | 3.085s |        |
+| ✅        | SexKomix2                                         | https://sexkomix2.com                        | 1.264s |        |
+| ✅        | Shadow Manga                                      | https://shademanga.com                       | 7.394s |        |
+| ✅        | Shadow Manga (+18)                                | https://shademanga.com                       | 2.068s |        |
+| ✅        | Shinobi Scans                                     | https://shinobiscans.com                     | 2.717s |        |
+| ✅        | Shiro Doujin                                      | https://shirodoujin.com                      | 2.397s |        |
+| ✅        | Shonen Jump+                                      | https://shonenjumpplus.com                   | 2.983s |        |
+| ✅        | Siikomik                                          | https://siikomik.com                         | 1.215s |        |
+| ✅        | Simply Cosplay                                    | https://www.simply-cosplay.com               | 1.444s |        |
+| ✅        | SingManga                                         | https://www.sing-manga.com                   | 5.852s |        |
+| ✅        | Siren Scans                                       | https://sirenscans.net                       | 1.354s |        |
+| ✅        | Siyah Melek                                       | https://siyahmelek.help                      | 1.534s |        |
+| ✅        | SkyMangas                                         | https://skymangas.com                        | 2.988s |        |
+| ✅        | SlashLib                                          | https://v2.shlib.life                        | 0.960s |        |
+| ✅        | Sleepy Translations                               | https://sleepytranslations.com               | 2.984s |        |
+| ✅        | Slept Manga                                       | https://sleptmanga.com.tr                    | 0.820s |        |
+| ✅        | Snafu Comics                                      | https://www.snafu-comics.com                 | 2.548s |        |
+| ✅        | SoaiCaComic                                       | https://soaicacomic2.top                     | 1.772s |        |
+| ✅        | Softkomik                                         | https://softkomik.app                        | 2.838s |        |
+| ✅        | Sokuyomi                                          | https://sokuyomi.jp                          | 4.614s |        |
+| ✅        | Soul Scans                                        | https://s2.soulscans.fit                     | 1.367s |        |
+| ✅        | Speed Manga                                       | https://speed-manga.com                      | 1.624s |        |
+| ✅        | Spicy Scan                                        | https://spicyseries.com                      | 0.847s |        |
+| ✅        | SpoilerPlus                                       | https://spoilerplus.sc                       | 2.001s |        |
+| ✅        | SpoilerPlus (unoriginal)                          | https://spoilerplus.ac                       | 0.612s |        |
+| ✅        | SpyFakku                                          | https://hentalk.pw                           | 0.614s |        |
+| ✅        | StoneScape                                        | https://stonescape.xyz                       | 0.545s |        |
+| ✅        | Story About Us                                    | https://storyabout-us.com                    | 1.995s |        |
+| ✅        | Stray Fansub                                      | https://strayfansub.buzz                     | 0.516s |        |
+| ✅        | Sugo Comics                                       | https://nadeshiko-shoten.jp                  | 6.453s |        |
+| ✅        | SummerToon                                        | https://summertoons.xyz                      | 1.624s |        |
+| ✅        | Sunday Web Every                                  | https://www.sunday-webry.com                 | 3.083s |        |
+| ✅        | Sunset Manga                                      | https://sunsetscans.com.tr                   | 5.251s |        |
+| ✅        | Sunshine Butterfly Scans                          | https://wings.sbs                            | 0.449s |        |
+| ✅        | Super Ecchi                                       | https://superecchi.com                       | 4.637s |        |
+| ✅        | Super Hentai                                      | https://superhentai.blog                     | 0.996s |        |
+| ✅        | SUPER MEGA                                        | https://www.supermegacomics.com              | 2m15s  |        |
+| ✅        | SuperHQ                                           | https://www.superhq.net                      | 0.181s |        |
+| ✅        | Sushi-Scan                                        | https://sushiscan.net                        | 0.519s |        |
+| ✅        | Susunova                                          | https://susunova.xyz                         | 1.090s |        |
+| ✅        | Swarm                                             | https://swarm.ws                             | 1.610s |        |
+| ✅        | SwordMangas                                       | https://swordmangas.com                      | 1.526s |        |
+| ✅        | Swords Comic                                      | https://swordscomic.com                      | 1.036s |        |
+| ✅        | Syosetu (Unoriginal)                              | https://syosetu.pink                         | 3.544s |        |
+| ✅        | Taddy INK (Webtoons)                              | https://taddy.org                            | 0.587s |        |
+| ✅        | Tailspace                                         | https://tailspace.com                        | 0.821s |        |
+| ✅        | Taiyō                                             | https://taiyo.moe                            | 1.368s |        |
+| ✅        | Tankou Hentai                                     | https://tankouhentai.com                     | 6.116s |        |
+| ✅        | Tapas                                             | https://tapas.io                             | 2.272s |        |
+| ✅        | Tappytoon                                         | https://www.tappytoon.com/de                 | 3.695s |        |
+| ✅        | Tappytoon                                         | https://www.tappytoon.com/en                 | 1.042s |        |
+| ✅        | Tappytoon                                         | https://www.tappytoon.com/fr                 | 0.491s |        |
+| ✅        | Tarot Scans                                       | https://www.tarotscans.com                   | 0.926s |        |
+| ✅        | Taurus Fansub                                     | https://lectortaurus.com                     | 1.403s |        |
+| ✅        | TCB Scans                                         | https://tcbonepiecechapters.com              | 1.068s |        |
+| ✅        | Team Lạnh Lùng                                    | https://lanhlungteam3.top                    | 1.530s |        |
+| ✅        | Team X                                            | https://fareeqx.com                          | 1.586s |        |
+| ✅        | TeleTruyen                                        | https://teletruyen.com                       | 1.706s |        |
+| ✅        | Tempest Manga                                     | https://mangatempest.com                     | 0.836s |        |
+| ✅        | Temple Scan                                       | https://templecomic.com                      | 1.204s |        |
+| ✅        | The Draw Play                                     | https://www.thedrawplay.com                  | 2.373s |        |
+| ✅        | The Duck Webcomics                                | https://www.theduckwebcomics.com             | 1.471s |        |
+| ✅        | The Far Side                                      | https://www.thefarside.com                   | 0.657s |        |
+| ✅        | The Girl from Random Chatting Manga Online        | https://thegirlfromrandomchatting.com        | 1.534s |        |
+| ✅        | The Hentai                                        | https://en.thehentai.net                     | 0.637s |        |
+| ✅        | The Hentai                                        | https://thehentai.net                        | 5.970s |        |
+| ✅        | The Interpretation of Shadows                     | https://tioscomic.com                        | 0.284s |        |
+| ✅        | The Library of Ohara                              | https://thelibraryofohara.com                | 1.758s |        |
+| ✅        | The Order Of The Stick (OOTS)                     | https://www.giantitp.com                     | 0.292s |        |
+| ✅        | The Property of Hate                              | https://jolleycomics.com                     | 2.752s |        |
+| ✅        | The Wandering Inn                                 | https://webcomic.wanderinginn.com            | 0.617s |        |
+| ✅        | ThienThaiTruyen                                   | https://thienthaitruyen17.com                | 0.832s |        |
+| ✅        | Thrive.moe                                        | https://thrive.moe                           | 0.922s |        |
+| ✅        | Thunder Scans                                     | https://en-thunderscans.com                  | 0.874s |        |
+| ✅        | Tia Manhwa                                        | https://tiamanhwa.com                        | 1.420s |        |
+| ✅        | TIBIU漫画                                           | https://comic.tibiu.net                      | 1.135s |        |
+| ✅        | TimelessToons                                     | https://timelesstoons.net                    | 1.080s |        |
+| ✅        | Timeline Comics                                   | https://timelinecomics.blogspot.com          | 1.389s |        |
+| ✅        | Tinyview                                          | https://tinyview.com                         | 2.835s |        |
+| ✅        | TMOHentai (unoriginal)                            | https://tmohentai.app                        | 2.593s |        |
+| ✅        | TmoManhwa                                         | https://tmomanhwa.com                        | 0.872s |        |
+| ✅        | Tomilo-lib                                        | https://tomilo-lib.ru                        | 4.650s |        |
+| ✅        | Tonari no Young Jump                              | https://tonarinoyj.jp                        | 3.385s |        |
+| ✅        | TonizuToon                                        | https://tonizu.top                           | 1.344s |        |
+| ✅        | Toomics                                           | https://global.toomics.com                   | 2.164s |        |
+| ✅        | ToomTam-Manga                                     | https://toomtam-manga.com                    | 1.226s |        |
+| ✅        | Toon Hub                                          | https://toon-hub.com                         | 0.674s |        |
+| ✅        | Toondex                                           | https://toondex.xyz                          | 3.508s |        |
+| ✅        | ToonGod (Unoriginal)                              | https://toongod.cc                           | 0.851s |        |
+| ✅        | ToonGrab                                          | https://toongrab.com                         | 0.753s |        |
+| ✅        | ToonHunter                                        | https://toonhunter.com                       | 1.599s |        |
+| ✅        | Toonily                                           | https://toonily.com                          | 0.579s |        |
+| ✅        | Toonizy                                           | https://toonizy.com                          | 4.764s |        |
+| ✅        | Toonkr                                            | https://toonkr.org                           | 1.235s |        |
+| ✅        | ToonLook                                          | https://toonlook.com                         | 0.439s |        |
+| ✅        | ToonSpace                                         | https://toon.space                           | 0.395s |        |
+| ✅        | Toonsutra                                         | https://www.toonsutra.com                    | 2.475s |        |
+| ✅        | Toontaku                                          | https://toontaku.com                         | 1.020s |        |
+| ✅        | ToonTop                                           | https://toontop.io                           | 0.983s |        |
+| ✅        | Top Manhua                                        | https://mangatop.org                         | 3.831s |        |
+| ✅        | TopComicPorno                                     | https://topcomicporno.com                    | 0.322s |        |
+| ✅        | TopManhua.fan                                     | https://www.topmanhua.fan                    | 1.176s |        |
+| ✅        | Toptoon                                           | https://global.toptoon.com                   | 2.547s |        |
+| ✅        | Toptoon                                           | https://toptoon.com                          | 3.058s |        |
+| ✅        | TOPTOON頂通                                         | https://www.toptoon.net                      | 2.468s |        |
+| ✅        | Torch Comics                                      | https://to-ti.in                             | 3.992s |        |
+| ✅        | Tortuga Ceviri                                    | https://tortugaceviri.com                    | 2.671s |        |
+| ✅        | Tower Of God Manga Online                         | https://w85.thetowerofgod.com                | 1.651s |        |
+| ✅        | Traducciones Moonlight                            | https://traduccionesmoonlight.com            | 1.189s |        |
+| ✅        | Transfusions                                      | https://transfusionscomic.com                | 3.018s |        |
+| ✅        | TritiniaScans                                     | https://tritinia.org                         | 1.330s |        |
+| ✅        | TrManga                                           | https://trmanga.com                          | 1.308s |        |
+| ✅        | Truyen18                                          | https://truyen18.co                          | 1.301s |        |
+| ✅        | TruyenHentaiz                                     | https://truyenhentaiz.net                    | 1.497s |        |
+| ✅        | TruyenQQ                                          | https://truyenqqko.com                       | 0.795s |        |
+| ✅        | TruyenTuoiTho                                     | https://truyentuoitho.com                    | 2.242s |        |
+| ✅        | TruyenTVN                                         | https://truyentvn.net                        | 1.448s |        |
+| ✅        | Truyện Hentai 18+                                 | https://truyenhentai18.net                   | 1.377s |        |
+| ✅        | Tsuki Comics                                      | https://tsukicomics.com                      | 0.957s |        |
+| ✅        | Tsundoku Traduções                                | https://tsundoku.com.br                      | 1.189s |        |
+| ✅        | TuSachXinhXinh                                    | https://tusachxinhxinh12.online              | 1.658s |        |
+| ✅        | TuttoAnimeManga                                   | https://tuttoanimemanga.net                  | 2.942s |        |
+| ✅        | Twi4                                              | https://sai-zen-sen.jp/comics/twi4           | 1.379s |        |
+| ✅        | Twicomi                                           | https://twicomi.com                          | 2.887s |        |
+| ✅        | Türkçe Manga                                      | https://turkcemanga.com                      | 1.327s |        |
+| ✅        | Türkçe Manga Oku                                  | https://trmangaoku.com                       | 5.910s |        |
+| ✅        | U-NEXT                                            | https://video.unext.jp                       | 3.532s |        |
+| ✅        | UAManga                                           | https://uamanga.com                          | 1.233s |        |
+| ✅        | Uchuujin Projects                                 | https://uchuujinmangas.com                   | 0.767s |        |
+| ✅        | Uncensored Manga                                  | https://uncensoredmanga.com                  | 0.589s |        |
+| ✅        | UnderTranslations                                 | https://undertranslations.com                | 2.843s |        |
+| ✅        | UniComics                                         | https://unicomics.ru                         | 5.896s |        |
+| ✅        | Universo Hentai                                   | https://universohentai.com                   | 0.735s |        |
+| ✅        | Up-Manga                                          | https://www.up-manga.com                     | 0.603s |        |
+| ✅        | Usagi                                             | https://web.usagi.one                        | 2.476s |        |
+| ✅        | Utifa                                             | https://bx.yaimer.com                        | 1.315s |        |
+| ✅        | Utsukushii                                        | https://utsukushii-bg.com                    | 9.023s |        |
+| ✅        | V2PH                                              | https://www.v2ph.com                         | 0.803s |        |
+| ✅        | Valir Scans                                       | https://valirscans.org                       | 1.152s |        |
+| ✅        | Vegitoons                                         | https://vegitoons.black                      | 0.423s |        |
+| ✅        | Verdinha                                          | https://verdinha.wtf                         | 0.499s |        |
+| ✅        | vgperson                                          | https://vgperson.com                         | 3.251s |        |
+| ✅        | VietManhwa                                        | https://vietmanhwa.org                       | 1.776s |        |
+| ✅        | VinaHentai                                        | https://vinahentai.love                      | 0.817s |        |
+| ✅        | Vinnie Veritas - CCC                              | https://ccc.vinnieveritas.com                | 5.719s |        |
+| ✅        | Violet Scans                                      | https://violetmanga.com                      | 1.325s |        |
+| ✅        | VisorManga (unoriginal)                           | https://visormanga.com                       | 1.094s |        |
+| ✅        | ViTruyen                                          | https://vitruyen1.com                        | 1.335s |        |
+| ✅        | Vixen Logic                                       | https://www.vixenlogic.com                   | 2.963s |        |
+| ✅        | VIZ Manga                                         | https://www.viz.com                          | 0.027s |        |
+| ✅        | VIZ Shonen Jump                                   | https://www.viz.com                          | 2.115s |        |
+| ✅        | Vortex Scans                                      | https://vortexscans.org                      | 0.699s |        |
+| ✅        | VoyceMe                                           | https://www.voyce.me                         | 3.180s |        |
+| ✅        | VyvyManga                                         | https://mangavyvy.com                        | 1.252s |        |
+| ✅        | VyvyManga                                         | https://mangavyvy.net                        | 0.620s |        |
+| ✅        | W Porn Comics                                     | https://de.wporncomics.com                   | 0.916s |        |
+| ✅        | W Porn Comics                                     | https://es.wporncomics.com                   | 0.962s |        |
+| ✅        | W Porn Comics                                     | https://pt.wporncomics.com                   | 1.049s |        |
+| ✅        | W Porn Comics                                     | https://wporncomics.com                      | 0.953s |        |
+| ✅        | WaManga                                           | https://wamanga.ru                           | 4.009s |        |
+| ✅        | Webcomics                                         | https://webcomicsapp.com                     | 0.937s |        |
+| ✅        | Webdex Scans                                      | https://webdexscans.com                      | 0.672s |        |
+| ✅        | Webnex                                            | https://webnex.cc                            | 0.782s |        |
+| ✅        | Webtoon Hentai (unoriginal)                       | https://webtoonhentai.org                    | 7.313s |        |
+| ✅        | Webtoonia                                         | https://webtoonia.fun                        | 1.586s |        |
+| ✅        | WebtoonOku                                        | https://webtoonoku.org                       | 1.863s |        |
+| ✅        | Webtoons.com                                      | https://www.webtoons.com                     | 2.790s |        |
+| ✅        | WebtoonScan                                       | https://webtoonscan.org                      | 1.693s |        |
+| ✅        | Weeb Central                                      | https://weebcentral.com                      | 0.813s |        |
+| ✅        | WeLoveManga                                       | https://weloma.net                           | 0.509s |        |
+| ✅        | West Manga                                        | https://v1.westmanga.my                      | 0.691s |        |
+| ✅        | West Manga                                        | https://v1.westmanga.top                     | 1.045s |        |
+| ✅        | Writer Scans                                      | https://writerscans.com                      | 1.270s |        |
+| ✅        | Wurmz                                             | https://wurmz.net                            | 0.436s |        |
+| ✅        | XArt Hunter                                       | https://www.xarthunter.com                   | 0.450s |        |
+| ✅        | XCOMIC                                            | https://comik.to                             | 1.294s |        |
+| ✅        | XCOMIC                                            | https://xcomic.me                            | 1.104s |        |
+| ✅        | Xiaoaitoon                                        | https://xiaoaitoon.org.tr                    | 2.208s |        |
+| ✅        | Xiutaku                                           | https://xiutaku.com                          | 0.736s |        |
+| ✅        | xkcd                                              | https://es.xkcd.com                          | 4.171s |        |
+| ✅        | xkcd                                              | https://xkcd.com                             | 0.779s |        |
+| ✅        | xkcd                                              | https://xkcd.lapin.org                       | 4.554s |        |
+| ✅        | xkcd                                              | https://xkcd.ru                              | 0.498s |        |
+| ✅        | xkcd                                              | https://xkcd.tw                              | 9.538s |        |
+| ✅        | XlecX                                             | https://xlecx.one                            | 0.314s |        |
+| ✅        | XOXO Comics                                       | https://xoxocomic.com                        | 1.103s |        |
+| ✅        | XSano Manga                                       | https://www.xsano-manga.com                  | 1.737s |        |
+| ✅        | XYZ Comics                                        | https://xyzcomics.com                        | 0.757s |        |
+| ✅        | YagamiProject                                     | https://read.yagami.me                       | 15s    |        |
+| ✅        | YakshaComics                                      | https://yakshacomics.com                     | 1.992s |        |
+| ✅        | Yaoi Fan Club                                     | https://yaoifanclub.com                      | 1.867s |        |
+| ✅        | Yaoi Flix                                         | https://yaoiflix.nl                          | 1.027s |        |
+| ✅        | Yaoi Haven Reborn                                 | https://yaoihavenreborn.com                  | 0.828s |        |
+| ✅        | Yaoi Manga Oku                                    | https://yaoimangaoku.net                     | 2.077s |        |
+| ✅        | Yaoi Manga Online                                 | https://yaoimangaonline.com                  | 0.536s |        |
+| ✅        | YaoiScan (Unoriginal)                             | https://yaoiscan.me                          | 0.880s |        |
+| ✅        | Yiff Comics (unoriginal)                          | https://yiff-comics.com                      | 0.636s |        |
+| ✅        | Yomonga                                           | https://www.yomonga.com                      | 3.693s |        |
+| ✅        | Yomu Comics                                       | https://yomu.com.br                          | 1.051s |        |
+| ✅        | Yona Bar                                          | https://yonaber.com                          | 1.722s |        |
+| ✅        | Young Jump+                                       | https://ynjn.jp                              | 3.757s |        |
+| ✅        | YSK Comics                                        | https://www.ysk-comics.com                   | 2.115s |        |
+| ✅        | YuKomik                                           | https://v1.yukomik.com                       | 1.583s |        |
+| ✅        | Yuri on Air                                       | https://yurionair.top                        | 1.716s |        |
+| ✅        | Yuri-Online                                       | https://yuri-online.com                      | 0.477s |        |
+| ✅        | YuriGarden                                        | https://yurigarden.moe                       | 1.828s |        |
+| ✅        | YuriIsland                                        | https://yuri-island.com                      | 0.274s |        |
+| ✅        | YuriNeko                                          | https://yurinekoz.com                        | 1.078s |        |
+| ✅        | Yurivan                                           | https://www.yurivan.com                      | 0.641s |        |
+| ✅        | Zazamanga                                         | https://www.zazamanga.com                    | 1.073s |        |
+| ✅        | ZealPlane                                         | https://www.zealplane.com                    | 1.166s |        |
+| ✅        | Zebrack                                           | https://zebrack-comic.shueisha.co.jp         | 11s    |        |
+| ✅        | Zenko                                             | https://zenko.online                         | 1.466s |        |
+| ✅        | Zenon                                             | https://comic-zenon.com                      | 3.038s |        |
+| ✅        | Zerosum Online                                    | https://zerosumonline.com                    | 2.968s |        |
+| ✅        | zero搬运网                                           | http://www.zerobyw33.com                     | 0.669s |        |
+| ✅        | ZettaHQ                                           | https://zettahq.com                          | 0.725s |        |
+| ✅        | ZetTruyen                                         | https://www.zettruyen6.com                   | 6.469s |        |
+| ✅        | ZeurelScan                                        | https://www.zeurelscan.com                   | 0.875s |        |
+| ✅        | ZinManga.art                                      | https://www.zinmanga.art                     | 0.897s |        |
+| ✅        | Zinmanga.net                                      | https://www.zinmanga.net                     | 0.920s |        |
+| ✅        | ZonaTMO.org (unoriginal)                          | https://zonatmo.org                          | 0.654s |        |
+| ✅        | Zonatmo.to (unoriginal)                           | https://otakuteca.net                        | 2.176s |        |
+| ✅        | Zonatmo.to (unoriginal)                           | https://zonatmo.to                           | 1.341s |        |
+| ✅        | Ưng Tỷ Comics                                     | https://ungtycomics.net                      | 1.680s |        |
+| ✅        | آر هنتاي                                          | https://arhentai.net                         | 1.531s |        |
+| ✅        | عرب تونز                                          | https://arabtoons.net                        | 1.304s |        |
+| ✅        | مانجا العاشق                                      | https://3asq.online                          | 2.066s |        |
+| ✅        | مانجا اون لاين                                    | https://www.onma.me                          | 1.591s |        |
+| ✅        | مانجا باب                                         | https://mangabab.com                         | 0.738s |        |
+| ✅        | مانجا ليك                                         | https://lekmanga.online                      | 1.316s |        |
+| ✅        | مانجا ليك                                         | https://lekmanga.site                        | 1.243s |        |
+| ✅        | مانجا ليك                                         | https://like-manga.net                       | 0.728s |        |
+| ✅        | مانجا ليك                                         | https://manga-leko.site                      | 2.081s |        |
+| ✅        | مانجا ليك                                         | https://mangaleknet.com                      | 6.387s |        |
+| ✅        | مانجا لينك                                        | https://link-manga.net                       | 0.842s |        |
+| ✅        | مانغا عربي                                        | https://mangaar.com                          | 0.713s |        |
+| ✅        | هنتاي سلاير                                       | https://hentaislayer.net                     | 0.644s |        |
+| ✅        | هنتاي ليك                                         | https://hentailek.com                        | 1.142s |        |
+| ✅        | ดองมังงะ                                          | https://dongmanga.com                        | 1.241s |        |
+| ✅        | สดใสเมะ                                           | https://www.xn--l3c0azab5a2gta.com           | 0.486s |        |
+| ✅        | 《崩坏3》IP站                                          | https://comic.bh3.com                        | 6.900s |        |
+| ✅        | がうがうモンスター＋                                        | https://gaugau.futabanet.jp                  | 2.569s |        |
+| ✅        | やわらかスピリッツ                                         | https://yawaspi.com                          | 2.780s |        |
+| ✅        | カドコミ                                              | https://comic-walker.com                     | 2.536s |        |
+| ✅        | ヌキブックス                                            | https://nukibooks.com                        | 0.489s |        |
+| ✅        | マンガほっと                                            | https://web.mangahot.jp                      | 4.132s |        |
+| ✅        | マンガ図書館Z                                           | https://www.mangaz.com                       | 1.742s |        |
+| ✅        | ヤンマガ（グラビア）                                        | https://yanmaga.jp                           | 3.828s |        |
+| ✅        | ヤンマガ（マンガ）                                         | https://yanmaga.jp                           | 3.202s |        |
+| ✅        | ワンパンマン                                            | http://galaxyheavyblow.web.fc2.com           | 8.640s |        |
+| ✅        | 一本漫画                                              | https://www.yibenmanhua.com                  | 4.743s |        |
+| ✅        | 再漫画                                               | https://manhua.zaimanhua.com                 | 4.083s |        |
+| ✅        | 动漫屋                                               | https://www.dm5.cn                           | 5.267s |        |
+| ✅        | 动漫屋                                               | https://www.dm5.com                          | 5.110s |        |
+| ✅        | 包子漫画                                              | https://cn.dinnerku.com                      | 2.942s |        |
+| ✅        | 包子漫画                                              | https://cn.kukuc.co                          | 2.394s |        |
+| ✅        | 包子漫画                                              | https://cn.twmanga.com                       | 2.822s |        |
+| ✅        | 包子漫画                                              | https://cn.webmota.com                       | 0.937s |        |
+| ✅        | 包子漫画                                              | https://tw.dinnerku.com                      | 2.342s |        |
+| ✅        | 包子漫画                                              | https://tw.kukuc.co                          | 2.290s |        |
+| ✅        | 包子漫画                                              | https://tw.twmanga.com                       | 2.285s |        |
+| ✅        | 包子漫画                                              | https://tw.webmota.com                       | 8.427s |        |
+| ✅        | 包子漫画                                              | https://www.dinnerku.com                     | 2.230s |        |
+| ✅        | 包子漫画                                              | https://www.kukuc.co                         | 2.701s |        |
+| ✅        | 包子漫画                                              | https://www.twmanga.com                      | 3.048s |        |
+| ✅        | 包子漫画                                              | https://www.webmota.com                      | 2.631s |        |
+| ✅        | 咕咚漫画                                              | https://www.kutoon.com                       | 0.263s |        |
+| ✅        | 咕咚漫畫                                              | https://www.kutoon.com                       | 0.933s |        |
+| ✅        | 哔咔漫画                                              | https://manhuabika.com                       | 0.752s |        |
+| ✅        | 哔哩哔哩漫画                                            | https://manga.bilibili.com                   | 3.110s |        |
+| ✅        | 嗶哩漫畫                                              | https://www.bilimanga.net                    | 2.655s |        |
+| ✅        | 国漫吧                                               | https://www.guoman8.cc                       | 2.322s |        |
+| ✅        | 嬉皮漫畫                                              | https://m.hipmh.com                          | 0.430s |        |
+| ✅        | 小黄书                                               | https://en.xchina.co                         | 1.125s |        |
+| ✅        | 小黄书                                               | https://es.xchina.co                         | 6.760s |        |
+| ✅        | 小黄书                                               | https://kr.xchina.co                         | 0.958s |        |
+| ✅        | 小黄书                                               | https://tw.xchina.co                         | 0.842s |        |
+| ✅        | 小黄书                                               | https://xchina.co                            | 6.358s |        |
+| ✅        | 布丁漫画                                              | https://hxy10.com                            | 1.682s |        |
+| ✅        | 布丁漫画                                              | https://hxy4.com                             | 1.472s |        |
+| ✅        | 布丁漫画                                              | https://qimeitj.com                          | 2.048s |        |
+| ✅        | 快看漫画                                              | https://www.kuaikanmanhua.com                | 2.506s |        |
+| ✅        | 我爱漫画                                              | https://www.woimh.com                        | 3.276s |        |
+| ✅        | 拷貝漫畫                                              | https://www.copy20.com                       | 1.876s |        |
+| ✅        | 拷貝漫畫                                              | https://www.copy4000.com                     | 1.098s |        |
+| ✅        | 拷貝漫畫                                              | https://www.copy5000.com                     | 2.414s |        |
+| ✅        | 拷貝漫畫                                              | https://www.copymanga.fun                    | 1.149s |        |
+| ✅        | 拷貝漫畫                                              | https://www.mangacopy.com                    | 1.280s |        |
+| ✅        | 杂志迷                                               | https://www.zazhimi.net                      | 5.766s |        |
+| ✅        | 東立                                                | https://ebook.tongli.com.tw                  | 2.256s |        |
+| ✅        | 极速漫画                                              | https://www.1kkk.com                         | 6.220s |        |
+| ✅        | 泰拉记事社                                             | https://comic.hypergryph.com                 | 4.818s |        |
+| ✅        | 漫客栈                                               | https://www.mkzhan.com                       | 8.225s |        |
+| ✅        | 漫小肆韓漫                                             | https://ikanmh.cc                            | 1.651s |        |
+| ✅        | 漫小肆韓漫                                             | https://ikanmh.xyz                           | 1.794s |        |
+| ✅        | 漫本                                                | https://www.manben.com                       | 6.135s |        |
+| ✅        | 漫漫漫画                                              | https://www.manmanapp.com                    | 7.887s |        |
+| ✅        | 漫画1234                                            | https://m.wmh1234.com                        | 0.960s |        |
+| ✅        | 漫画160                                             | https://www.mh160mh.com                      | 0.515s |        |
+| ✅        | 漫画manga                                           | https://www.mh03.com                         | 9.267s |        |
+| ✅        | 漫画屋                                               | https://www.mhua5.com                        | 0.716s |        |
+| ✅        | 漫画柜                                               | https://tw.manhuagui.com                     | 3.027s |        |
+| ✅        | 漫画柜                                               | https://www.manhuagui.com                    | 1.824s |        |
+| ✅        | 漫画社                                               | https://www.311s.com                         | 2.981s |        |
+| ✅        | 漫画社                                               | https://www.m206.com                         | 3.910s |        |
+| ✅        | 漫蛙漫画                                              | https://manwacx.cc                           | 6.861s |        |
+| ✅        | 無限動漫                                              | https://www.8comic.com                       | 1.559s |        |
+| ✅        | 爱奇艺叭嗒                                             | https://bud.m.iqiyi.com                      | 12s    |        |
+| ✅        | 瓜子漫画                                              | https://www.guazimanhua.com                  | 2.437s |        |
+| ✅        | 禁漫天堂                                              | https://18comic.ink                          | 1.156s |        |
+| ✅        | 米卡插画                                              | https://mikagogo.com                         | 5.295s |        |
+| ✅        | 紳士漫畫                                              | https://www.cloudwn.shop                     | 0.609s |        |
+| ✅        | 紳士漫畫                                              | https://www.wn01.cfd                         | 0.941s |        |
+| ✅        | 紳士漫畫                                              | https://www.wnacg.buzz                       | 1.579s |        |
+| ✅        | 紳士漫畫                                              | https://www.wnacg.com                        | 1.014s |        |
+| ✅        | 紳士漫畫                                              | https://www.wnacg.site                       | 1.955s |        |
+| ✅        | 紳士漫畫                                              | https://www.wnmanga.shop                     | 0.715s |        |
+| ✅        | 绅士会所                                              | https://www.hentaiclub.net                   | 1.168s |        |
+| ✅        | 肉漫屋                                               | https://rouman5.com                          | 1.464s |        |
+| ✅        | 艾米漫画                                              | https://www.aymry.com                        | 3.364s |        |
+| ✅        | 花咔漫畫                                              | https://app.huakacomic.com                   | 1.651s |        |
+| ✅        | 電脳マヴォ                                             | https://mavo.takekuma.jp                     | 3.748s |        |
+| ✅        | 顶漫画                                               | https://www.dingmanhua.com                   | 8.824s |        |
+| ✅        | 香香腐宅                                              | https://boylove.cc                           | 0.575s |        |
+| ✅        | 香香腐宅                                              | https://boylove4.xyz                         | 0.838s |        |
+| ✅        | 鸟鸟韩漫                                              | https://nnhanman.xyz                         | 0.882s |        |
+| ✅        | 龙禁漫                                               | https://52longjm.com                         | 1.086s |        |
+| ✅        | 龙禁漫                                               | https://long5.org                            | 1.301s |        |
+| ✅        | 龙禁漫                                               | https://long52.com                           | 1.256s |        |
+| ✅        | 龙禁漫                                               | https://long6.xyz                            | 1.045s |        |
+| ✅        | 龙禁漫                                               | https://long7.org                            | 1.180s |        |
+| ✅        | 龙禁漫                                               | https://long7.xyz                            | 1.276s |        |
+| ✅        | 龙禁漫                                               | https://long81.com                           | 1.113s |        |
+| ✅        | 龙禁漫                                               | https://long82.com                           | 1.259s |        |
+| ✅        | 龙禁漫                                               | https://long9.xyz                            | 1.413s |        |
+| ✅        | 龙禁漫                                               | https://long91.com                           | 0.908s |        |
+| ✅        | 龙禁漫                                               | https://long91.org                           | 1.124s |        |
+| ✅        | 龙禁漫                                               | https://long91.xyz                           | 1.292s |        |
+| ✅        | 龙禁漫                                               | https://long92.org                           | 0.983s |        |
+| ✅        | 龙禁漫                                               | https://longjm.com                           | 0.750s |        |
+| ✅        | 龙禁漫                                               | https://longjm.org                           | 0.944s |        |
+| ✅        | 고래툰 (unoriginal)                                  | https://010.grtoon.com                       | 0.826s |        |
+| ✅        | 뉴툰 (unoriginal)                                   | https://newtoon336.asia                      | 0.829s |        |
+| ✅        | 늑대닷컴 - 만화책                                        | https://wfwf567.com                          | 0.932s |        |
+| ✅        | 늑대닷컴 - 웹툰                                         | https://wfwf567.com                          | 0.779s |        |
+| ✅        | 마나코                                               | https://012.manakor.com                      | 0.961s |        |
+| ✅        | 망가24                                              | https://ko.manga24.net                       | 3.296s |        |
+| ✅        | 망가토끼                                              | https://mg.mangatoki2.com                    | 0.601s |        |
+| ✅        | 블랙툰                                               | https://001.blacktoon573.com                 | 0.302s |        |
+| ✅        | 짭툰                                                | https://www.jjaptoon011.com                  | 1.576s |        |
+| ✅        | 코믹툰툰 (unoriginal)                                 | https://comictt12.com                        | 1.056s |        |
 
 ### With Notes
 
@@ -1418,393 +1467,374 @@ Count: 23
 
 | Status   | Name             | URL                                  | Time   | Info           |
 |----------|------------------|--------------------------------------|--------|----------------|
-| ✅        | Ariverse         | https://arigl.xyz                    | 1.116s | Few nodes (16) |
-| ✅        | Cerise Scan      | https://loverstoon.net               | 1.048s | Few nodes (19) |
-| ✅        | CManhua          | https://cmanhua.com                  | 1.997s | Few nodes (11) |
-| ✅        | ComicsGate       | https://www.comicsgate.net           | 2.824s | Few nodes (18) |
-| ✅        | HongTraTeam      | https://hongtrateam.com              | 0.300s | Few nodes (9)  |
-| ✅        | HQ Now!          | https://www.hq-now.com               | 0.289s | Few nodes (19) |
-| ✅        | Kappa Beast      | https://kappabeast.com               | 2.122s | Few nodes (16) |
-| ✅        | Kodoku Studio    | https://kodokustudio.com             | 7.970s | Few nodes (12) |
-| ✅        | Lazy Monki Scans | https://lazy-monki-scans.netlify.app | 1.259s | Few nodes (10) |
-| ✅        | Manga Boomers    | https://manga-boomers.cz             | 3.392s | Few nodes (15) |
-| ✅        | MLBB Lore Comics | https://play.mobilelegends.com       | 2.188s | Few nodes (8)  |
-| ✅        | NIFTeam          | https://read-nifteam.info            | 4.723s | Few nodes (3)  |
-| ✅        | One Piece Fans   | https://one-piece-fans2.com          | 0.621s | Few nodes (12) |
-| ✅        | QuaDaoCute       | https://qadcuteo.cc                  | 1.050s | Few nodes (14) |
-| ✅        | Raindrop Fansub  | https://www.raindropteamfan.com      | 8.893s | Few nodes (14) |
-| ✅        | Rncalation       | https://rncalation.online            | 6.646s | Few nodes (13) |
-| ✅        | Sen Manga        | https://raw.senmanga.com             | 1.159s | Few nodes (13) |
-| ✅        | SinhSieuSao      | https://sinhsieusao.com              | 0.397s | Few nodes (14) |
-| ✅        | Solar and Sundry | https://sas-api.fly.dev              | 0.599s | Few nodes (2)  |
-| ✅        | 漫画人              | https://mangaapi.manhuaren.com       | 4.125s | Few nodes (2)  |
-| ✅        | 늑대닷컴 - 만화책       | https://wfwf541.com                  | 5.939s | Few nodes (12) |
-| ✅        | 늑대닷컴 - 웹툰        | https://wfwf541.com                  | 0.609s | Few nodes (12) |
-| ✅        | 늑대닷컴 - 포토툰       | https://wfwf541.com                  | 0.160s | Few nodes (12) |
+| ✅        | Ariverse         | https://arigl.xyz                    | 1.012s | Few nodes (16) |
+| ✅        | Cerise Scan      | https://loverstoon.net               | 0.899s | Few nodes (19) |
+| ✅        | CManhua          | https://cmanhua.com                  | 0.907s | Few nodes (11) |
+| ✅        | HongTraTeam      | https://hongtrateam.com              | 0.614s | Few nodes (9)  |
+| ✅        | HQ Now!          | https://www.hq-now.com               | 0.754s | Few nodes (19) |
+| ✅        | Jmanga.at        | https://jmanga.at                    | 1.474s | Few nodes (15) |
+| ✅        | Kappa Beast      | https://kappabeast.com               | 7.075s | Few nodes (16) |
+| ✅        | Kodoku Studio    | https://kodokustudio.com             | 2.603s | Few nodes (12) |
+| ✅        | Lazy Monki Scans | https://lazy-monki-scans.netlify.app | 1.267s | Few nodes (10) |
+| ✅        | Manga Boomers    | https://manga-boomers.cz             | 1.708s | Few nodes (15) |
+| ✅        | MLBB Lore Comics | https://play.mobilelegends.com       | 4.793s | Few nodes (8)  |
+| ✅        | MooToon          | https://m.mootoon.co.kr              | 4.354s | Few nodes (8)  |
+| ✅        | NIFTeam          | https://read-nifteam.info            | 8.367s | Few nodes (3)  |
+| ✅        | One Piece Fans   | https://one-piece-fans2.com          | 1.043s | Few nodes (12) |
+| ✅        | Qtoon            | https://m.qtoon.co.kr                | 4.867s | Few nodes (8)  |
+| ✅        | QuaDaoCute       | https://qadcuteo.cc                  | 1.093s | Few nodes (14) |
+| ✅        | Raindrop Fansub  | https://www.raindropteamfan.com      | 6.356s | Few nodes (14) |
+| ✅        | Rncalation       | https://rncalation.online            | 1.076s | Few nodes (13) |
+| ✅        | Sen Manga        | https://raw.senmanga.com             | 0.842s | Few nodes (13) |
+| ✅        | SinhSieuSao      | https://sinhsieusao.com              | 0.576s | Few nodes (14) |
+| ✅        | Solar and Sundry | https://sas-api.fly.dev              | 2.706s | Few nodes (2)  |
+| ✅        | 漫画人              | https://mangaapi.manhuaren.com       | 4.959s | Few nodes (2)  |
+| ✅        | 뚜툰               | https://btoon6.com                   | 0.524s | Few nodes (4)  |
 
 ## Redirects
 
-Count: 58
+Count: 41
 
-| Status   | Name                 | URL                         | Time   | Info                                                                                                                        |
-|----------|----------------------|-----------------------------|--------|-----------------------------------------------------------------------------------------------------------------------------|
-| 🔀        | BacaKomik            | https://bacakomik.my        | 1.602s | Redirected: https://bacakomik.cx/                                                                                           |
-| 🔀        | Blue Solo            | https://bluesolo.org        | 3.234s | Redirected: https://mangadex.org/edge/challenge?src=L2dyb3VwLzRiZDVmZDlhLWVlMmYtNDBhZS04NTUxLTI4ZTQ5YmUzMGNkMi9ibHVlLXNvbG8 |
-| 🔀        | Dokiraw              | https://dokiraw.quest       | 7.143s | Redirected: https://dokiraw.site/                                                                                           |
-| 🔀        | Dưa Leo Truyện       | https://dualeotruyenzp.com  | 0.647s | Redirected: https://dualeotruyenet.com/                                                                                     |
-| 🔀        | Fairies vs Tentacles | https://eldrikdgt.com       | 1.356s | Redirected: https://eldrikdigital.com/                                                                                      |
-| 🔀        | Go Manga             | https://www.go-manga.com    | 1.587s | Redirected: https://www.go-mangax.com/                                                                                      |
-| 🔀        | GoodToon             | https://www.goodtoon010.com | 3.233s | Redirected: https://www.goodtoon018.com/?pg=1&mcat=all                                                                      |
-| 🔀        | Hijala               | https://hijala.com          | 5.072s | Redirected: https://discord.com/invite/sGTBCDeE2J                                                                           |
-| 🔀        | Ikiru                | https://v1.ikiru.wtf        | 1.606s | Redirected: https://v1.ikiru.ws/                                                                                            |
-| 🔀        | Inkapk               | https://inkapk.net          | 3.178s | Redirected: https://inka.noveltraduz.com/                                                                                   |
-| 🔀        | Jmanga               | https://jmanga.cloud        | 1.398s | Redirected: https://jmanga.review/                                                                                          |
-| 🔀        | Keikomik             | https://keikomik.net        | 9.478s | Redirected: https://keikomik.site/                                                                                          |
-| 🔀        | KlikManga            | https://klikmanga.org       | 1.210s | Redirected: https://v1.klikmanga.net/                                                                                       |
-| 🔀        | Klmanga              | https://klmanga.show        | 2.236s | Redirected: https://klmanga.bond/                                                                                           |
-| 🔀        | Kombatch             | https://kombatch.cc         | 1.038s | Redirected: https://kumapoi.cc/                                                                                             |
-| 🔀        | Komikindo            | https://komikindo.click     | 1.709s | Redirected: https://komikindo.blog/                                                                                         |
-| 🔀        | Manga Online         | https://mangaonline.love    | 6.477s | Redirected: https://mangaonline.dog/                                                                                        |
-| 🔀        | Mangafree            | https://mangafree.info      | 3.912s | Redirected: https://eggplants.net/                                                                                          |
-| 🔀        | MangaHot             | https://mangahot.org        | 2.459s | Few nodes (6). Redirected: https://t.co/YjEjB1Uca5                                                                          |
-| 🔀        | Mangapoi             | https://mangapoi.io         | 1.184s | Redirected: https://mangapoi.cloud/                                                                                         |
-| 🔀        | MangaPoisk           | https://mangapoisk.me       | 7.735s | Redirected: https://mangapoisk.dev/                                                                                         |
-| 🔀        | Manhuarm             | https://manhuarmtl.com      | 0.674s | Few nodes (17). Redirected: https://manhuarm.com/?_m=1                                                                      |
-| 🔀        | ManhwaDesu           | https://manhwadesu.rest     | 0.848s | Few nodes (17). Redirected: https://manhwadesu.email/                                                                       |
-| 🔀        | ManhwaShot           | https://manhwashot.lat      | 1.568s | Redirected: https://manhwashox.org/                                                                                         |
-| 🔀        | Moon Daisy Scans     | https://moondaisyscans.pro  | 1.955s | Redirected: https://moondaisyscans.xyz/                                                                                     |
-| 🔀        | Raw18                | https://raw18.chat          | 2.144s | Redirected: https://raw18.moe/                                                                                              |
-| 🔀        | Rawfree              | https://rawfree.news        | 16s    | Redirected: https://rawfree.mobi/                                                                                           |
-| 🔀        | Siyah Melek          | https://siyahmelek.my       | 6.248s | Redirected: https://siyahmelek.help/                                                                                        |
-| 🔀        | Slow Manga           | https://www.slow-manga.net  | 1.201s | Redirected: https://www.slowmanga.net/                                                                                      |
-| 🔀        | Solaris Scans        | https://solaris-scans.fr    | 11s    | Redirected: https://discord.com/invite/solaris-scans                                                                        |
-| 🔀        | SummerToon           | https://summertoons.org     | 3.447s | Redirected: https://summertoons.xyz/                                                                                        |
-| 🔀        | Syosetu (Unoriginal) | https://syosetu.toys        | 10s    | Redirected: https://syosetu.pink/                                                                                           |
-| 🔀        | ToonHey              | https://toonhey.com         | 1.683s | Few nodes (17). Redirected: https://toonhey.net/                                                                            |
-| 🔀        | Yaoihub              | https://yaoihub.io          | 2.353s | Redirected: https://yaoihub.me/                                                                                             |
-| 🔀        | 漫蛙                   | https://manwa.me            | 5.110s | Redirected: https://www.google.com/?v=                                                                                      |
-| 🔀        | 漫蛙漫画                 | https://manwadz.cc          | 3.686s | Redirected: https://www.manwacx.cc/                                                                                         |
-| 🔀        | 禁漫天堂                 | https://jmcomic-zzz.one     | 0.633s | Few nodes (17). Redirected: https://18comic.vip/                                                                            |
-| 🔀        | 禁漫天堂                 | https://jmcomic-zzz.org     | 1.039s | Few nodes (17). Redirected: https://18comic.vip/                                                                            |
-| 🔀        | 뚜툰                   | https://ddtoon33.com        | 11s    | Few nodes (4). Redirected: https://ddtoon36.com                                                                             |
-| 🔀        | 마루마루                 | https://marumaru112.com     | 1.751s | Redirected: https://marumaru120.com/                                                                                        |
+| Status   | Name                 | URL                        | Time   | Info                                                                                                                        |
+|----------|----------------------|----------------------------|--------|-----------------------------------------------------------------------------------------------------------------------------|
+| 🔀        | Blue Solo            | https://bluesolo.org       | 4.284s | Redirected: https://mangadex.org/edge/challenge?src=L2dyb3VwLzRiZDVmZDlhLWVlMmYtNDBhZS04NTUxLTI4ZTQ5YmUzMGNkMi9ibHVlLXNvbG8 |
+| 🔀        | Dokiraw              | https://dokiraw.quest      | 3.124s | Redirected: https://dokiraw.site/                                                                                           |
+| 🔀        | Dưa Leo Truyện       | https://dualeotruyenet.com | 1.713s | Redirected: https://dualeotruyenil.com/                                                                                     |
+| 🔀        | Fairies vs Tentacles | https://eldrikdgt.com      | 1.809s | Redirected: https://eldrikdigital.com/                                                                                      |
+| 🔀        | Go Manga             | https://www.go-manga.com   | 6.660s | Redirected: https://www.go-mangax.com/                                                                                      |
+| 🔀        | Hijala               | https://hijala.com         | 9.769s | Redirected: https://discord.com/invite/sGTBCDeE2J                                                                           |
+| 🔀        | Inkapk               | https://inkapk.net         | 3.194s | Redirected: https://inka.noveltraduz.com/                                                                                   |
+| 🔀        | Keikomik             | https://keikomik.net       | 13s    | Redirected: https://keikomik.site/                                                                                          |
+| 🔀        | KlikManga            | https://klikmanga.org      | 0.749s | Redirected: https://v1.klikmanga.net/                                                                                       |
+| 🔀        | Kombatch             | https://kombatch.cc        | 0.664s | Redirected: https://kumapoi.cc/                                                                                             |
+| 🔀        | MangaHot             | https://mangahot.org       | 1.953s | Few nodes (6). Redirected: https://t.co/YjEjB1Uca5                                                                          |
+| 🔀        | Mangapoi             | https://mangapoi.io        | 1.655s | Redirected: https://mangapoi.cloud/                                                                                         |
+| 🔀        | Manhuarm             | https://manhuarmtl.com     | 0.670s | Few nodes (17). Redirected: https://manhuarm.com/?_m=1                                                                      |
+| 🔀        | ManhwaShot           | https://manhwashot.lat     | 1.483s | Redirected: https://manhwashox.org/                                                                                         |
+| 🔀        | Slow Manga           | https://www.slow-manga.net | 1.183s | Redirected: https://www.slowmanga.net/                                                                                      |
+| 🔀        | Solaris Scans        | https://solaris-scans.fr   | 1.849s | Redirected: https://discord.com/invite/solaris-scans                                                                        |
+| 🔀        | ToonHey              | https://toonhey.com        | 1.277s | Few nodes (17). Redirected: https://toonhey.net/                                                                            |
+| 🔀        | Yaoihub              | https://yaoihub.io         | 2.227s | Redirected: https://yaoihub.me/                                                                                             |
+| 🔀        | 漫蛙                   | https://manwa.me           | 5.690s | Redirected: https://www.google.com/?v=                                                                                      |
+| 🔀        | 禁漫天堂                 | https://jmcomic-zzz.one    | 0.755s | Few nodes (17). Redirected: https://18comic.vip/                                                                            |
+| 🔀        | 禁漫天堂                 | https://jmcomic-zzz.org    | 6.508s | Few nodes (17). Redirected: https://18comic.vip/                                                                            |
+| 🔀        | 마루마루                 | https://marumaru112.com    | 1.517s | Redirected: https://marumaru120.com/                                                                                        |
 
 ### Same Authority
 
-Count: 18
+Count: 19
 
-| Status   | Name                                      | URL                                   | Time   | Info                                                                                                                                                                                                                                                        |
-|----------|-------------------------------------------|---------------------------------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 🔀        | Comics Kingdom                            | https://wp.comicskingdom.com          | 0.943s | Redirected: https://comicskingdom.com/                                                                                                                                                                                                                      |
-| 🔀        | DMM                                       | https://book.dmm.com                  | 5.610s | Redirected: https://accounts.dmm.com/service/login/password?path=https://book.dmm.com/                                                                                                                                                                      |
-| 🔀        | Dream-Manga                               | https://dream-manga.com               | 5.162s | Few nodes (17). Redirected: https://read.dream-manga.com/_c?t=NDAuMTI0LjE0OC4xOTR8MTc5ODE4MjI0OXwwfDY0MTQ2NHw2MjE5YzE4ZmQyMTEwZjBkY2FkYWExOGJmMGJlNTg4YQ%3D%3D&u=https://read.dream-manga.com/                                                              |
-| 🔀        | FANZA                                     | https://book.dmm.co.jp                | 6.221s | Redirected: https://accounts.dmm.co.jp/service/login/password?path=https://book.dmm.co.jp/                                                                                                                                                                  |
-| 🔀        | Google Drive                              | https://drive.google.com              | 1.309s | Redirected: https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/&emr=1&followup=https://drive.google.com/&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1311150901:1798180444901465 |
-| 🔀        | Kaguya                                    | https://01.kaguya.re                  | 0.863s | Redirected: https://02.kaguya.re/                                                                                                                                                                                                                           |
-| 🔀        | Read Solo Leveling Manga Manhwa Online    | https://ww4.readsololeveling.org      | 1.943s | Redirected: https://ww5.readsololeveling.org/                                                                                                                                                                                                               |
-| 🔀        | Read The Exiled Heavy Knight Manga Online | https://w4.theexiledheavyknight.com   | 1.167s | Redirected: https://w5.theexiledheavyknight.com/                                                                                                                                                                                                            |
-| 🔀        | Scan-Manga                                | https://m.scan-manga.com              | 2.059s | Redirected: https://www.scan-manga.com/                                                                                                                                                                                                                     |
-| 🔀        | Shinigami                                 | https://s1.shinigami.mx               | 0.731s | Few nodes (2). Redirected: https://s2.shinigami.mx/                                                                                                                                                                                                         |
-| 🔀        | Toonkor                                   | https://009.funbe.org                 | 1.141s | Redirected: https://020.funbe.org/                                                                                                                                                                                                                          |
-| 🔀        | Toonkor                                   | https://009.toonkor.net               | 1.383s | Redirected: https://020.toonkor.net/                                                                                                                                                                                                                        |
-| 🔀        | vomic                                     | https://vomicmh.com                   | 22s    | Redirected: https://www.vomicmh.com/                                                                                                                                                                                                                        |
-| 🔀        | War For Rayuba                            | https://xrabohrok.github.io/WarMap/#/ | 0.570s | Redirected: https://xrabohrok.github.io/WarMap/                                                                                                                                                                                                             |
-| 🔀        | YaoiChan                                  | https://yaoi-chan.me                  | 1m7s   | Few nodes (8). Redirected: https://v18.yaoi-chan.me/                                                                                                                                                                                                        |
-| 🔀        | Yomu Mangás                               | https://yomumangas.com                | 2.700s | Redirected: https://global.yomumangas.com/                                                                                                                                                                                                                  |
-| 🔀        | 秀色女神                                      | https://m.xsnvshen.com                | 4.079s | Redirected: https://www.xsnvshen.com/                                                                                                                                                                                                                       |
-| 🔀        | 腾讯动漫                                      | https://m.ac.qq.com                   | 8.006s | Redirected: https://ac.qq.com/                                                                                                                                                                                                                              |
+| Status   | Name                                      | URL                                   | Time   | Info                                                                                                                                                                                                                                                         |
+|----------|-------------------------------------------|---------------------------------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 🔀        | Anytoon                                   | https://m.anytoon.co.kr               | 15s    | Redirected: https://www.anytoon.co.kr/webtoon/main                                                                                                                                                                                                           |
+| 🔀        | Comics Kingdom                            | https://wp.comicskingdom.com          | 1.597s | Redirected: https://comicskingdom.com/                                                                                                                                                                                                                       |
+| 🔀        | DMM                                       | https://book.dmm.com                  | 9.428s | Redirected: https://accounts.dmm.com/service/login/password?path=https://book.dmm.com/                                                                                                                                                                       |
+| 🔀        | Dream-Manga                               | https://dream-manga.com               | 4.501s | Few nodes (17). Redirected: https://read.dream-manga.com/_c?t=NDAuMTI0LjEwMi4xOHwxNzk4MjgyODE2fDB8NDM4NTI3fGE5ZjBjZjNhOTgzZWIwM2E2OTEwYzAyNmRjOTQzOWZl&u=https://read.dream-manga.com/                                                                       |
+| 🔀        | FANZA                                     | https://book.dmm.co.jp                | 10s    | Redirected: https://accounts.dmm.co.jp/service/login/password?path=https://book.dmm.co.jp/                                                                                                                                                                   |
+| 🔀        | Google Drive                              | https://drive.google.com              | 1.323s | Redirected: https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/&emr=1&followup=https://drive.google.com/&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1356501310:1798281000737876 |
+| 🔀        | Kaguya                                    | https://01.kaguya.re                  | 0.940s | Redirected: https://02.kaguya.re/                                                                                                                                                                                                                            |
+| 🔀        | Read The Exiled Heavy Knight Manga Online | https://w4.theexiledheavyknight.com   | 1.446s | Redirected: https://w5.theexiledheavyknight.com/                                                                                                                                                                                                             |
+| 🔀        | Scan-Manga                                | https://m.scan-manga.com              | 2.208s | Redirected: https://www.scan-manga.com/                                                                                                                                                                                                                      |
+| 🔀        | Shinigami                                 | https://s1.shinigami.mx               | 1.158s | Few nodes (2). Redirected: https://s2.shinigami.mx/                                                                                                                                                                                                          |
+| 🔀        | Toomics Korea                             | https://m.toomics.com                 | 4.428s | Redirected: https://global.toomics.com/en                                                                                                                                                                                                                    |
+| 🔀        | Toonkor                                   | https://019.funbe.org                 | 1.609s | Redirected: https://020.funbe.org/                                                                                                                                                                                                                           |
+| 🔀        | Toonkor                                   | https://019.toonkor.net               | 2.005s | Redirected: https://020.toonkor.net/                                                                                                                                                                                                                         |
+| 🔀        | vomic                                     | https://vomicmh.com                   | 37s    | Few nodes (0). Redirected: https://www.vomicmh.com/                                                                                                                                                                                                          |
+| 🔀        | War For Rayuba                            | https://xrabohrok.github.io/WarMap/#/ | 0.684s | Redirected: https://xrabohrok.github.io/WarMap/                                                                                                                                                                                                              |
+| 🔀        | YaoiChan                                  | https://yaoi-chan.me                  | 5.193s | Few nodes (8). Redirected: https://v18.yaoi-chan.me/                                                                                                                                                                                                         |
+| 🔀        | Yomu Mangás                               | https://yomumangas.com                | 3.001s | Redirected: https://global.yomumangas.com/                                                                                                                                                                                                                   |
+| 🔀        | 秀色女神                                      | https://m.xsnvshen.com                | 3.991s | Redirected: https://www.xsnvshen.com/                                                                                                                                                                                                                        |
+| 🔀        | 腾讯动漫                                      | https://m.ac.qq.com                   | 5.718s | Redirected: https://ac.qq.com/                                                                                                                                                                                                                               |
 
 ## Cloudflare IUAM
 
-Count: 157
+Count: 155
 
 | Status   | Name                          | URL                                | Time   | Info   |
 |----------|-------------------------------|------------------------------------|--------|--------|
-| 🚧        | 18漫画                          | https://18mh.org                   | 0.727s |        |
-| 🚧        | Acervo Hentai                 | https://acervohentai.com           | 0.274s |        |
-| 🚧        | Ailura Scans                  | https://ailurascans.com            | 0.217s |        |
-| 🚧        | Amuy                          | https://apenasmaisumyaoi.com       | 0.779s |        |
-| 🚧        | APKOMIK                       | https://01.apkomik.com             | 0.180s |        |
-| 🚧        | Arcura Fansub                 | https://arcurafansub.com           | 0.923s |        |
-| 🚧        | AstreaScans                   | https://astreascans.com            | 0.528s |        |
-| 🚧        | Bakaloli                      | https://bakaloli.eu                | 0.798s |        |
-| 🚧        | BatCave                       | https://batcave.biz                | 2.825s |        |
+| 🚧        | 18漫画                          | https://18mh.org                   | 0.671s |        |
+| 🚧        | Acervo Hentai                 | https://acervohentai.com           | 0.424s |        |
+| 🚧        | Ailura Scans                  | https://ailurascans.com            | 0.566s |        |
+| 🚧        | APKOMIK                       | https://01.apkomik.com             | 0.450s |        |
+| 🚧        | Arcura Fansub                 | https://arcurafansub.com           | 0.413s |        |
+| 🚧        | AstreaScans                   | https://astreascans.com            | 1.158s |        |
+| 🚧        | Bakaloli                      | https://bakaloli.eu                | 0.688s |        |
+| 🚧        | BatCave                       | https://batcave.biz                | 2.350s |        |
 | 🚧        | Bega Translation              | https://begatranslation.com        | 0.353s |        |
-| 🚧        | BigSolo                       | https://bigsolo.org                | 0.237s |        |
-| 🚧        | Blossom Scans                 | https://blossom-scans.fr           | 0.507s |        |
-| 🚧        | BokugenTranslation            | https://bokugents.com              | 0.152s |        |
-| 🚧        | Borat Scans                   | https://boratscans.com             | 0.114s |        |
-| 🚧        | BrainRotComics                | https://brainrotcomics.com         | 0.373s |        |
-| 🚧        | CBHentai                      | https://2tencb.pro                 | 5.773s |        |
-| 🚧        | ChoChoX                       | https://chochox.com                | 0.449s |        |
-| 🚧        | CrotPedia                     | https://crotpedia.net              | 5.843s |        |
-| 🚧        | CrunchyScan (unoriginal)      | https://crunchyscan.st             | 0.635s |        |
-| 🚧        | Danbooru                      | https://danbooru.donmai.us         | 0.210s |        |
-| 🚧        | DaoMeoDen                     | https://daomeoden.net              | 0.447s |        |
-| 🚧        | Digital Comic Museum          | https://digitalcomicmuseum.com     | 0.284s |        |
-| 🚧        | DocTruyen3Q                   | https://doctruyen3qhub.co          | 1.154s |        |
-| 🚧        | Doujinku                      | https://doujinku.org               | 0.349s |        |
-| 🚧        | DragonTea                     | https://dragontea.ink              | 0.258s |        |
-| 🚧        | EchoManga                     | https://echomanga.net              | 6.628s |        |
-| 🚧        | Ero18x                        | https://ero18x.com                 | 0.319s |        |
-| 🚧        | Evil production               | https://evil-manga.eu              | 0.278s |        |
-| 🚧        | FastScan                      | https://fastscan.org               | 0.710s |        |
-| 🚧        | gafeland                      | https://gafeland.com               | 0.286s |        |
-| 🚧        | Gaiatoon                      | https://gaiatoon.com               | 0.773s |        |
-| 🚧        | GirlsTop                      | https://en.girlstop.info           | 3.107s |        |
-| 🚧        | Goc Truyen Tranh Vui          | https://goctruyentranhvui41.com    | 2.087s |        |
-| 🚧        | Hachiraw                      | https://hachiraw.net               | 0.741s |        |
-| 🚧        | Hattori Manga                 | https://hattorimanga.net           | 0.317s |        |
-| 🚧        | Hattori Scans                 | https://hattoriscans.com           | 0.694s |        |
-| 🚧        | Hentai Cosplay                | https://hentai-cosplay-xxx.com     | 11s    |        |
-| 🚧        | Hentai Image                  | https://hentai-img.com             | 0.252s |        |
-| 🚧        | Hentai.name                   | https://www.hentai.name            | 5.781s |        |
-| 🚧        | HentaiHand                    | https://hentaihand.com             | 0.558s |        |
-| 🚧        | HentaiLoop                    | https://hentailoop.com             | 0.347s |        |
-| 🚧        | HentaiRead                    | https://hentairead.com             | 0.480s |        |
-| 🚧        | Hiperdex                      | https://hiperdex.tv                | 0.179s |        |
-| 🚧        | HManga                        | https://hmanga.asia                | 0.546s |        |
-| 🚧        | HotComics                     | https://hotcomics.io               | 0.375s |        |
-| 🚧        | Japscan (unoriginal)          | https://japscan.st                 | 0.683s |        |
-| 🚧        | Kaizen Scan                   | https://kaizenscan.com             | 0.259s |        |
-| 🚧        | Kana Konoha (unoriginal)      | https://kana-konoha.st             | 0.563s |        |
-| 🚧        | Komik Dewasa Art              | https://komikdewasa.art            | 0.343s |        |
-| 🚧        | Komikzoid                     | https://01.komikzoid.id            | 0.452s |        |
-| 🚧        | Kumaraw                       | https://kumaraw.com                | 0.393s |        |
-| 🚧        | LectorTmo.online (unoriginal) | https://lectortmo.online           | 0.343s |        |
-| 🚧        | Lelmanga                      | https://www.lelmanga.com           | 0.409s |        |
-| 🚧        | Lelscan-VF                    | https://www.lelscanfr.com          | 1.410s |        |
-| 🚧        | Lua Scans                     | https://luacomic.org               | 0.330s |        |
-| 🚧        | Luna Toons                    | https://lunatoons.net              | 5.768s |        |
-| 🚧        | Luscious                      | https://members.luscious.net       | 0.335s |        |
-| 🚧        | Luscious                      | https://www.luscious.net           | 0.329s |        |
-| 🚧        | Luvyaa                        | https://v6.luvyaa.co               | 0.486s |        |
-| 🚧        | Ma Brute                      | https://mabrute.com                | 0.975s |        |
-| 🚧        | Manga MTL                     | https://mtlmanga.org               | 0.586s |        |
-| 🚧        | Manga NXY                     | https://manganyx.com               | 0.696s |        |
-| 🚧        | Manga-Bay                     | https://manga-bay.biz              | 2.237s |        |
-| 🚧        | Manga.uno                     | https://manga.uno                  | 0.360s |        |
-| 🚧        | MangaDar                      | https://mangadar.com               | 0.394s |        |
-| 🚧        | MangaDot                      | https://mangadot.net               | 0.137s |        |
-| 🚧        | MangaDot                      | https://mangadot.to                | 0.456s |        |
-| 🚧        | Mangadraft (unoriginal)       | https://mangadraft.st              | 0.938s |        |
-| 🚧        | MangaHub.fr                   | https://mangahub.fr                | 0.590s |        |
-| 🚧        | MangaMoins                    | https://mangamoins.com             | 6.273s |        |
-| 🚧        | Mangaruu                      | https://mangaruu.com               | 0.259s |        |
-| 🚧        | Mangas No Sekai               | https://mangasnosekai.com          | 0.310s |        |
-| 🚧        | Mangas Origines (unoriginal)  | https://mangas-origines.st         | 0.538s |        |
-| 🚧        | MangaSuper                    | https://mangasuper.com             | 0.678s |        |
-| 🚧        | MangaWT                       | https://mangawt.com                | 0.209s |        |
-| 🚧        | Mango Toons                   | https://mangotoons.com             | 1.958s |        |
-| 🚧        | Manhwa-Latino                 | https://manhwa-es.com              | 0.914s |        |
-| 🚧        | Manhwa-Latino                 | https://manhwa-latino.com          | 0.307s |        |
-| 🚧        | Manhwa-raw                    | https://manhwa-raw.com             | 0.387s |        |
-| 🚧        | Manhwa18.today                | https://www.manhwa18.today         | 0.266s |        |
-| 🚧        | ManhwaH                       | https://manhwah.com                | 0.168s |        |
-| 🚧        | Manhwalike                    | https://manhwato.com               | 0.462s |        |
-| 🚧        | ManhwaOnline                  | https://manhwa-online.com          | 0.358s |        |
-| 🚧        | ManhwaRead                    | https://manhwaread.com             | 0.319s |        |
-| 🚧        | ManhwaRead                    | https://manhwaread.org             | 0.670s |        |
-| 🚧        | MeiToon                       | https://meitoon.org                | 0.407s |        |
-| 🚧        | Merlin Scans                  | https://merlintoon.net             | 0.669s |        |
-| 🚧        | Mgread.io                     | https://mgread.io                  | 0.236s |        |
-| 🚧        | MilaSub                       | https://millascan.com              | 0.420s |        |
-| 🚧        | MiMi                          | https://mimihentai.moe             | 0.530s |        |
-| 🚧        | MiniTwo Scan                  | https://minitwoscan.com            | 0.300s |        |
-| 🚧        | Mitaku                        | https://mitaku.net                 | 0.584s |        |
-| 🚧        | Neko Hentai                   | https://neko-hentai.net            | 5.859s |        |
-| 🚧        | NetTruyenCO (unoriginal)      | https://nettruyenar.com            | 0.380s |        |
-| 🚧        | NetTruyenViet (unoriginal)    | https://nettruyenviet10.com        | 0.422s |        |
-| 🚧        | NetTruyenX (unoriginal)       | https://nettruyenx.net             | 0.843s |        |
-| 🚧        | NhatTruyen                    | https://nhattruyenqq.com           | 5.692s |        |
-| 🚧        | nHentai.com (unoriginal)      | https://nhentai.com                | 5.697s |        |
-| 🚧        | Nivera Fansub                 | https://niverafansub.dev           | 0.278s |        |
-| 🚧        | Nocturne Summer               | https://nocfsb.com                 | 0.604s |        |
-| 🚧        | Nortverse                     | https://nortverse.com              | 1.909s |        |
-| 🚧        | Nude-Moon                     | https://nude-moon.org              | 0.665s |        |
-| 🚧        | OkuToon                       | https://okutoon.net                | 0.295s |        |
-| 🚧        | OniSaga                       | https://onisaga.com                | 0.159s |        |
-| 🚧        | Orcku Mangas                  | https://orckumangas.com            | 0.317s |        |
-| 🚧        | Panomic                       | https://panomic.online             | 3.831s |        |
-| 🚧        | Paradise BL                   | https://paradise-bl.com            | 0.632s |        |
-| 🚧        | PornhwaDB Reader              | https://pornhwareader.com          | 0.465s |        |
-| 🚧        | Rage Scans                    | https://ragescans.com              | 0.278s |        |
-| 🚧        | Raven Scans                   | https://ravenscans.org             | 0.822s |        |
-| 🚧        | Read Comics Online            | https://readcomicsonline.ru        | 0.291s |        |
-| 🚧        | Sekte Komik                   | https://01.sektekomik.id           | 0.323s |        |
-| 🚧        | Setsu Scans                   | https://setsuscans.com             | 0.100s |        |
-| 🚧        | Simply Hentai                 | https://www.simply-hentai.com      | 0.687s |        |
-| 🚧        | SoraRaw                       | https://soraraw.com                | 0.454s |        |
-| 🚧        | StellarSaber                  | https://stellarsaber.pro           | 0.296s |        |
-| 🚧        | Submanhwa                     | https://submanhwa.com              | 0.423s |        |
-| 🚧        | Sushiscan (unoriginal)        | https://sushiscan.st               | 0.285s |        |
-| 🚧        | Team Shadowi                  | https://www.teamshadowi.org        | 0.208s |        |
-| 🚧        | TheGioiTruyen                 | https://thegioitruyen.vn           | 0.291s |        |
-| 🚧        | TheManga                      | https://themanga.site              | 0.405s |        |
-| 🚧        | Toon FR                       | https://toonfr.com                 | 0.394s |        |
-| 🚧        | Toon-es                       | https://toon-es.com                | 0.284s |        |
-| 🚧        | ToonGod                       | https://www.toongod.org            | 0.339s |        |
-| 🚧        | Toonkotsu                     | https://toonkotsu.com              | 0.170s |        |
-| 🚧        | Top Truyen                    | https://www.toptruyenzone15.com    | 5.691s |        |
-| 🚧        | TopManga                      | https://topmanga.click             | 0.261s |        |
-| 🚧        | TopManga                      | https://topmanga.top               | 0.423s |        |
-| 🚧        | TopManga                      | https://topmanga.world             | 0.428s |        |
-| 🚧        | TruyenGGVN                    | https://truyenggvn.com             | 0.403s |        |
-| 🚧        | TruyenQQ VN                   | https://truyenqq.com.vn            | 1.284s |        |
-| 🚧        | Univers Otaku (unoriginal)    | https://univers-otaku.st           | 0.729s |        |
-| 🚧        | VCP                           | https://vercomicsporno.com         | 0.612s |        |
-| 🚧        | Ver Manhwas                   | https://vermanhwa.com              | 0.231s |        |
-| 🚧        | ViHentai                      | https://vi-hentai.moe              | 0.210s |        |
-| 🚧        | ViHentai                      | https://vi-hentai.pro              | 0.463s |        |
-| 🚧        | Vision Haze                   | https://www.visionhaze.com         | 0.375s |        |
-| 🚧        | VMP                           | https://vermangasporno.com         | 0.581s |        |
-| 🚧        | VoraToon                      | https://voratoon.co                | 0.551s |        |
-| 🚧        | WebNovel                      | https://www.webnovel.com           | 1.728s |        |
-| 🚧        | Webtoon Hatti                 | https://webtoonhatti.club          | 0.151s |        |
-| 🚧        | Wildtoon                      | https://wildtoon.com               | 0.272s |        |
-| 🚧        | X-Manga                       | https://x-manga.org                | 0.410s |        |
-| 🚧        | XAsiat Albums                 | https://www.xasiat.com             | 0.497s |        |
-| 🚧        | XoManga                       | https://www.xomanga.site           | 1.010s |        |
-| 🚧        | Yaoi.me                       | https://yaoi.me                    | 0.408s |        |
-| 🚧        | YaoiScan                      | https://yaoiscan.com               | 0.527s |        |
-| 🚧        | Yupmanga                      | https://www.yupmanga.com           | 5.503s |        |
-| 🚧        | Yurei Scan                    | https://yurei-scan.fr              | 0.319s |        |
-| 🚧        | ZipComic                      | https://www.zipcomic.com           | 1.387s |        |
-| 🚧        | أريا مانجا                    | https://ar.kenmanga.com            | 0.350s |        |
-| 🚧        | شبكة كونان العربية            | https://manga.detectiveconanar.com | 0.477s |        |
-| 🚧        | هنتاي العرب                   | https://arabshentai.com            | 0.400s |        |
-| 🚧        | 禁漫天堂                          | https://18comic.vip                | 0.253s |        |
-| 🚧        | 나미툰                           | https://foc145.asia                | 0.406s |        |
-| 🚧        | 나미툰                           | https://mtoon174.asia              | 0.548s |        |
-| 🚧        | 나미툰                           | https://namee134.asia              | 1.969s |        |
+| 🚧        | BigSolo                       | https://bigsolo.org                | 0.397s |        |
+| 🚧        | Blossom Scans                 | https://blossom-scans.fr           | 0.421s |        |
+| 🚧        | BokugenTranslation            | https://bokugents.com              | 0.638s |        |
+| 🚧        | Borat Scans                   | https://boratscans.com             | 0.415s |        |
+| 🚧        | BrainRotComics                | https://brainrotcomics.com         | 0.575s |        |
+| 🚧        | CBHentai                      | https://2tencb.pro                 | 0.155s |        |
+| 🚧        | ChoChoX                       | https://chochox.com                | 0.690s |        |
+| 🚧        | CrunchyScan (unoriginal)      | https://crunchyscan.st             | 1.641s |        |
+| 🚧        | Danbooru                      | https://danbooru.donmai.us         | 0.411s |        |
+| 🚧        | DaoMeoDen                     | https://daomeoden.net              | 0.508s |        |
+| 🚧        | Digital Comic Museum          | https://digitalcomicmuseum.com     | 0.637s |        |
+| 🚧        | DocTruyen3Q                   | https://doctruyen3qhub.co          | 0.383s |        |
+| 🚧        | Doujinku                      | https://doujinku.org               | 0.429s |        |
+| 🚧        | DragonTea                     | https://dragontea.ink              | 0.259s |        |
+| 🚧        | EchoManga                     | https://echomanga.net              | 0.319s |        |
+| 🚧        | Ero18x                        | https://ero18x.com                 | 5.547s |        |
+| 🚧        | Evil production               | https://evil-manga.eu              | 0.280s |        |
+| 🚧        | FastScan                      | https://fastscan.org               | 0.577s |        |
+| 🚧        | gafeland                      | https://gafeland.com               | 0.616s |        |
+| 🚧        | Gaiatoon                      | https://gaiatoon.com               | 0.526s |        |
+| 🚧        | GirlsTop                      | https://en.girlstop.info           | 2.116s |        |
+| 🚧        | Goc Truyen Tranh Vui          | https://goctruyentranhvui41.com    | 0.211s |        |
+| 🚧        | Hachiraw                      | https://hachiraw.net               | 0.227s |        |
+| 🚧        | Hattori Manga                 | https://hattorimanga.net           | 0.430s |        |
+| 🚧        | Hattori Scans                 | https://hattoriscans.com           | 0.721s |        |
+| 🚧        | Hentai Cosplay                | https://hentai-cosplay-xxx.com     | 0.923s |        |
+| 🚧        | Hentai Image                  | https://hentai-img.com             | 0.714s |        |
+| 🚧        | Hentai.name                   | https://www.hentai.name            | 0.247s |        |
+| 🚧        | HentaiHand                    | https://hentaihand.com             | 0.915s |        |
+| 🚧        | HentaiLoop                    | https://hentailoop.com             | 0.600s |        |
+| 🚧        | HentaiRead                    | https://hentairead.com             | 0.468s |        |
+| 🚧        | Hiperdex                      | https://hiperdex.tv                | 0.412s |        |
+| 🚧        | HManga                        | https://hmanga.asia                | 0.691s |        |
+| 🚧        | HotComics                     | https://hotcomics.io               | 0.323s |        |
+| 🚧        | Japscan (unoriginal)          | https://japscan.st                 | 1.036s |        |
+| 🚧        | Kaizen Scan                   | https://kaizenscan.com             | 0.582s |        |
+| 🚧        | Kana Konoha (unoriginal)      | https://kana-konoha.st             | 0.832s |        |
+| 🚧        | Komik Dewasa Art              | https://komikdewasa.art            | 0.673s |        |
+| 🚧        | Komikzoid                     | https://01.komikzoid.id            | 0.893s |        |
+| 🚧        | Kumaraw                       | https://kumaraw.com                | 0.186s |        |
+| 🚧        | LectorTmo.online (unoriginal) | https://lectortmo.online           | 0.110s |        |
+| 🚧        | Lelmanga                      | https://www.lelmanga.com           | 0.426s |        |
+| 🚧        | Lelscan-VF                    | https://www.lelscanfr.com          | 0.299s |        |
+| 🚧        | Lua Scans                     | https://luacomic.org               | 0.153s |        |
+| 🚧        | Luna Toons                    | https://lunatoons.net              | 0.182s |        |
+| 🚧        | Luscious                      | https://members.luscious.net       | 0.172s |        |
+| 🚧        | Luscious                      | https://www.luscious.net           | 0.303s |        |
+| 🚧        | Luvyaa                        | https://v6.luvyaa.co               | 0.366s |        |
+| 🚧        | Ma Brute                      | https://mabrute.com                | 0.551s |        |
+| 🚧        | Manga MTL                     | https://mtlmanga.org               | 0.588s |        |
+| 🚧        | Manga NXY                     | https://manganyx.com               | 0.391s |        |
+| 🚧        | Manga-Bay                     | https://manga-bay.biz              | 1.526s |        |
+| 🚧        | Manga.uno                     | https://manga.uno                  | 0.529s |        |
+| 🚧        | MangaDar                      | https://mangadar.com               | 0.176s |        |
+| 🚧        | MangaDot                      | https://mangadot.net               | 0.340s |        |
+| 🚧        | MangaDot                      | https://mangadot.to                | 0.090s |        |
+| 🚧        | Mangadraft (unoriginal)       | https://mangadraft.st              | 0.743s |        |
+| 🚧        | MangaHub.fr                   | https://mangahub.fr                | 1.054s |        |
+| 🚧        | MangaMoins                    | https://mangamoins.com             | 0.335s |        |
+| 🚧        | Mangaruu                      | https://mangaruu.com               | 0.318s |        |
+| 🚧        | Mangas No Sekai               | https://mangasnosekai.com          | 0.401s |        |
+| 🚧        | Mangas Origines (unoriginal)  | https://mangas-origines.st         | 1.288s |        |
+| 🚧        | MangaSuper                    | https://mangasuper.com             | 0.326s |        |
+| 🚧        | MangaWT                       | https://mangawt.com                | 0.618s |        |
+| 🚧        | Mango Toons                   | https://mangotoons.com             | 0.304s |        |
+| 🚧        | Manhwa-Latino                 | https://manhwa-es.com              | 5.807s |        |
+| 🚧        | Manhwa-Latino                 | https://manhwa-latino.com          | 1.346s |        |
+| 🚧        | Manhwa-raw                    | https://manhwa-raw.com             | 0.490s |        |
+| 🚧        | Manhwa18.today                | https://www.manhwa18.today         | 0.269s |        |
+| 🚧        | ManhwaDesu                    | https://manhwadesu.email           | 0.651s |        |
+| 🚧        | ManhwaH                       | https://manhwah.com                | 0.631s |        |
+| 🚧        | Manhwalike                    | https://manhwato.com               | 11s    |        |
+| 🚧        | ManhwaOnline                  | https://manhwa-online.com          | 0.227s |        |
+| 🚧        | ManhwaRead                    | https://manhwaread.com             | 0.640s |        |
+| 🚧        | ManhwaRead                    | https://manhwaread.org             | 0.360s |        |
+| 🚧        | MeiToon                       | https://meitoon.org                | 0.684s |        |
+| 🚧        | Merlin Scans                  | https://merlintoon.net             | 0.560s |        |
+| 🚧        | Mgread.io                     | https://mgread.io                  | 0.536s |        |
+| 🚧        | MilaSub                       | https://millascan.com              | 0.289s |        |
+| 🚧        | MiMi                          | https://mimihentai.moe             | 0.281s |        |
+| 🚧        | MiniTwo Scan                  | https://minitwoscan.com            | 0.210s |        |
+| 🚧        | Neko Hentai                   | https://neko-hentai.net            | 0.599s |        |
+| 🚧        | NetTruyenCO (unoriginal)      | https://nettruyenar.com            | 0.717s |        |
+| 🚧        | NetTruyenViet (unoriginal)    | https://nettruyenviet10.com        | 0.364s |        |
+| 🚧        | NetTruyenX (unoriginal)       | https://nettruyenx.net             | 0.596s |        |
+| 🚧        | NhatTruyen                    | https://nhattruyenqq.com           | 0.742s |        |
+| 🚧        | nHentai.com (unoriginal)      | https://nhentai.com                | 0.884s |        |
+| 🚧        | Nivera Fansub                 | https://niverafansub.dev           | 1.016s |        |
+| 🚧        | Nocturne Summer               | https://nocfsb.com                 | 0.311s |        |
+| 🚧        | Nortverse                     | https://nortverse.com              | 4.007s |        |
+| 🚧        | Nude-Moon                     | https://nude-moon.org              | 0.366s |        |
+| 🚧        | OkuToon                       | https://okutoon.net                | 0.211s |        |
+| 🚧        | OniSaga                       | https://onisaga.com                | 0.486s |        |
+| 🚧        | Orcku Mangas                  | https://orckumangas.com            | 0.432s |        |
+| 🚧        | Panomic                       | https://panomic.online             | 1.025s |        |
+| 🚧        | Paradise BL                   | https://paradise-bl.com            | 0.425s |        |
+| 🚧        | PornhwaDB Reader              | https://pornhwareader.com          | 0.325s |        |
+| 🚧        | Rage Scans                    | https://ragescans.com              | 0.501s |        |
+| 🚧        | Raven Scans                   | https://ravenscans.org             | 1.127s |        |
+| 🚧        | Read Comics Online            | https://readcomicsonline.ru        | 0.418s |        |
+| 🚧        | Sekte Komik                   | https://01.sektekomik.id           | 0.311s |        |
+| 🚧        | Setsu Scans                   | https://setsuscans.com             | 0.568s |        |
+| 🚧        | Simply Hentai                 | https://www.simply-hentai.com      | 0.440s |        |
+| 🚧        | SoraRaw                       | https://soraraw.com                | 0.387s |        |
+| 🚧        | StellarSaber                  | https://stellarsaber.pro           | 0.426s |        |
+| 🚧        | Submanhwa                     | https://submanhwa.com              | 0.503s |        |
+| 🚧        | Sushiscan (unoriginal)        | https://sushiscan.st               | 0.704s |        |
+| 🚧        | Team Shadowi                  | https://www.teamshadowi.org        | 0.572s |        |
+| 🚧        | TheGioiTruyen                 | https://thegioitruyen.vn           | 0.806s |        |
+| 🚧        | TheManga                      | https://themanga.site              | 0.300s |        |
+| 🚧        | Toon FR                       | https://toonfr.com                 | 0.788s |        |
+| 🚧        | Toon-es                       | https://toon-es.com                | 0.237s |        |
+| 🚧        | ToonGod                       | https://www.toongod.org            | 0.349s |        |
+| 🚧        | Toonkotsu                     | https://toonkotsu.com              | 0.430s |        |
+| 🚧        | Top Truyen                    | https://www.toptruyenzone15.com    | 0.651s |        |
+| 🚧        | TopManga                      | https://topmanga.click             | 0.240s |        |
+| 🚧        | TopManga                      | https://topmanga.top               | 6.097s |        |
+| 🚧        | TopManga                      | https://topmanga.world             | 0.383s |        |
+| 🚧        | TruyenGGVN                    | https://truyenggvn.com             | 0.574s |        |
+| 🚧        | TruyenQQ VN                   | https://truyenqq.com.vn            | 0.552s |        |
+| 🚧        | Univers Otaku (unoriginal)    | https://univers-otaku.st           | 0.646s |        |
+| 🚧        | VCP                           | https://vercomicsporno.com         | 0.972s |        |
+| 🚧        | Ver Manhwas                   | https://vermanhwa.com              | 1.042s |        |
+| 🚧        | ViHentai                      | https://vi-hentai.moe              | 0.414s |        |
+| 🚧        | ViHentai                      | https://vi-hentai.pro              | 5.710s |        |
+| 🚧        | Vision Haze                   | https://www.visionhaze.com         | 0.303s |        |
+| 🚧        | VMP                           | https://vermangasporno.com         | 0.783s |        |
+| 🚧        | VoraToon                      | https://voratoon.co                | 0.378s |        |
+| 🚧        | WebNovel                      | https://www.webnovel.com           | 0.482s |        |
+| 🚧        | Webtoon Hatti                 | https://webtoonhatti.club          | 0.471s |        |
+| 🚧        | Wildtoon                      | https://wildtoon.com               | 0.562s |        |
+| 🚧        | X-Manga                       | https://x-manga.org                | 0.659s |        |
+| 🚧        | XAsiat Albums                 | https://www.xasiat.com             | 0.777s |        |
+| 🚧        | XoManga                       | https://www.xomanga.site           | 0.643s |        |
+| 🚧        | Yaoi.me                       | https://yaoi.me                    | 0.944s |        |
+| 🚧        | YaoiScan                      | https://yaoiscan.com               | 0.410s |        |
+| 🚧        | Yupmanga                      | https://www.yupmanga.com           | 0.357s |        |
+| 🚧        | Yurei Scan                    | https://yurei-scan.fr              | 0.871s |        |
+| 🚧        | ZipComic                      | https://www.zipcomic.com           | 0.210s |        |
+| 🚧        | أريا مانجا                    | https://ar.kenmanga.com            | 0.515s |        |
+| 🚧        | شبكة كونان العربية            | https://manga.detectiveconanar.com | 0.242s |        |
+| 🚧        | هنتاي العرب                   | https://arabshentai.com            | 5.826s |        |
+| 🚧        | 禁漫天堂                          | https://18comic.vip                | 0.537s |        |
+| 🚧        | 나미툰                           | https://foc145.asia                | 0.352s |        |
+| 🚧        | 나미툰                           | https://mtoon174.asia              | 6.294s |        |
+| 🚧        | 나미툰                           | https://namee134.asia              | 0.605s |        |
 
 ## Cloudflare Blocked
 
-Count: 70
+Count: 74
 
 | Status   | Name                              | URL                                 | Time   | Info   |
 |----------|-----------------------------------|-------------------------------------|--------|--------|
-| 🛑        | Aedex                             | https://aedexnox.com                | 0.552s |        |
-| 🛑        | Afrodit Scans                     | https://afroditscans.com            | 0.178s |        |
-| 🛑        | Aniverse                          | https://aniverse.fr                 | 0.581s |        |
-| 🛑        | Atsumaru                          | https://atsu.moe                    | 0.446s |        |
-| 🛑        | Battle In 5 Seconds After Meeting | https://www.deatte5.com             | 0.340s |        |
-| 🛑        | Black Paradise                    | https://blackparadiseyaoi.com       | 0.412s |        |
-| 🛑        | Blackout Comics                   | https://blackoutcomics.com          | 0.198s |        |
-| 🛑        | Chikari                           | https://chikari.moe                 | 0.511s |        |
-| 🛑        | DDT Team                          | https://ddt.hastateam.com           | 0.293s |        |
-| 🛑        | Elder Manga                       | https://eldermanga.com              | 0.295s |        |
-| 🛑        | Epsilon Scan                      | https://epsilonscan.to              | 0.214s |        |
-| 🛑        | Eski Mangalar                     | https://eskimangalar.com            | 0.303s |        |
-| 🛑        | Frieren Online                    | https://www.frieren.online          | 0.460s |        |
-| 🛑        | Hanime1.me                        | https://hanimeone.me                | 0.816s |        |
-| 🛑        | Hasta Team                        | https://reader.hastateam.com        | 0.439s |        |
-| 🛑        | Hentai Teca.net                   | https://hentaiteca.net              | 0.603s |        |
-| 🛑        | HentaiVNx                         | https://www.hentaivnx.com           | 0.505s |        |
-| 🛑        | Hipertoon                         | https://hipertoon.com               | 0.269s |        |
-| 🛑        | Ikuhentai                         | https://ikuhentai.net               | 0.235s |        |
-| 🛑        | Ken Scans                         | https://kencomics.com               | 0.130s |        |
-| 🛑        | Komiku                            | https://komiku.org                  | 0.524s |        |
-| 🛑        | Koreli Manga                      | https://korelimanga.com             | 0.337s |        |
-| 🛑        | KumoPoi                           | https://beta.kumopoi.com            | 0.437s |        |
-| 🛑        | KuroMangas                        | https://kuromangas.com              | 0.346s |        |
-| 🛑        | Lagoon Scans                      | https://lagoonscans.net             | 0.542s |        |
-| 🛑        | Lgbtics                           | https://lgbtics.com                 | 0.560s |        |
-| 🛑        | Limon Manga                       | https://limonmanga.com              | 0.108s |        |
-| 🛑        | Maid Scan                         | https://empreguetes.wtf             | 0.829s |        |
-| 🛑        | Manga Ball                        | https://mangaball.net               | 0.609s |        |
-| 🛑        | Manga Can                         | https://mangacanblog.com            | 0.233s |        |
-| 🛑        | Manga Kulesi                      | https://mangakulesi.com             | 0.444s |        |
-| 🛑        | Manga Kusu                        | https://mangakusu.com               | 0.355s |        |
-| 🛑        | Manga Portalı                     | https://www.mangaportali.com        | 0.270s |        |
-| 🛑        | MangaDash                         | https://mangadash.net               | 0.437s |        |
-| 🛑        | MangaTek                          | https://mangatek.com                | 0.209s |        |
-| 🛑        | Mangitto                          | https://mangtto.com                 | 0.350s |        |
-| 🛑        | MoeTruyen                         | https://moetruyen.net               | 0.518s |        |
-| 🛑        | MoeTruyen                         | https://truyen.moe                  | 0.373s |        |
-| 🛑        | Nexus Toons                       | https://nexustoons.com              | 0.879s |        |
-| 🛑        | NovelCrow                         | https://novelcrow.com               | 0.340s |        |
-| 🛑        | NoxManga                          | https://noxmangas.org               | 1.850s |        |
-| 🛑        | NoyAcg                            | https://api.noymanga.com            | 1.576s |        |
-| 🛑        | Only Yaoi Scan Trad               | https://yaoi.only-yuri-scan-trad.fr | 0.542s |        |
-| 🛑        | Only Yuri Scan Trad               | https://only-yuri-scan-trad.fr      | 0.803s |        |
-| 🛑        | Ori Manga                         | https://orimanga.net                | 0.410s |        |
-| 🛑        | Pluma Comics                      | https://plumacomics.cloud           | 6.414s |        |
-| 🛑        | Ragnar Scans                      | https://ragnarscans2.com            | 2.520s |        |
-| 🛑        | ReadToon                          | https://readtoon.com                | 0.579s |        |
-| 🛑        | Renascans                         | https://renascans.net               | 0.603s |        |
-| 🛑        | Rimu Scans                        | https://rimucomics.com              | 0.579s |        |
-| 🛑        | Saikai Scan                       | https://housesaikai.net             | 0.514s |        |
-| 🛑        | Sakura Mangás                     | https://sakuramangas.org            | 0.427s |        |
-| 🛑        | Shijie Scans                      | https://shijiescans.com             | 0.433s |        |
-| 🛑        | SilentQuill                       | https://silentquill.net             | 0.249s |        |
-| 🛑        | Soft Epsilon Scan                 | https://epsilonsoft.to              | 5.431s |        |
-| 🛑        | Softkomik                         | https://v2.softkomik.online         | 0.299s |        |
-| 🛑        | SpectralX                         | https://spectralx.site              | 0.125s |        |
-| 🛑        | SpnManga                          | https://www.spnmanga.com            | 0.976s |        |
-| 🛑        | SuicaoDex                         | https://suicaodex.com               | 0.210s |        |
-| 🛑        | Taimu Mangas                      | https://beta.taimumangas.com        | 0.208s |        |
-| 🛑        | Tao Sect                          | https://taosect.com                 | 0.333s |        |
-| 🛑        | Tenshi Manga                      | https://tenshimanga.com             | 0.176s |        |
-| 🛑        | The Blank                         | https://theblank.net                | 0.296s |        |
-| 🛑        | ToonLivre                         | https://toonlivre.net               | 0.188s |        |
-| 🛑        | TuiTruyen                         | https://tuitruyen.top               | 1.394s |        |
-| 🛑        | Uzay Manga                        | https://uzaymanga.com               | 0.228s |        |
-| 🛑        | WebtoonLib                        | https://webtoonlib.to               | 0.826s |        |
-| 🛑        | WebtoonXYZ                        | https://www.webtoon.xyz             | 0.438s |        |
-| 🛑        | WhyToon                           | https://whytoon.com                 | 0.750s |        |
-| 🛑        | 漫畫狗                               | https://dogemanga.com               | 1.118s |        |
+| 🛑        | Aedex                             | https://aedexnox.com                | 0.181s |        |
+| 🛑        | Afrodit Scans                     | https://afroditscans.com            | 0.571s |        |
+| 🛑        | Amuy                              | https://apenasmaisumyaoi.com        | 0.540s |        |
+| 🛑        | Aniverse                          | https://aniverse.fr                 | 0.499s |        |
+| 🛑        | Atsumaru                          | https://atsu.moe                    | 0.891s |        |
+| 🛑        | Battle In 5 Seconds After Meeting | https://www.deatte5.com             | 0.409s |        |
+| 🛑        | Black Paradise                    | https://blackparadiseyaoi.com       | 0.409s |        |
+| 🛑        | Blackout Comics                   | https://blackoutcomics.com          | 0.642s |        |
+| 🛑        | Chikari                           | https://chikari.moe                 | 0.978s |        |
+| 🛑        | DDT Team                          | https://ddt.hastateam.com           | 0.313s |        |
+| 🛑        | DoujinB                           | https://doujinb.com                 | 0.505s |        |
+| 🛑        | Elder Manga                       | https://eldermanga.com              | 0.268s |        |
+| 🛑        | Epsilon Scan                      | https://epsilonscan.to              | 0.476s |        |
+| 🛑        | Eski Mangalar                     | https://eskimangalar.com            | 0.391s |        |
+| 🛑        | Frieren Online                    | https://www.frieren.online          | 0.261s |        |
+| 🛑        | Hanime1.me                        | https://hanimeone.me                | 0.576s |        |
+| 🛑        | Hasta Team                        | https://reader.hastateam.com        | 0.325s |        |
+| 🛑        | Hentai Teca.net                   | https://hentaiteca.net              | 1.118s |        |
+| 🛑        | HentaiVNx                         | https://www.hentaivnx.com           | 0.555s |        |
+| 🛑        | Hipertoon                         | https://hipertoon.com               | 0.316s |        |
+| 🛑        | Học Viện 2Ten                     | https://hv2tcomics.net              | 0.689s |        |
+| 🛑        | Ikuhentai                         | https://ikuhentai.net               | 0.508s |        |
+| 🛑        | Ken Scans                         | https://kencomics.com               | 0.557s |        |
+| 🛑        | Komiku                            | https://komiku.org                  | 0.360s |        |
+| 🛑        | Koreli Manga                      | https://korelimanga.com             | 0.260s |        |
+| 🛑        | KumoPoi                           | https://beta.kumopoi.com            | 0.736s |        |
+| 🛑        | KuroMangas                        | https://kuromangas.com              | 0.228s |        |
+| 🛑        | Lagoon Scans                      | https://lagoonscans.net             | 0.365s |        |
+| 🛑        | Lgbtics                           | https://lgbtics.com                 | 0.588s |        |
+| 🛑        | Limon Manga                       | https://limonmanga.com              | 5.990s |        |
+| 🛑        | Maid Scan                         | https://empreguetes.wtf             | 0.473s |        |
+| 🛑        | Manga Ball                        | https://mangaball.net               | 6.338s |        |
+| 🛑        | Manga Can                         | https://mangacanblog.com            | 0.402s |        |
+| 🛑        | Manga Kulesi                      | https://mangakulesi.com             | 0.713s |        |
+| 🛑        | Manga Kusu                        | https://mangakusu.com               | 0.748s |        |
+| 🛑        | Manga Portalı                     | https://www.mangaportali.com        | 0.304s |        |
+| 🛑        | MangaDash                         | https://mangadash.net               | 0.145s |        |
+| 🛑        | MangaTek                          | https://mangatek.com                | 0.492s |        |
+| 🛑        | Mangitto                          | https://mangtto.com                 | 0.216s |        |
+| 🛑        | MoeTruyen                         | https://moetruyen.net               | 0.858s |        |
+| 🛑        | MoeTruyen                         | https://truyen.moe                  | 0.582s |        |
+| 🛑        | Nexus Toons                       | https://nexustoons.com              | 0.538s |        |
+| 🛑        | NovelCrow                         | https://novelcrow.com               | 0.441s |        |
+| 🛑        | NoxManga                          | https://noxmangas.org               | 0.216s |        |
+| 🛑        | NoyAcg                            | https://api.noymanga.com            | 0.452s |        |
+| 🛑        | Only Yaoi Scan Trad               | https://yaoi.only-yuri-scan-trad.fr | 0.504s |        |
+| 🛑        | Only Yuri Scan Trad               | https://only-yuri-scan-trad.fr      | 0.285s |        |
+| 🛑        | Ori Manga                         | https://orimanga.net                | 5.942s |        |
+| 🛑        | Pluma Comics                      | https://plumacomics.cloud           | 0.272s |        |
+| 🛑        | Ragnar Scans                      | https://ragnarscans2.com            | 5.592s |        |
+| 🛑        | ReadToon                          | https://readtoon.com                | 0.484s |        |
+| 🛑        | Renascans                         | https://renascans.net               | 0.447s |        |
+| 🛑        | Rimu Scans                        | https://rimucomics.com              | 0.277s |        |
+| 🛑        | Safi Çizgi                        | https://saficizgi.com               | 0.288s |        |
+| 🛑        | Saikai Scan                       | https://housesaikai.net             | 0.228s |        |
+| 🛑        | Sakura Mangás                     | https://sakuramangas.org            | 0.645s |        |
+| 🛑        | Shijie Scans                      | https://shijiescans.com             | 0.161s |        |
+| 🛑        | SilentQuill                       | https://silentquill.net             | 0.461s |        |
+| 🛑        | Soft Epsilon Scan                 | https://epsilonsoft.to              | 0.529s |        |
+| 🛑        | Softkomik                         | https://v2.softkomik.online         | 0.438s |        |
+| 🛑        | SpectralX                         | https://spectralx.site              | 5.720s |        |
+| 🛑        | SpnManga                          | https://www.spnmanga.com            | 0.304s |        |
+| 🛑        | SuicaoDex                         | https://suicaodex.com               | 0.751s |        |
+| 🛑        | Taimu Mangas                      | https://beta.taimumangas.com        | 0.584s |        |
+| 🛑        | Tao Sect                          | https://taosect.com                 | 6.282s |        |
+| 🛑        | Tenshi Manga                      | https://tenshimanga.com             | 1.068s |        |
+| 🛑        | The Blank                         | https://theblank.net                | 0.342s |        |
+| 🛑        | ToonLivre                         | https://toonlivre.net               | 0.147s |        |
+| 🛑        | TuiTruyen                         | https://tuitruyen.top               | 0.477s |        |
+| 🛑        | Uzay Manga                        | https://uzaymanga.com               | 0.315s |        |
+| 🛑        | WebtoonLib                        | https://webtoonlib.to               | 0.283s |        |
+| 🛑        | WebtoonXYZ                        | https://www.webtoon.xyz             | 0.553s |        |
+| 🛑        | WhyToon                           | https://whytoon.com                 | 0.329s |        |
+| 🛑        | 漫畫狗                               | https://dogemanga.com               | 0.357s |        |
 
 ## Google Blocked
 
-Count: 44
+Count: 40
 
 | Status   | Name                  | URL                                        | Time   | Info                                                                                                                                                                                                          |
 |----------|-----------------------|--------------------------------------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 🚫        | Aarlas                | https://www.arlas.online                   | 0.947s | Redirected: https://www.google.com/sorry/index?continue=https://www.arlas.online/&q=EgQofJTCGIaduNkGIi1T5Qojpt1QLhNiYti7vb1PltwOkKil9x-IhNvyif--sFbd912Ls9JyU5xZkeYyAnJSWgFDYM3t98e11NrqPg                    |
-| 🚫        | AesirScans            | https://www.aesirscans.site                | 0.675s | Redirected: https://www.google.com/sorry/index?continue=https://www.aesirscans.site/&q=EgQofJTCGOicuNkGIi05YouCuw8edSM1vO8_wIoybXQ3T5sYFdOqKrFCur9GeLF75Oz1JjxxGjXyjJsyAnJSWgFDYJqOrN_igorYAg                 |
-| 🚫        | Apenas Uma Fã         | https://apenasuma-fa.blogspot.com          | 1.462s | Redirected: https://www.google.com/sorry/index?continue=https://apenasuma-fa.blogspot.com/&q=EgQofJTCGP6cuNkGIi3rzl2qpGLLbzIu4tlm5vIM4FlX3vn0ZBt77kAuvSlVLE3PPtl3-CRpFm5Nz0syAnJSWgFDYI_AqcmVzNP68QE          |
-| 🚫        | BenDezOmniHero        | https://bendezomnihero.blogspot.com        | 1.712s | Redirected: https://www.google.com/sorry/index?continue=https://bendezomnihero.blogspot.com/&q=EgQofJTCGPGcuNkGIi0cxcUjgf9qs59-aLMSu2Ehvsy75fkHFRq5x68I8vLM_xN0_jLFjBDUB9IGLhEyAnJSWgFDYMTboN7fla3HVA         |
-| 🚫        | BocchiManga           | https://bocchi-manga.blogspot.com          | 0.706s | Redirected: https://www.google.com/sorry/index?continue=https://bocchi-manga.blogspot.com/&q=EgQofJTCGP6cuNkGIi3Tm6m1H8J-_vnPEh_ttrD8PCwhtlsN4TP4ZQgHj8EjiBahXtz6LnfPvn3xmK0yAnJSWgFDYNTnrpWLgpWSHA           |
-| 🚫        | Comic Verse           | https://arcomixverse.blogspot.com          | 1.054s | Redirected: https://www.google.com/sorry/index?continue=https://arcomixverse.blogspot.com/&q=EgQofJTCGIyduNkGIi0L10CTBqzRCU_tF7bDWICR3uqp7ZSh5ePQ04yAYO-d6WpGGQG_Ng14KtdQb0wyAnJSWgFDYM6GiLu3-5rD3gE          |
-| 🚫        | Dark Room Fansub      | https://lector-darkroomfansub.blogspot.com | 1.778s | Redirected: https://www.google.com/sorry/index?continue=https://lector-darkroomfansub.blogspot.com/&q=EgQofJTCGNqcuNkGIi1KySMLKvWCvZ5-K6n-ucAlbIV7xWxpTOr5OdMoy2WWctKT_pamlYUXD52jmNAyAnJSWgFDYI2fk9vqjcOl1gE |
-| 🚫        | Dat-Gar Scan          | https://datgarscanlation.blogspot.com      | 0.463s | Redirected: https://www.google.com/sorry/index?continue=https://datgarscanlation.blogspot.com/&q=EgQofJTCGOqcuNkGIi3gpslkXa-CRhcsmlv3qKtGizOhT-ntpQEDIDjzW6uMGvBbSW1B8nzSr_27hAkyAnJSWgFDYMXh6qPxmOfkyQE      |
-| 🚫        | Duo Scans             | https://duoscanlators.blogspot.com         | 1.682s | Redirected: https://www.google.com/sorry/index?continue=https://duoscanlators.blogspot.com/&q=EgQofJTCGN-cuNkGIi21TT2GxGZNDz2i1DZddSISBOUDs4Rz2ZB6V4YC3PVm41pgPdB4RvdpuN7ocmkyAnJSWgFDYPio0diy4Zi2uwE         |
-| 🚫        | GALAX Scans           | https://galaxscanlator.blogspot.com        | 1.247s | Redirected: https://www.google.com/sorry/index?continue=https://galaxscanlator.blogspot.com/&q=EgQofJTCGO2cuNkGIi2i52ol6PURpiZjfx4eXO62Pec4jNwsXdieVQcxtX_AXY5HtAS-Fm3OeiKzghEyAnJSWgFDYNmj3pr6_OC5Gg         |
-| 🚫        | Hanmokku Scan         | https://hanmokkuscan.blogspot.com          | 1.330s | Redirected: https://www.google.com/sorry/index?continue=https://hanmokkuscan.blogspot.com/&q=EgQofJTCGPScuNkGIi1Bt7O9Tdd5W2WIXCOZaBfylDmQhrJv1SRGsKbbmTQlZYiXtHLrMb2QatXIKKcyAnJSWgFDYM6Z---aivOdtwE          |
-| 🚫        | Hibon BL Scanlation   | https://hibon-bl.blogspot.com              | 1.793s | Redirected: https://www.google.com/sorry/index?continue=https://hibon-bl.blogspot.com/&q=EgQofJTCGNqcuNkGIi2gOcfuSSI_6BrrAgNE_4HcKE2-nIagyEwnPLot_lj6smND79rWSaU3my3770EyAnJSWgFDYL2x9KjLxIn0NQ               |
-| 🚫        | IniOtaku              | https://www.iniotaku2.com                  | 1.288s | Redirected: https://www.google.com/sorry/index?continue=https://www.iniotaku2.com/&q=EgQofJTCGN-cuNkGIi0W3lvAD6npBcDcknPTK-MRIPf-Hz16TuatqpV-arWZMZZh3sb7S6KLjqa26ZEyAnJSWgFDYLyTgKPwgYbODQ                   |
-| 🚫        | JenTranslation        | https://jentranslation11.blogspot.com      | 1.464s | Redirected: https://www.google.com/sorry/index?continue=https://jentranslation11.blogspot.com/&q=EgQofJTCGIyduNkGIi2dvUVYqHo1pIqINRVaVzRjhuaVZKVgSFbvqoBZw9MosVY9NUNt-_BC8pq2x5AyAnJSWgFDYPLBi_be-sO0pAE      |
-| 🚫        | KazeScans             | https://www.kazescans.com                  | 0.905s | Redirected: https://www.google.com/sorry/index?continue=https://www.kazescans.com/&q=EgQofJTCGPScuNkGIi1wLHqCazlWaS09AmHUKcuoQYGusWe5rzSgVl_Ox_MHbNHbyBq3VETDEud0z0IyAnJSWgFDYJ3B-6XctvfBywE                  |
-| 🚫        | Kokkokutei Scan KT    | https://kokkokuteisukyankt.blogspot.com    | 0.912s | Redirected: https://www.google.com/sorry/index?continue=https://kokkokuteisukyankt.blogspot.com/&q=EgQofJTCGIGduNkGIi1N7Ngi8IFMykVsNBgzwVMVUjgKP8VDgL5He6jgyDmqDtkR071onzrhuo5hWAYyAnJSWgFDYOXW84H_m76EkwE    |
-| 🚫        | Leitor Reverse        | https://leitorreverse.blogspot.com         | 1.550s | Redirected: https://www.google.com/sorry/index?continue=https://leitorreverse.blogspot.com/&q=EgQofJTCGOicuNkGIi0B6fpoIlWATcgJZPnMS4MVl8K78pJzKX-ehyeeEyHzxSA51n47XYIR9IwYxXgyAnJSWgFDYPfumvfm9q6y7wE         |
-| 🚫        | LepoyTL               | https://www.lepoytl.my.id                  | 1.599s | Redirected: https://www.google.com/sorry/index?continue=https://www.lepoytl.my.id/&q=EgQofJTCGIWduNkGIi1eqpsx4JlEc-AUX0GHVH309uorjtAlHuL6CplkdEh4q2pPD_scndgQ_34JLK8yAnJSWgFDYKPluPTTkYqQswE                  |
-| 🚫        | Ler 999               | https://ler999.blogspot.com                | 0.798s | Redirected: https://www.google.com/sorry/index?continue=https://ler999.blogspot.com/&q=EgQofJTCGIeduNkGIi1ZBln8km0PnoifyTpmxhH_-ljIEmGclnyb-AoLbmlnZOvKvRykSqEzC8fK1_IyAnJSWgFDYNCIo4nDwN3uxwE                |
-| 🚫        | Lightsaber Scanlation | https://lsscanlation.blogspot.com          | 0.933s | Redirected: https://www.google.com/sorry/index?continue=https://lsscanlation.blogspot.com/&q=EgQofJTCGPOcuNkGIi0Df4MOIscpTqiia7BKfTZJrzKYqvoL_75IadnmUdIgLv-rv_l0_ybDxgQAprYyAnJSWgFDYLntwtf13P6kQA           |
-| 🚫        | Loner Translations    | https://loner-tl.blogspot.com              | 1.574s | Redirected: https://www.google.com/sorry/index?continue=https://loner-tl.blogspot.com/&q=EgQofJTCGIqduNkGIi3pk9ohz7BQGRpsEIwe3t2eJYuMPyp61hh60PXn_GzpVQ7aOcubk-TyzMPAx58yAnJSWgFDYL2QxLDXgMDXhgE              |
-| 🚫        | Manga Ai Land         | https://manga-ai-land.blogspot.com         | 1.029s | Redirected: https://www.google.com/sorry/index?continue=https://manga-ai-land.blogspot.com/&q=EgQofJTCGN6cuNkGIi0b0jHSWXMv6PE5QxVFFbV48mLu6BFBO0LUP9YvpchZqTxWEANquflOUy9TQbEyAnJSWgFDYPSx85OesbuvjQE         |
-| 🚫        | Manga Origin          | https://teammangaorigin.blogspot.com       | 0.548s | Redirected: https://www.google.com/sorry/index?continue=https://teammangaorigin.blogspot.com/&q=EgQofJTCGN-cuNkGIi2qIvvIjQBo5XjJNmks5ElOZQu0_e4wUxoMTr7hMNf6-WGN5Tg1NhN9fZEi_S8yAnJSWgFDYJj8vbTh2aqtPg        |
-| 🚫        | Mangalay              | http://mangalay.blogspot.com               | 2.089s | Redirected: http://www.google.com/sorry/index?continue=http://mangalay.blogspot.com/&q=EgQofJTCGNucuNkGIi3MK3fG5jJxXAUwqHCX_0eKrdFlr4Z4IjDPys0ZV6TKJuVg0CClp7030bu0CzsyAnJSWgFDYJznt-q4prLT4QE                |
-| 🚫        | Manhatok              | https://manhatok.blogspot.com              | 0.929s | Redirected: https://www.google.com/sorry/index?continue=https://manhatok.blogspot.com/&q=EgQofJTCGIuduNkGIi1KG0g6GUhIJUtn62zlsz006k5w4gUINB5w6-qxKXWHVqW45crO8BlAo6ghWggyAnJSWgFDYO6U9Mzr2byN1AE              |
-| 🚫        | Murim                 | https://murim-manga.blogspot.com           | 0.947s | Redirected: https://www.google.com/sorry/index?continue=https://murim-manga.blogspot.com/&q=EgQofJTCGN2cuNkGIi2VZcHvSGLWpGrHhWiOh66UIIubHTs5CFqXp0UJu9P-zKk8PjYHEzvodaMP1UMyAnJSWgFDYKa7z_Ke4dPrRA            |
-| 🚫        | NgamenKomik           | https://ngamenkomik05.blogspot.com         | 1.042s | Redirected: https://www.google.com/sorry/index?continue=https://ngamenkomik05.blogspot.com/&q=EgQofJTCGNqcuNkGIi16rGovTlp4M0vP4A11bqCtNbLjIREVWJZ-1wqfY6FoDjju67J4xfBXGIOO18gyAnJSWgFDYI-YvoL3uNbnbA          |
-| 🚫        | Novelas Chafas        | https://novelasmaschafas.blogspot.com      | 0.681s | Redirected: https://www.google.com/sorry/index?continue=https://novelasmaschafas.blogspot.com/&q=EgQofJTCGPacuNkGIi2QsTJdtPXL6PKRYEIGmsDg968Zb3YwwOvt1TkEvMd6M4ObWZOkw9bAAuRy8_IyAnJSWgFDYKXF8967tqKm5AE      |
-| 🚫        | Nux Scans             | https://nuxscans-comics.blogspot.com       | 0.361s | Redirected: https://www.google.com/sorry/index?continue=https://nuxscans-comics.blogspot.com/&q=EgQofJTCGIaduNkGIi00DoTyhw2Pall-qJGLpFA_KArVtve_M5KcK9EAKaoe497ZyCWzS_kN_st8StMyAnJSWgFDYJm7ycKustnoFw        |
-| 🚫        | Oduto                 | https://nb19u.blogspot.com                 | 0.511s | Redirected: https://www.google.com/sorry/index?continue=https://nb19u.blogspot.com/&q=EgQofJTCGPycuNkGIi0gsl_WXnY8Rtpv-EEE55SbUQbuErDl1s2QJX8_dKv6B4e3psxmrwpAG9WvJW4yAnJSWgFDYLraku7h1IGSgwE                 |
-| 🚫        | Pink Rosa             | https://scanpinkrosa.blogspot.com          | 1.578s | Redirected: https://www.google.com/sorry/index?continue=https://scanpinkrosa.blogspot.com/&q=EgQofJTCGOqcuNkGIi0TGqdoEPhRoLxvT64pgDgJqVLGEvkztSai8I2B2dnqOXAkmbvYhOdyxDoSPIMyAnJSWgFDYNPBg-OxnZOTnAE          |
-| 🚫        | REUO MANGA            | https://mgadoji.blogspot.com               | 0.798s | Redirected: https://www.google.com/sorry/index?continue=https://mgadoji.blogspot.com/&q=EgQofJTCGOecuNkGIi3odGaDzmRymeXiPUvtHXPCV_QQfS5gdmOj8SxlB8ivOqApOdOlaX_J-V11o5gyAnJSWgFDYOjm49Cy6uH8lAE               |
-| 🚫        | ReYume                | https://www.re-yume.my.id                  | 9.589s | Redirected: https://www.google.com/sorry/index?continue=https://www.re-yume.my.id/&q=EgQofJTCGPScuNkGIi2PuzHuVrbFnpGwen1c_gHtdfnUSAk7UAUK35YQaj0eEHlyn9HAfT0sWA32-b8yAnJSWgFDYPC8m8LlyrPXhwE                  |
-| 🚫        | Seikowo               | https://seikowo-app.blogspot.com           | 0.521s | Redirected: https://www.google.com/sorry/index?continue=https://seikowo-app.blogspot.com/&q=EgQofJTCGImduNkGIi1is3YahUbsMysCw0ww388Fvnh455LXDN5t3hhBr6l5xNvbbhk_R-wbzOemgQEyAnJSWgFDYLPy9erq0ZqReQ            |
-| 🚫        | Shadow Çeviri         | https://shadowceviri.blogspot.com          | 0.434s | Redirected: https://www.google.com/sorry/index?continue=https://shadowceviri.blogspot.com/&q=EgQofJTCGN2cuNkGIi3k8x9wv4XgHk6EKlAI0XJHD7P3li1fEP3xO2Go1yQfcP36648ojPFttVFX-64yAnJSWgFDYP-Z1tC-95DGeg           |
-| 🚫        | ShiyuraSub            | https://shiyurasub.blogspot.com            | 0.447s | Redirected: https://www.google.com/sorry/index?continue=https://shiyurasub.blogspot.com/&q=EgQofJTCGOycuNkGIi1XIztnJVI7mHMTFtLQeUjlXx3y7YLkxqZa4kYIwf-I3vZowb09tdL0cuk86mwyAnJSWgFDYJPY_YHk_JnPiAE            |
-| 🚫        | Sinergia sin control  | https://sinergiasincontrol.blogspot.com    | 1.903s | Redirected: https://www.google.com/sorry/index?continue=https://sinergiasincontrol.blogspot.com/&q=EgQofJTCGIqduNkGIi0pu07UbNc6Xxi_99IlEcu8mCZLiYl0rJhXxlTbMtp9rTvahRC4XootvE_Taz8yAnJSWgFDYJypwZ2sxcPfPg     |
-| 🚫        | Temaki mangás         | https://temakimangas.blogspot.com          | 1.067s | Redirected: https://www.google.com/sorry/index?continue=https://temakimangas.blogspot.com/&q=EgQofJTCGPecuNkGIi0fS_iNQzWxHrNnEKuTt-a9F21ApAlHZ14RxFgwGS4296_E59hla6ShX4hZlm8yAnJSWgFDYPDE4s-EyJT8jQE          |
-| 🚫        | Timeline Comics       | https://timelinecomics.blogspot.com        | 0.742s | Redirected: https://www.google.com/sorry/index?continue=https://timelinecomics.blogspot.com/&q=EgQofJTCGOqcuNkGIi0y8WxWZaN1rutGgGsvrMrpjkJnMegwqchC0cShiMkqgdbyVSeXOs-csjMhny8yAnJSWgFDYMm9n83bteSvnwE        |
-| 🚫        | Traduções do Lipe     | https://traducoesdolipe.blogspot.com       | 1.320s | Redirected: https://www.google.com/sorry/index?continue=https://traducoesdolipe.blogspot.com/&q=EgQofJTCGPucuNkGIi23jzkqze0K4xRMZBCy0eaZRbOk-pjhi9aP4yDnuecOb6zDctNcuYb86hECWKgyAnJSWgFDYIW-k6i2lITIeg        |
-| 🚫        | XSano Manga           | https://www.xsano-manga.com                | 2.500s | Redirected: https://www.google.com/sorry/index?continue=https://www.xsano-manga.com/&q=EgQofJTCGPmcuNkGIi0SJygO537FK93iqvgZb1JDNo1fZEEpP8KMdPWl_YOEfBp4Cyj2rpeXgvXaRukyAnJSWgFDYMeQhqKz5ZC3VQ                 |
-| 🚫        | Yokai                 | https://yokai-team.blogspot.com            | 2.056s | Redirected: https://www.google.com/sorry/index?continue=https://yokai-team.blogspot.com/&q=EgQofJTCGISduNkGIi04HedhglL3ibLgmPaKpi8jQ4kTZ79xqNE4vs46LYIyCisU8hdwOxGS4f26nEgyAnJSWgFDYNTyobPU4unYzwE            |
-| 🚫        | Yuri Moon Sub         | https://yurimoonsub.blogspot.com           | 1.468s | Redirected: https://www.google.com/sorry/index?continue=https://yurimoonsub.blogspot.com/&q=EgQofJTCGPycuNkGIi2sL_3pGjBc9oT4H1FETkANrs783gXBQ8K_cDRq1tVR0rgVkoAegZvFB4ykPyQyAnJSWgFDYIaUlM_Hl8jF2wE           |
-| 🚫        | Ücra Çizgi Roman      | https://www.ucracizgiroman.com             | 1.827s | Redirected: https://www.google.com/sorry/index?continue=https://www.ucracizgiroman.com/&q=EgQofJTCGOmcuNkGIi1JlmB-_zSFnmGgiC6DlZ5gvmRWwI6sBFEz4gwtUS1TK2S7NJ8Iv5Gdqz5Ffg4yAnJSWgFDYOPrhLrk16ma9QE             |
+| 🚫        | Aarlas                | https://www.arlas.online                   | 0.943s | Redirected: https://www.google.com/sorry/index?continue=https://www.arlas.online/&q=EgQofGYSGKWuvtkGIi3b81L1ZLzbSBki2PJKwFn7_VlOAEDpp1LTf3Pdg8sZgQfYJTw7mAGIka2FjxsyAnJSWgFDYLjFvOOl1_SQ8wE                   |
+| 🚫        | AesirScans            | https://www.aesirscans.site                | 1.966s | Redirected: https://www.google.com/sorry/index?continue=https://www.aesirscans.site/&q=EgQofGYSGKquvtkGIi3_i3ooGeUQFEbEPfCz8gz3BR8rADlmj4A4aiyrI1kANVtVkeCPXf1XEsbkjZgyAnJSWgFDYJrg_IjR79K_yAE                |
+| 🚫        | Apenas Uma Fã         | https://apenasuma-fa.blogspot.com          | 0.590s | Redirected: https://www.google.com/sorry/index?continue=https://apenasuma-fa.blogspot.com/&q=EgQofGYSGIiuvtkGIi2U0CgidYs0mY5S2l8syjm_Dd-z53xoPJ6kTYUWM0gFJRs9Dn9U7SIA4RFwupMyAnJSWgFDYLy69rKitYexoQE          |
+| 🚫        | BenDezOmniHero        | https://bendezomnihero.blogspot.com        | 2.138s | Redirected: https://www.google.com/sorry/index?continue=https://bendezomnihero.blogspot.com/&q=EgQofGYSGImuvtkGIi2T6thatd7Fge-3ufVjTQJzuiaKNOH1DgLmWtadcb8S5b7uBe_oD3TSQsT4qz8yAnJSWgFDYNPA67KE-6aJywE        |
+| 🚫        | BocchiManga           | https://bocchi-manga.blogspot.com          | 0.803s | Redirected: https://www.google.com/sorry/index?continue=https://bocchi-manga.blogspot.com/&q=EgQofGYSGJCuvtkGIi0ezsd5TBWkzCWv1ZL5UEwjdIkZjrfLXUPLpkg4l4qAWiT7d8wYxzQhszEC9X4yAnJSWgFDYJO_3tWZvqv_Eg           |
+| 🚫        | Comic Verse           | https://arcomixverse.blogspot.com          | 1.621s | Redirected: https://www.google.com/sorry/index?continue=https://arcomixverse.blogspot.com/&q=EgQofGYSGImuvtkGIi3S97716QDRGY3VSoimLufT01t1SPGkp1lBEj9SuAf_1kB4exfrQTKhY_L8ho0yAnJSWgFDYLyfvcemnsieWg           |
+| 🚫        | Dark Room Fansub      | https://lector-darkroomfansub.blogspot.com | 1.200s | Redirected: https://www.google.com/sorry/index?continue=https://lector-darkroomfansub.blogspot.com/&q=EgQofGYSGKauvtkGIi1zsVsT1pfeHeDQ705Dw_6laeOgyF7e6CaDyZtvJoaa_weTtSP0Uayka3ux5wcyAnJSWgFDYL2d1LPF8c2Y7gE |
+| 🚫        | Duo Scans             | https://duoscanlators.blogspot.com         | 1.161s | Redirected: https://www.google.com/sorry/index?continue=https://duoscanlators.blogspot.com/&q=EgQofGYSGJeuvtkGIi1Nq0tCGElRMotKUZDWtrRG8n8tU64W8K6c4GWlJNxPU16s6R7afcZFEgUFy1UyAnJSWgFDYJK0xMmc36nrQQ          |
+| 🚫        | GALAX Scans           | https://galaxscanlator.blogspot.com        | 0.844s | Redirected: https://www.google.com/sorry/index?continue=https://galaxscanlator.blogspot.com/&q=EgQofGYSGLCuvtkGIi3zr0MsbLUZCzi99el0jh_HPVl105aAkv8FOg9ql88repL8CEtT1__7k2ovYdIyAnJSWgFDYKzMrvrnjNiR_AE        |
+| 🚫        | Hanmokku Scan         | https://hanmokkuscan.blogspot.com          | 2.046s | Redirected: https://www.google.com/sorry/index?continue=https://hanmokkuscan.blogspot.com/&q=EgQofGYSGKyuvtkGIi29SCqahXrZ4bxQxryRsJfovD-YzIvDpKco1kpAyYhmC-WO_pE9ZnCbPsvX5eEyAnJSWgFDYIfD-omZ3PzKxAE          |
+| 🚫        | Hibon BL Scanlation   | https://hibon-bl.blogspot.com              | 1.494s | Redirected: https://www.google.com/sorry/index?continue=https://hibon-bl.blogspot.com/&q=EgQofGYSGJCuvtkGIi01rJhuwOeb1UlXhfK1lBxx8MUFBuyKeHiX_CjC_CvkTJrTCAi3Y8CfOA8RO8AyAnJSWgFDYJmF4ueFxp2q9wE              |
+| 🚫        | IniOtaku              | https://www.iniotaku2.com                  | 1.363s | Redirected: https://www.google.com/sorry/index?continue=https://www.iniotaku2.com/&q=EgQofGYSGIiuvtkGIi3d_Db-tdIqNIKNU_HP4cMnO7ZUbSD2U_e-J6CKbgmScC-jG4UYbxBxmRvVzXcyAnJSWgFDYML7tp-ftszzVw                   |
+| 🚫        | JenTranslation        | https://jentranslation11.blogspot.com      | 1.837s | Redirected: https://www.google.com/sorry/index?continue=https://jentranslation11.blogspot.com/&q=EgQofGYSGLWuvtkGIi1jLuVUmX8zcsYf0Og-z0XfCkPoqwLk---iXGXNdCqH2DA8HBTiBMPGXyq0-GQyAnJSWgFDYKfztan_lsTbtAE      |
+| 🚫        | KazeScans             | https://www.kazescans.com                  | 1.445s | Redirected: https://www.google.com/sorry/index?continue=https://www.kazescans.com/&q=EgQofGYSGLKuvtkGIi0-bmXHN7SYtOaQ31XSFvH8Zb5L7ZzEeHw_IrLjjd-DbBL2xDKAnU37BfZQtQQyAnJSWgFDYNuyx9n416OTpgE                  |
+| 🚫        | Leitor Reverse        | https://leitorreverse.blogspot.com         | 0.835s | Redirected: https://www.google.com/sorry/index?continue=https://leitorreverse.blogspot.com/&q=EgQofGYSGJquvtkGIi2tBq2Jqb_HZKh-D6kqe3LL_ZuCulVbUV3g9JQ9grKeeto6Im9vhMLOaoi7ewwyAnJSWgFDYITd2a7_147EQQ          |
+| 🚫        | LepoyTL               | https://www.lepoytl.my.id                  | 2.141s | Redirected: https://www.google.com/sorry/index?continue=https://www.lepoytl.my.id/&q=EgQofGYSGK6uvtkGIi3U6iTujdS21fSrJxRDaZcnlg0wZ09sVxTZA_LfzjfvmzIYw3TWhNwRqfgqoRUyAnJSWgFDYKas7PK4s_a0pwE                  |
+| 🚫        | Ler 999               | https://ler999.blogspot.com                | 0.909s | Redirected: https://www.google.com/sorry/index?continue=https://ler999.blogspot.com/&q=EgQofGYSGLquvtkGIi1GyArV53sChfPpGhT0FYrAwtN9lR2wRH35VvMX5Xsz8bwsNnBfWd9QKj7SHycyAnJSWgFDYP7Mo5qM78HkSA                 |
+| 🚫        | Lightsaber Scanlation | https://lsscanlation.blogspot.com          | 1.575s | Redirected: https://www.google.com/sorry/index?continue=https://lsscanlation.blogspot.com/&q=EgQofGYSGJWuvtkGIi21I49J4NkuxNrIZ43AAwIoCIzIUqWXFP0ztOmre9QYIaanFJlhNZZyWUWu1SkyAnJSWgFDYKLVmNra_YalmAE          |
+| 🚫        | Loner Translations    | https://loner-tl.blogspot.com              | 6.595s | Redirected: https://www.google.com/sorry/index?continue=https://loner-tl.blogspot.com/&q=EgQofGYSGI2uvtkGIi0AogYJDlnqy1gEA4NjftenS9QYYnFxvowLZI4c1j44dooALCfFjkqCcyYtmXoyAnJSWgFDYMmvjfm97OPO1wE              |
+| 🚫        | Manga Ai Land         | https://manga-ai-land.blogspot.com         | 0.736s | Redirected: https://www.google.com/sorry/index?continue=https://manga-ai-land.blogspot.com/&q=EgQofGYSGKauvtkGIi0-NWtV93kvvyPQgE80I7nYIA6FlCBtJx7jo3NKDLFune9M0Ck5_Xg_VT9ZeNQyAnJSWgFDYMr4v5if9NHSqwE         |
+| 🚫        | Manga Origin          | https://teammangaorigin.blogspot.com       | 1.130s | Redirected: https://www.google.com/sorry/index?continue=https://teammangaorigin.blogspot.com/&q=EgQofGYSGKCuvtkGIi3FFxGAGtaANhUTCErn-vmFUDH8q9IcW9r4RL8JmlXS5YZgYRpAyrNIYBIT7Y8yAnJSWgFDYO7_kK20_rK_hAE       |
+| 🚫        | Mangalay              | http://mangalay.blogspot.com               | 1.508s | Redirected: http://www.google.com/sorry/index?continue=http://mangalay.blogspot.com/&q=EgQofGYSGKeuvtkGIi3V74G_ct8rd6LUnFFwj4DG4lzJRa54B8ZvGjnFsGav0g44jIag9Q4lGBn9noUyAnJSWgFDYJ_P-9O1zeCybQ                 |
+| 🚫        | Manhatok              | https://manhatok.blogspot.com              | 1.351s | Redirected: https://www.google.com/sorry/index?continue=https://manhatok.blogspot.com/&q=EgQofGYSGLKuvtkGIi2QvVQeG6QJsb-tNSFPxbovtxv6bdm659RkqM3p95L-KMsWYrYadVoAB7xRZ18yAnJSWgFDYMbrjJaAnIawhwE              |
+| 🚫        | Murim                 | https://murim-manga.blogspot.com           | 0.997s | Redirected: https://www.google.com/sorry/index?continue=https://murim-manga.blogspot.com/&q=EgQofGYSGJSuvtkGIi0Gqro2cfgtoxqmoL7HJqT3aNXAaoHp5JCI8S-8iIDelxBJl5MB48EpRHsr3NEyAnJSWgFDYNrfxqHjxLmeDw            |
+| 🚫        | NgamenKomik           | https://ngamenkomik05.blogspot.com         | 0.754s | Redirected: https://www.google.com/sorry/index?continue=https://ngamenkomik05.blogspot.com/&q=EgQofGYSGImuvtkGIi1pM_XrxBjNOuKXvl7LGI5kvagO1YQNiFaJsS8ZlvRD2O9cBb0v1oaGW6JgHCEyAnJSWgFDYOWF-b-jiPTj6AE         |
+| 🚫        | Novelas Chafas        | https://novelasmaschafas.blogspot.com      | 2.106s | Redirected: https://www.google.com/sorry/index?continue=https://novelasmaschafas.blogspot.com/&q=EgQofGYSGLGuvtkGIi2o_88Gd8-JgvGdOzqwgjbu7mg7dMeh4cXY2tsdhQF9dKIqskWYd5bICudKDU4yAnJSWgFDYLqkmebS36D4_QE      |
+| 🚫        | Nux Scans             | https://nuxscans-comics.blogspot.com       | 0.844s | Redirected: https://www.google.com/sorry/index?continue=https://nuxscans-comics.blogspot.com/&q=EgQofGYSGLGuvtkGIi1zGyl0cj0NIK19B5yTcuIJ9XFMsTwdqYiWTVm5CEXjvYdOtil9oVUUkP9eM0EyAnJSWgFDYKPFnbTcrczt5QE       |
+| 🚫        | Oduto                 | https://nb19u.blogspot.com                 | 1.267s | Redirected: https://www.google.com/sorry/index?continue=https://nb19u.blogspot.com/&q=EgQofGYSGLmuvtkGIi1w_eCNvvb6zymJy9qOmh6pl7OPpGe_XCxFwnuZEpNNCxRiJLdfRUz37wzsSKgyAnJSWgFDYMy40Nex-br-zQE                 |
+| 🚫        | Pink Rosa             | https://scanpinkrosa.blogspot.com          | 0.760s | Redirected: https://www.google.com/sorry/index?continue=https://scanpinkrosa.blogspot.com/&q=EgQofGYSGLmuvtkGIi28YSjgUSCphlxjddU_9j-oXw9wT6_cHxIOlKY3FnEA329noKsPFvHPs5Ncpt4yAnJSWgFDYNKE6Jz5zKXT7wE          |
+| 🚫        | REUO MANGA            | https://mgadoji.blogspot.com               | 0.978s | Redirected: https://www.google.com/sorry/index?continue=https://mgadoji.blogspot.com/&q=EgQofGYSGImuvtkGIi32Jg_DPmid8jk5yZxbEC1v3gZtrjv9KcxaPp9iQIm_PpMB7L15miQz9Y_CRREyAnJSWgFDYIrT24u3zabrvgE               |
+| 🚫        | ReYume                | https://www.re-yume.my.id                  | 11s    | Redirected: https://www.google.com/sorry/index?continue=https://www.re-yume.my.id/&q=EgQofGYSGK2uvtkGIi3wJaPwV5XVRlHWjknGfR0B-xhxHKIgVZC0a6OYmwhWbmjBB6pyj3BQdBTbbLkyAnJSWgFDYL3WnNS8r_XxkQE                  |
+| 🚫        | Seikowo               | https://seikowo-app.blogspot.com           | 1.104s | Redirected: https://www.google.com/sorry/index?continue=https://seikowo-app.blogspot.com/&q=EgQofGYSGJWuvtkGIi0vuNIJsX8jq8PgG4VgZgTO6bJd3NifW4fGZ1RN09NMqWmuwa-o6RHrLTg1PBMyAnJSWgFDYIX-sufv5pzdDw            |
+| 🚫        | Shadow Çeviri         | https://shadowceviri.blogspot.com          | 0.889s | Redirected: https://www.google.com/sorry/index?continue=https://shadowceviri.blogspot.com/&q=EgQofGYSGKWuvtkGIi0RqAmvDXQkatsTxFrmeVLow233cbX411n8VAAcwtyBBeuTglQ-NHu51i248tMyAnJSWgFDYK2Ko7Txman-oAE          |
+| 🚫        | ShiyuraSub            | https://shiyurasub.blogspot.com            | 1.512s | Redirected: https://www.google.com/sorry/index?continue=https://shiyurasub.blogspot.com/&q=EgQofGYSGLOuvtkGIi3PkmqIy97jnDBKYVUufQOhT_NbklQkEIacS_v93alE5BHvxg8dtMyBkCIgjC0yAnJSWgFDYLCG7_HRs6bS8AE            |
+| 🚫        | Sinergia sin control  | https://sinergiasincontrol.blogspot.com    | 1.180s | Redirected: https://www.google.com/sorry/index?continue=https://sinergiasincontrol.blogspot.com/&q=EgQofGYSGJKuvtkGIi3V2nXnAlaG4gbSplK4CGfpk6P0e2_7BSuTs9DczE8qAbLfGpmOIJ_ySDh99w4yAnJSWgFDYPKAvpSG14P_3AE    |
+| 🚫        | Temaki mangás         | https://temakimangas.blogspot.com          | 0.742s | Redirected: https://www.google.com/sorry/index?continue=https://temakimangas.blogspot.com/&q=EgQofGYSGKSuvtkGIi3NIlT15pPVHQqJTWGfqXmrQ4iupJX6j6uRd8wk6CS5UOO_OxFjtfd9I2h68h4yAnJSWgFDYPGUr_DYuOyANg           |
+| 🚫        | Traduções do Lipe     | https://traducoesdolipe.blogspot.com       | 1.024s | Redirected: https://www.google.com/sorry/index?continue=https://traducoesdolipe.blogspot.com/&q=EgQofGYSGKmuvtkGIi3fVW5xqIjRwBuJxtz3oa0MBrJ09_KuMgge98gO2beY4wFqntfwfsrlAwqLnZwyAnJSWgFDYPvxgNmCjbeNRQ        |
+| 🚫        | Yokai                 | https://yokai-team.blogspot.com            | 1.231s | Redirected: https://www.google.com/sorry/index?continue=https://yokai-team.blogspot.com/&q=EgQofGYSGLauvtkGIi2rihkteqDYGR42d9UEJm0SvrvgwLQ8BeaduxHM6W9bQPNKjXrxSdgvHbb3SUAyAnJSWgFDYMip4s_bkoT-nQE            |
+| 🚫        | Yuri Moon Sub         | https://yurimoonsub.blogspot.com           | 0.961s | Redirected: https://www.google.com/sorry/index?continue=https://yurimoonsub.blogspot.com/&q=EgQofGYSGLOuvtkGIi11Ue1pXvljwhELsaDqVtLNIXYEiTRuJLHw8qinZK8Jkks3rnCCVEoag3jWx0QyAnJSWgFDYOaYsqj6_YjqZw            |
+| 🚫        | Ücra Çizgi Roman      | https://www.ucracizgiroman.com             | 2.171s | Redirected: https://www.google.com/sorry/index?continue=https://www.ucracizgiroman.com/&q=EgQofGYSGLCuvtkGIi3h4Rpj_9aMXhd78HiwuWNFn8kIBFNM8PXzKXdCrpZF7mHO9v9f1w262G7Vxz8yAnJSWgFDYNitj-rXxvHc8AE             |
 
 ## Placeholder
 
@@ -1812,173 +1842,180 @@ Count: 3
 
 | Status   | Name       | URL                       | Time   | Info           |
 |----------|------------|---------------------------|--------|----------------|
-| 🪧        | HentaiFull | https://hentaifull.net    | 1.224s | Few nodes (15) |
-| 🪧        | 包子漫画       | https://appcn.baozimh.com | 2.759s | Few nodes (13) |
-| 🪧        | 包子漫画       | https://appgb.baozimh.com | 2.629s | Few nodes (13) |
+| 🪧        | HentaiFull | https://hentaifull.net    | 1.360s | Few nodes (15) |
+| 🪧        | 包子漫画       | https://appcn.baozimh.com | 2.169s | Few nodes (13) |
+| 🪧        | 包子漫画       | https://appgb.baozimh.com | 2.529s | Few nodes (13) |
 
 ## Parked Domains
 
-Count: 6
+Count: 9
 
-| Status   | Name             | URL                         | Time   | Info                                                                                        |
-|----------|------------------|-----------------------------|--------|---------------------------------------------------------------------------------------------|
-| 🅿️       | Capitoons        | https://capitoons.com       | 2.607s | Method: body                                                                                |
-| 🅿️       | Hizo Manga       | https://hizomanga.net       | 1.399s | Redirected: https://expireddomains.com/domain/hizomanga.com?utm_source=redi. Method: domain |
-| 🅿️       | ManhwaZone       | https://manhwazone.com      | 3.435s | Method: body                                                                                |
-| 🅿️       | MurimScan        | https://www.murimscans.site | 9.304s | Few nodes (3). Method: body                                                                 |
-| 🅿️       | Pink Sea Unicorn | https://psunicorn.com       | 7.536s | Few nodes (3). Method: body                                                                 |
-| 🅿️       | Shirai Scans     | https://shiraixis.space     | 3.317s | Method: body                                                                                |
+| Status   | Name             | URL                          | Time   | Info                                                                                        |
+|----------|------------------|------------------------------|--------|---------------------------------------------------------------------------------------------|
+| 🅿️       | Capitoons        | https://capitoons.com        | 2.871s | Method: body                                                                                |
+| 🅿️       | Hizo Manga       | https://hizomanga.net        | 0.955s | Redirected: https://expireddomains.com/domain/hizomanga.com?utm_source=redi. Method: domain |
+| 🅿️       | Inu Manga        | https://www.inu-manga.net    | 3.408s | Method: body                                                                                |
+| 🅿️       | ManhwaZone       | https://manhwazone.com       | 7.471s | Method: body                                                                                |
+| 🅿️       | MurimScan        | https://www.murimscans.site  | 1.825s | Few nodes (3). Method: body                                                                 |
+| 🅿️       | Pink Sea Unicorn | https://psunicorn.com        | 1.937s | Few nodes (3). Method: body                                                                 |
+| 🅿️       | Ranker-Manga     | https://www.ranker-manga.com | 2.957s | Method: body                                                                                |
+| 🅿️       | Shirai Scans     | https://shiraixis.space      | 2.020s | Method: body                                                                                |
+| 🅿️       | Tanuki-Manga     | https://www.tanuki-manga.net | 3.537s | Method: body                                                                                |
 
 ## Warnings
 
-Count: 140
+Count: 144
 
 | Status   | Name                      | URL                                               | Time   | Info                                                                                                           |
 |----------|---------------------------|---------------------------------------------------|--------|----------------------------------------------------------------------------------------------------------------|
-| ⚠️       | Akuma                     | https://akuma.moe                                 | 2.639s | Few nodes (18). HTTP 403: DDoS-Guard                                                                           |
-| ⚠️       | Alkhariqun                | https://skrolls.alkhariqun.com                    | 0.834s | HTTP 403: Forbidden                                                                                            |
-| ⚠️       | Alpha Manga               | https://www.alpha-manga.com                       | 2.662s | Few nodes (13). HTTP 202:                                                                                      |
-| ⚠️       | Alphapolis                | https://www.alphapolis.co.jp                      | 2.657s | Few nodes (13). HTTP 202:                                                                                      |
-| ⚠️       | Asacomi                   | https://asacomi.jp                                | 2.863s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Bakai                     | https://bakai.org                                 | 0.377s | Few nodes (8). HTTP 404:                                                                                       |
-| ⚠️       | Banchan Scan              | https://banchanscan.fr                            | 0.678s | Few nodes (2). HTTP 403:                                                                                       |
-| ⚠️       | Bibibi Comic              | https://bibibi-comic.com                          | 3.055s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Big Comics                | https://bigcomics.jp                              | 2.719s | Few nodes (12). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Booklista Studio          | https://studio.booklista.co.jp                    | 3.191s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | C'moA                     | https://www.cmoa.jp                               | 4.474s | Few nodes (19). HTTP 503:                                                                                      |
-| ⚠️       | Champion Cross            | https://championcross.jp                          | 8.054s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Com-X                     | https://com-x.life                                | 4.000s | Few nodes (15). HTTP 404:                                                                                      |
-| ⚠️       | Com-X                     | https://ru.com-x.life                             | 3.165s | Few nodes (15). HTTP 404:                                                                                      |
-| ⚠️       | Comic Grast               | https://novema.jp                                 | 4.241s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | Comic Growl               | https://comic-growl.com                           | 2.835s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Comic Pash                | https://comicpash.jp                              | 1.975s | HTTP 403: メンテナンス中です。 \| コミックPASH! neo                                                                          |
-| ⚠️       | Comic Ride                | https://comicride.jp                              | 2.115s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Comic Room Base           | https://comic-room-base.com                       | 3.164s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Comic Ryu                 | https://comic-ryu.jp                              | 2.860s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Comirela                  | https://comirela.com                              | 2.346s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Comivex                   | https://comivex.com                               | 19s    | HTTP 522: comivex.com \| 522: Connection timed out                                                             |
-| ⚠️       | CosmicScans               | https://04.cosmicscans.to                         | 1.029s | HTTP 403: Memeriksa browser                                                                                    |
-| ⚠️       | DAYS NEO                  | https://daysneo.com                               | 2.686s | Few nodes (6). HTTP 403: 403 Forbidden                                                                         |
-| ⚠️       | DeviantArt                | https://www.deviantart.com                        | 1.788s | Few nodes (13). HTTP 403: ERROR: The request could not be satisfied                                            |
-| ⚠️       | Docomo                    | https://dbook.docomo.ne.jp                        | 3.841s | Few nodes (6). HTTP 403: 403 Forbidden                                                                         |
-| ⚠️       | Doujin.io - J18           | https://doujin.io                                 | 6.569s | HTTP 403: Hold on...                                                                                           |
-| ⚠️       | DreComi+                  | https://drecomi-plus.jp                           | 2.270s | Few nodes (10). HTTP 403: Access Restricted                                                                    |
-| ⚠️       | EbookRenta                | https://www.ebookrenta.com                        | 3.390s | Few nodes (13). HTTP 202:                                                                                      |
-| ⚠️       | Eggporncomics             | https://eggporncomics.com                         | 0.761s | HTTP 502: eggporncomics.com \| 502: Bad gateway                                                                |
-| ⚠️       | FireCross                 | https://firecross.jp                              | 3.102s | Few nodes (13). HTTP 202:                                                                                      |
-| ⚠️       | FOD                       | https://manga.fod.fujitv.co.jp                    | 1.327s | Few nodes (6). HTTP 403: 403 Forbidden                                                                         |
-| ⚠️       | G-Comi                    | https://g-comi.jp                                 | 2.308s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Hana To Yume+             | https://hanayume.com                              | 2.949s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Hanami Heaven             | https://hanamiheaven.org                          | 0.356s | Few nodes (2). HTTP 403:                                                                                       |
-| ⚠️       | HangTruyenOnline          | https://hangtruyen.online                         | 1.989s | HTTP 500: Error                                                                                                |
-| ⚠️       | HAYA Comic                | https://hayacomic.jp                              | 3.344s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | HERO'S Web                | https://heros-web.com                             | 2.262s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | HOMOcdrs                  | https://hmcdrscan.site                            | 0.602s | HTTP 403: HMCDRS · Pase de Entrada                                                                             |
-| ⚠️       | Honto                     | https://honto.jp                                  | 3.514s | Few nodes (2). HTTP 403:                                                                                       |
-| ⚠️       | Học Viện 2Ten             | https://hv2tcomics.net                            | 0.360s | HTTP 530: Cloudflare Tunnel error \| hv2tcomics.net \| Cloudflare                                              |
-| ⚠️       | J-N Books                 | https://comic.j-nbooks.jp                         | 0.405s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Japscan                   | https://www.japscan.foo                           | 0.458s | HTTP 403: Access denied \| www.japscan.foo used Cloudflare to restrict access \| www.japscan.foo \| Cloudflare |
-| ⚠️       | KaliScan.org (unoriginal) | https://kaliscan.org                              | 3.082s | Few nodes (2). HTTP 503:                                                                                       |
-| ⚠️       | KimiComi                  | https://kimicomi.com                              | 2.163s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | KomikNesia                | https://v2.komiknesiaku.com                       | 0.990s | HTTP 525: komiknesiaku.com \| 525: SSL handshake failed                                                        |
-| ⚠️       | KoronaxScan               | https://project.koronaxscan.my.id                 | 1.035s | Few nodes (11). HTTP 403: KoronaxScan                                                                          |
-| ⚠️       | Kotokotek                 | https://kotokotek.wixsite.com                     | 2.203s | HTTP 404: 404 Error: Page Not Found \| Wix.com                                                                 |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/cs_cz/comic/ | 0.128s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/de_de/comic/ | 0.210s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/el_gr/comic/ | 3.427s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/en_us/comic/ | 1.920s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/es_es/comic/ | 0.130s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/es_mx/comic/ | 0.105s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/fr_fr/comic/ | 4.891s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/hu_hu/comic/ | 1.358s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/it_it/comic/ | 0.088s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/ja_jp/comic/ | 0.158s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/ko_kr/comic/ | 0.084s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/pl_pl/comic/ | 0.141s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/pt_br/comic/ | 0.100s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/ro_ro/comic/ | 0.212s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/ru_ru/comic/ | 0.173s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/tr_tr/comic/ | 0.110s | HTTP 404: Universe of League of Legends                                                                        |
-| ⚠️       | Leitor de Mangas          | https://leitordemangas.com                        | 0.889s | Few nodes (16). HTTP 403: Access restricted                                                                    |
-| ⚠️       | Lily Manga                | https://lilymanga.net                             | 3.090s | HTTP 523: lilymanga.net \| 523: Origin is unreachable                                                          |
-| ⚠️       | Line Manga                | https://manga.line.me                             | 4.502s | HTTP 412: LINE マンガは日本でのみご利用いただけます｜LINE マンガ                                                                     |
-| ⚠️       | Loco Rabia Zine           | https://locorabia.myportfolio.com                 | 2.079s | Few nodes (0). HTTP 403:                                                                                       |
-| ⚠️       | Lura Toon                 | https://luratoons.net                             | 0.556s | Few nodes (0). HTTP 403:                                                                                       |
-| ⚠️       | LuvEvaLand                | https://luvevalandn1.co                           | 1.045s | Few nodes (10). HTTP 403:                                                                                      |
-| ⚠️       | Lycan Toons               | https://lycantoons.com                            | 0.256s | Few nodes (4). HTTP 403:                                                                                       |
-| ⚠️       | Madokami                  | https://manga.madokami.al                         | 3.970s | Few nodes (7). HTTP 401: 401 Unauthorized                                                                      |
-| ⚠️       | MagKan                    | https://kansai.mag-garden.co.jp                   | 11s    | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Manga Multi               | https://www.mangamulti.com                        | 0.582s | Few nodes (17). HTTP 503: Access Denied                                                                        |
-| ⚠️       | Manga SPA                 | https://mangaspa.nikkan-spa.jp                    | 2.789s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Manga Tube                | https://manga-tube.me                             | 0.717s | Few nodes (19). HTTP 503: Verifying the connection. Please wait...                                             |
-| ⚠️       | Manga Zegra               | https://manga-zegra.com                           | 3.265s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Manga-TR                  | https://manga-tr.com                              | 3.162s | Few nodes (18). HTTP 403: DDoS-Guard                                                                           |
-| ⚠️       | Manga1000                 | https://hachiraw.win                              | 0.851s | HTTP 530: Cloudflare Tunnel error \| hachiraw.win \| Cloudflare                                                |
-| ⚠️       | MangaBang Comics          | https://comics.manga-bang.com                     | 2.518s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | MangaBu                   | https://mangabu.jp                                | 2.235s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | MangaBuff                 | https://mangabuff.ru                              | 2.228s | HTTP 403: DDoS-Guard                                                                                           |
-| ⚠️       | MangaLib                  | https://mangalib.me                               | 3.916s | HTTP 403: Код ошибки 1020 - MangaLIB                                                                           |
-| ⚠️       | MangaLionz                | https://manga-lionz.org                           | 1.013s | Few nodes (12). HTTP 404: 404 Not Found                                                                        |
-| ⚠️       | MangaLix                  | https://mangalix.com                              | 0.902s | HTTP 503: Site not available                                                                                   |
-| ⚠️       | Mangalt                   | https://mangalt.jp                                | 2.063s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | MangaMen                  | https://mangamen.com                              | 2.996s | Few nodes (8). HTTP 403: 403 Forbidden                                                                         |
-| ⚠️       | Manhwa Toon               | https://www.manhwatoon.com                        | 2m5s   | HTTP 524: manhwatoon.com \| 524: A timeout occurred                                                            |
-| ⚠️       | Manhwa68                  | https://manhwa68.com                              | 0.495s | Few nodes (8). HTTP 503: 503 Service Unavailable                                                               |
-| ⚠️       | Mediocre Toons            | https://laranjatoons.com                          | 19s    | HTTP 522: laranjatoons.com \| 522: Connection timed out                                                        |
-| ⚠️       | MyReadingManga            | https://myreadingmanga.info                       | 0.279s | HTTP 403: Verification Required                                                                                |
-| ⚠️       | NakedPics                 | https://hotnakedwomen.com                         | 3.569s | Few nodes (9). HTTP 403: 403 Forbidden                                                                         |
-| ⚠️       | Nami Comic                | https://namicomic.jp                              | 2.407s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Ninja Scan                | https://ninjacomics.xyz                           | 0.812s | Few nodes (11). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | Nirvana Manga             | https://nirvanamanga.com                          | 0.815s | HTTP 526: nirvanamanga.com \| 526: Invalid SSL certificate                                                     |
-| ⚠️       | NoyAcg                    | https://api.noy.asia                              | 2.715s | Few nodes (2). HTTP 404:                                                                                       |
-| ⚠️       | NoyAcg                    | https://api.noyteam.online                        | 0.619s | Few nodes (2). HTTP 404:                                                                                       |
-| ⚠️       | Omicaso                   | https://omicaso.org                               | 0.423s | HTTP 521: omicaso.org \| 521: Web server is down                                                               |
-| ⚠️       | Ono                       | https://www.ono.live                              | 0.656s | Few nodes (13). HTTP 403: ERROR: The request could not be satisfied                                            |
-| ⚠️       | Pati Manga                | https://www.patimanga.com                         | 1.154s | Few nodes (13). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | PiaComic                  | https://piacomic.jp                               | 4.741s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Piccoma                   | https://piccoma.com                               | 8.258s | Few nodes (8). HTTP 403: 403 Forbidden                                                                         |
-| ⚠️       | PornSticky                | https://pornsticky.com                            | 5.753s | Few nodes (9). HTTP 403: 403 Forbidden                                                                         |
-| ⚠️       | RimacomiPlus              | https://rimacomiplus.jp                           | 2.980s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Roxinha                   | https://roxinha.online                            | 0.425s | Few nodes (2). HTTP 403:                                                                                       |
-| ⚠️       | Rule34                    | https://rule34.xxx                                | 0.132s | HTTP 403: Rule34.xxx CAPTCHA                                                                                   |
-| ⚠️       | Senkognito                | https://senkuro.me                                | 1.882s | HTTP 403: DDoS-Guard                                                                                           |
-| ⚠️       | Senkuro                   | https://senkuro.me                                | 3.723s | HTTP 403: DDoS-Guard                                                                                           |
-| ⚠️       | SxyPix                    | https://www.sxypix.com                            | 0.722s | Few nodes (5). HTTP 403:                                                                                       |
-| ⚠️       | TakeComic                 | https://takecomic.jp                              | 3.150s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | The Far Side              | https://www.thefarside.com                        | 0.843s | HTTP 403: Establishing a secure connection ...                                                                 |
-| ⚠️       | ToonBr                    | https://beta.toonbr.com                           | 20s    | HTTP 522: toonbr.com \| 522: Connection timed out                                                              |
-| ⚠️       | Toonjai                   | https://toonjai.com                               | 0.620s | HTTP 403: Service unavailable                                                                                  |
-| ⚠️       | TopComicPorno.net         | https://topcomicporno.net                         | 0.597s | Few nodes (16). HTTP 403: Bot Verification                                                                     |
-| ⚠️       | TuLinhTruyen              | https://api.tulinh.workers.dev                    | 0.414s | Few nodes (8). HTTP 404: 404 Not Found                                                                         |
-| ⚠️       | Walpurgi Scan             | https://www.walpurgiscan.it                       | 6.925s | HTTP 403: Non disponibile nel tuo paese — Walpurgis Scan                                                       |
-| ⚠️       | WebOfComics               | https://webofcomics.top                           | 12s    | Few nodes (18). HTTP 404:                                                                                      |
-| ⚠️       | XXX Yaoi                  | https://3xyaoi.com                                | 0.262s | HTTP 403: 3X Yaoi                                                                                              |
-| ⚠️       | Yabai                     | https://yabai.si                                  | 2.678s | Few nodes (18). HTTP 403: DDoS-Guard                                                                           |
-| ⚠️       | YesPornPics               | https://yespornpics.com                           | 0.427s | HTTP 523: yespornpics.com \| 523: Origin is unreachable                                                        |
-| ⚠️       | Young Animal              | https://younganimal.com                           | 3.001s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Young Champion            | https://youngchampion.jp                          | 2.747s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
-| ⚠️       | Zenith Scans              | https://zenithscans.com                           | 0.668s | Few nodes (7). HTTP 503: 503 Service Unavailable                                                               |
-| ⚠️       | 包子漫画                      | https://cn.baozimh.com                            | 3.685s | HTTP 403: 正在验证浏览器                                                                                              |
-| ⚠️       | 包子漫画                      | https://tw.baozimh.com                            | 2.885s | HTTP 403: 正在验证浏览器                                                                                              |
-| ⚠️       | 包子漫画                      | https://www.baozimh.com                           | 4.091s | HTTP 403: 正在验证浏览器                                                                                              |
-| ⚠️       | 巴卡漫画                      | https://miwumh.com                                | 0.401s | HTTP 403: 请完成验证 - MIWU迷雾漫画                                                                                     |
-| ⚠️       | 漫画柜                       | https://www.mhgui.com                             | 2.133s | Few nodes (8). HTTP 403: 403 Forbidden                                                                         |
-| ⚠️       | 漫神                        | https://2cycomic.com                              | 6.602s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | 漫神                        | https://m.mhkami.com                              | 6.019s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | 漫神                        | https://manshen.kakeno.xyz                        | 4.667s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | 漫神                        | https://manshen.mikeno.xyz                        | 6.400s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | 漫神                        | https://manshen.rasoya.xyz                        | 4.278s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | 漫神                        | https://manshen.ratuno.xyz                        | 4.595s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | 漫神                        | https://manshen.tomoya.xyz                        | 4.828s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | 熱辣漫畫                      | https://m.2024manga.com                           | 3.095s | Few nodes (14). HTTP 404: 服務器升級中                                                                               |
-| ⚠️       | 爱看漫                       | https://ymcdnyfqdapp.ikmmh.com                    | 6.050s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
-| ⚠️       | 看漫画                       | https://www.kanman.com                            | 14s    | Few nodes (8). HTTP 502: 502 Bad Gateway                                                                       |
-| ⚠️       | 花火漫画                      | https://uhkvqrxmcapgtpspglrp.moedot.net           | 4.544s | Few nodes (2). HTTP 404:                                                                                       |
-| ⚠️       | 野蛮漫画                      | https://yemancomic.com                            | 3.351s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 90漫画网                     | https://www.90mh.cc                               | 0.274s | HTTP 520: 90mh.cc \| 520: Web server is returning an unknown error                                             |
+| ⚠️       | Alkhariqun                | https://skrolls.alkhariqun.com                    | 1.920s | HTTP 403: Vérification en cours                                                                                |
+| ⚠️       | Alpha Manga               | https://www.alpha-manga.com                       | 3.045s | Few nodes (13). HTTP 202:                                                                                      |
+| ⚠️       | Alphapolis                | https://www.alphapolis.co.jp                      | 3.190s | Few nodes (13). HTTP 202:                                                                                      |
+| ⚠️       | Asacomi                   | https://asacomi.jp                                | 2.116s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Bakai                     | https://bakai.org                                 | 0.247s | Few nodes (8). HTTP 404:                                                                                       |
+| ⚠️       | Banchan Scan              | https://banchanscan.fr                            | 0.429s | Few nodes (2). HTTP 403:                                                                                       |
+| ⚠️       | Bibibi Comic              | https://bibibi-comic.com                          | 2.178s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Big Comics                | https://bigcomics.jp                              | 2.451s | Few nodes (12). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Booklista Studio          | https://studio.booklista.co.jp                    | 7.699s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | C'moA                     | https://www.cmoa.jp                               | 2.980s | Few nodes (19). HTTP 503:                                                                                      |
+| ⚠️       | Champion Cross            | https://championcross.jp                          | 4.463s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Colorcito Scan            | https://coloresito.site                           | 19s    | HTTP 522: coloresito.site \| 522: Connection timed out                                                         |
+| ⚠️       | Colorcito Toons           | https://colorcitotoons.site                       | 19s    | HTTP 522: colorcitotoons.site \| 522: Connection timed out                                                     |
+| ⚠️       | Com-X                     | https://com-x.life                                | 2.571s | Few nodes (15). HTTP 404:                                                                                      |
+| ⚠️       | Com-X                     | https://ru.com-x.life                             | 2.768s | Few nodes (15). HTTP 404:                                                                                      |
+| ⚠️       | Comic Grast               | https://novema.jp                                 | 3.782s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | Comic Growl               | https://comic-growl.com                           | 1.678s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Comic Pash                | https://comicpash.jp                              | 4.102s | HTTP 403: メンテナンス中です。 \| コミックPASH! neo                                                                          |
+| ⚠️       | Comic Ride                | https://comicride.jp                              | 1.414s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Comic Room Base           | https://comic-room-base.com                       | 2.497s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Comic Ryu                 | https://comic-ryu.jp                              | 2.431s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | ComicsGate                | https://www.comicsgate.net                        | 10s    | Few nodes (6). HTTP 429: 429 Too Many Requests                                                                 |
+| ⚠️       | Comirela                  | https://comirela.com                              | 2.136s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Comivex                   | https://comivex.com                               | 20s    | HTTP 522: comivex.com \| 522: Connection timed out                                                             |
+| ⚠️       | CosmicScans               | https://04.cosmicscans.to                         | 0.938s | HTTP 403: Memeriksa browser                                                                                    |
+| ⚠️       | DAYS NEO                  | https://daysneo.com                               | 3.138s | Few nodes (6). HTTP 403: 403 Forbidden                                                                         |
+| ⚠️       | DeviantArt                | https://www.deviantart.com                        | 1.006s | Few nodes (13). HTTP 403: ERROR: The request could not be satisfied                                            |
+| ⚠️       | Docomo                    | https://dbook.docomo.ne.jp                        | 3.432s | Few nodes (6). HTTP 403: 403 Forbidden                                                                         |
+| ⚠️       | Doujin.io - J18           | https://doujin.io                                 | 9.129s | HTTP 403: Hold on...                                                                                           |
+| ⚠️       | DreComi+                  | https://drecomi-plus.jp                           | 2.828s | Few nodes (10). HTTP 403: Access Restricted                                                                    |
+| ⚠️       | EbookRenta                | https://www.ebookrenta.com                        | 7.173s | Few nodes (13). HTTP 202:                                                                                      |
+| ⚠️       | Eggporncomics             | https://eggporncomics.com                         | 0.620s | HTTP 502: eggporncomics.com \| 502: Bad gateway                                                                |
+| ⚠️       | FireCross                 | https://firecross.jp                              | 2.434s | Few nodes (13). HTTP 202:                                                                                      |
+| ⚠️       | FOD                       | https://manga.fod.fujitv.co.jp                    | 1.196s | Few nodes (6). HTTP 403: 403 Forbidden                                                                         |
+| ⚠️       | G-Comi                    | https://g-comi.jp                                 | 2.005s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Hana To Yume+             | https://hanayume.com                              | 1.905s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Hanami Heaven             | https://hanamiheaven.org                          | 0.917s | Few nodes (2). HTTP 403:                                                                                       |
+| ⚠️       | HAYA Comic                | https://hayacomic.jp                              | 2.107s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | HERO'S Web                | https://heros-web.com                             | 3.234s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | HOMOcdrs                  | https://hmcdrscan.site                            | 0.608s | HTTP 403: HMCDRS · Pase de Entrada                                                                             |
+| ⚠️       | Honto                     | https://honto.jp                                  | 5.217s | Few nodes (2). HTTP 403:                                                                                       |
+| ⚠️       | J-N Books                 | https://comic.j-nbooks.jp                         | 0.545s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Japscan                   | https://www.japscan.foo                           | 0.618s | HTTP 403: Access denied \| www.japscan.foo used Cloudflare to restrict access \| www.japscan.foo \| Cloudflare |
+| ⚠️       | KaliScan.org (unoriginal) | https://kaliscan.org                              | 3.193s | Few nodes (2). HTTP 503:                                                                                       |
+| ⚠️       | KimiComi                  | https://kimicomi.com                              | 2.611s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | KomikNesia                | https://v2.komiknesiaku.com                       | 1.005s | HTTP 525: komiknesiaku.com \| 525: SSL handshake failed                                                        |
+| ⚠️       | KoronaxScan               | https://project.koronaxscan.my.id                 | 0.766s | Few nodes (11). HTTP 403: KoronaxScan                                                                          |
+| ⚠️       | Kotokotek                 | https://kotokotek.wixsite.com                     | 2.122s | HTTP 404: 404 Error: Page Not Found \| Wix.com                                                                 |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/cs_cz/comic/ | 0.111s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/de_de/comic/ | 0.122s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/el_gr/comic/ | 0.100s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/en_us/comic/ | 0.107s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/es_es/comic/ | 0.183s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/es_mx/comic/ | 2.632s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/fr_fr/comic/ | 0.109s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/hu_hu/comic/ | 0.254s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/it_it/comic/ | 0.120s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/ja_jp/comic/ | 1.901s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/ko_kr/comic/ | 0.133s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/pl_pl/comic/ | 0.110s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/pt_br/comic/ | 0.245s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/ro_ro/comic/ | 0.179s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/ru_ru/comic/ | 0.113s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | League of Legends         | https://universe.leagueoflegends.com/tr_tr/comic/ | 0.158s | HTTP 404: Universe of League of Legends                                                                        |
+| ⚠️       | LectorTMO (unoriginal)    | https://lectortmo.vip                             | 19s    | HTTP 522: lectortmo.vip \| 522: Connection timed out                                                           |
+| ⚠️       | Leitor de Mangas          | https://leitordemangas.com                        | 20s    | HTTP 522: leitordemangas.com \| 522: Connection timed out                                                      |
+| ⚠️       | Line Manga                | https://manga.line.me                             | 3.228s | HTTP 412: LINE マンガは日本でのみご利用いただけます｜LINE マンガ                                                                     |
+| ⚠️       | Loco Rabia Zine           | https://locorabia.myportfolio.com                 | 2.258s | Few nodes (0). HTTP 403:                                                                                       |
+| ⚠️       | Lura Toon                 | https://luratoons.net                             | 0.480s | Few nodes (0). HTTP 403:                                                                                       |
+| ⚠️       | LuvEvaLand                | https://luvevalandn1.co                           | 6.495s | Few nodes (10). HTTP 403:                                                                                      |
+| ⚠️       | LuxManga                  | https://luxmanhwa.com                             | 1.324s | HTTP 502: luxmanhwa.com \| 502: Bad gateway                                                                    |
+| ⚠️       | Lycan Toons               | https://lycantoons.com                            | 6.001s | Few nodes (4). HTTP 403:                                                                                       |
+| ⚠️       | Madokami                  | https://manga.madokami.al                         | 3.483s | Few nodes (7). HTTP 401: 401 Unauthorized                                                                      |
+| ⚠️       | MagKan                    | https://kansai.mag-garden.co.jp                   | 6.579s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Manga Multi               | https://www.mangamulti.com                        | 0.710s | Few nodes (17). HTTP 503: Access Denied                                                                        |
+| ⚠️       | Manga SPA                 | https://mangaspa.nikkan-spa.jp                    | 2.447s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Manga Tube                | https://manga-tube.me                             | 0.603s | Few nodes (19). HTTP 503: Verifying the connection. Please wait...                                             |
+| ⚠️       | Manga Zegra               | https://manga-zegra.com                           | 1.747s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Manga-TR                  | https://manga-tr.com                              | 3.059s | Few nodes (18). HTTP 403: DDoS-Guard                                                                           |
+| ⚠️       | Manga1000                 | https://hachiraw.win                              | 0.295s | HTTP 530: Cloudflare Tunnel error \| hachiraw.win \| Cloudflare                                                |
+| ⚠️       | MangaBang Comics          | https://comics.manga-bang.com                     | 2.649s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | MangaBu                   | https://mangabu.jp                                | 2.554s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | MangaBuff                 | https://mangabuff.ru                              | 2.790s | HTTP 403: DDoS-Guard                                                                                           |
+| ⚠️       | MangaLib                  | https://mangalib.me                               | 2.716s | HTTP 403: Код ошибки 1020 - MangaLIB                                                                           |
+| ⚠️       | MangaLionz                | https://manga-lionz.org                           | 0.992s | Few nodes (12). HTTP 404: 404 Not Found                                                                        |
+| ⚠️       | MangaLix                  | https://mangalix.com                              | 1.245s | HTTP 503: Site not available                                                                                   |
+| ⚠️       | Mangalt                   | https://mangalt.jp                                | 2.241s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | MangaMen                  | https://mangamen.com                              | 2.533s | Few nodes (8). HTTP 403: 403 Forbidden                                                                         |
+| ⚠️       | Mangas Brasuka            | https://mangasbrasuka.org                         | 20s    | HTTP 522: mangasbrasuka.org \| 522: Connection timed out                                                       |
+| ⚠️       | MangaWOW                  | https://mangawow.org                              | 0.773s | Few nodes (13). HTTP 500: WordPress › Hata                                                                     |
+| ⚠️       | Manhwa68                  | https://manhwa68.com                              | 1.347s | Few nodes (8). HTTP 503: 503 Service Unavailable                                                               |
+| ⚠️       | Mediocre Toons            | https://laranjatoons.com                          | 20s    | HTTP 522: laranjatoons.com \| 522: Connection timed out                                                        |
+| ⚠️       | Mugiwaras Oficial         | https://mugiwarasoficial.org                      | 20s    | HTTP 522: mugiwarasoficial.org \| 522: Connection timed out                                                    |
+| ⚠️       | MyReadingManga            | https://myreadingmanga.info                       | 0.474s | HTTP 403: Verification Required                                                                                |
+| ⚠️       | NakedPics                 | https://hotnakedwomen.com                         | 3.056s | Few nodes (9). HTTP 403: 403 Forbidden                                                                         |
+| ⚠️       | Nami Comic                | https://namicomic.jp                              | 2.967s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Ninja Scan                | https://ninjacomics.xyz                           | 0.869s | Few nodes (11). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | Nirvana Manga             | https://nirvanamanga.com                          | 1.666s | HTTP 526: nirvanamanga.com \| 526: Invalid SSL certificate                                                     |
+| ⚠️       | NoyAcg                    | https://api.noy.asia                              | 2.841s | Few nodes (2). HTTP 404:                                                                                       |
+| ⚠️       | NoyAcg                    | https://api.noyteam.online                        | 0.983s | Few nodes (2). HTTP 404:                                                                                       |
+| ⚠️       | Omicaso                   | https://omicaso.org                               | 0.418s | HTTP 521: omicaso.org \| 521: Web server is down                                                               |
+| ⚠️       | Ono                       | https://www.ono.live                              | 0.711s | Few nodes (13). HTTP 403: ERROR: The request could not be satisfied                                            |
+| ⚠️       | Pati Manga                | https://www.patimanga.com                         | 0.963s | Few nodes (13). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | PiaComic                  | https://piacomic.jp                               | 2.546s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Piccoma                   | https://piccoma.com                               | 3.089s | Few nodes (8). HTTP 403: 403 Forbidden                                                                         |
+| ⚠️       | PornSticky                | https://pornsticky.com                            | 3.729s | Few nodes (9). HTTP 403: 403 Forbidden                                                                         |
+| ⚠️       | RimacomiPlus              | https://rimacomiplus.jp                           | 2.067s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Roxinha                   | https://roxinha.online                            | 0.511s | Few nodes (2). HTTP 403:                                                                                       |
+| ⚠️       | Rule34                    | https://rule34.xxx                                | 0.435s | HTTP 403: Rule34.xxx CAPTCHA                                                                                   |
+| ⚠️       | Senkognito                | https://senkuro.me                                | 3.402s | HTTP 403: DDoS-Guard                                                                                           |
+| ⚠️       | Senkuro                   | https://senkuro.me                                | 2.517s | HTTP 403: DDoS-Guard                                                                                           |
+| ⚠️       | SxyPix                    | https://www.sxypix.com                            | 0.856s | Few nodes (5). HTTP 403:                                                                                       |
+| ⚠️       | TakeComic                 | https://takecomic.jp                              | 3.138s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | ToonBr                    | https://beta.toonbr.com                           | 19s    | HTTP 522: toonbr.com \| 522: Connection timed out                                                              |
+| ⚠️       | Toonjai                   | https://toonjai.com                               | 1.123s | HTTP 403: Service unavailable                                                                                  |
+| ⚠️       | TopComicPorno.net         | https://topcomicporno.net                         | 0.795s | Few nodes (16). HTTP 403: Bot Verification                                                                     |
+| ⚠️       | TuLinhTruyen              | https://api.tulinh.workers.dev                    | 0.504s | Few nodes (8). HTTP 404: 404 Not Found                                                                         |
+| ⚠️       | Walpurgi Scan             | https://www.walpurgiscan.it                       | 1.297s | HTTP 403: Non disponibile nel tuo paese — Walpurgis Scan                                                       |
+| ⚠️       | WebOfComics               | https://webofcomics.top                           | 8.555s | Few nodes (18). HTTP 404:                                                                                      |
+| ⚠️       | XXX Yaoi                  | https://3xyaoi.com                                | 0.171s | HTTP 403: 3X Yaoi                                                                                              |
+| ⚠️       | Yabai                     | https://yabai.si                                  | 3.096s | Few nodes (18). HTTP 403: DDoS-Guard                                                                           |
+| ⚠️       | YesPornPics               | https://yespornpics.com                           | 0.396s | HTTP 523: yespornpics.com \| 523: Origin is unreachable                                                        |
+| ⚠️       | Young Animal              | https://younganimal.com                           | 1.843s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Young Champion            | https://youngchampion.jp                          | 2.061s | Few nodes (11). HTTP 403: アクセスを制限しております                                                                        |
+| ⚠️       | Zenith Scans              | https://zenithscans.com                           | 11s    | Few nodes (7). HTTP 503: 503 Service Unavailable                                                               |
+| ⚠️       | 优酷漫画                      | https://www.ykmh.net                              | 0.549s | HTTP 520: ykmh.net \| 520: Web server is returning an unknown error                                            |
+| ⚠️       | 包子漫画                      | https://cn.baozimh.com                            | 2.720s | HTTP 403: 正在验证浏览器                                                                                              |
+| ⚠️       | 包子漫画                      | https://tw.baozimh.com                            | 2.339s | HTTP 403: 正在验证浏览器                                                                                              |
+| ⚠️       | 包子漫画                      | https://www.baozimh.com                           | 2.603s | HTTP 403: 正在验证浏览器                                                                                              |
+| ⚠️       | 巴卡漫画                      | https://miwumh.com                                | 0.479s | HTTP 403: 请完成验证 - MIWU迷雾漫画                                                                                     |
+| ⚠️       | 漫画柜                       | https://www.mhgui.com                             | 1.920s | Few nodes (8). HTTP 403: 403 Forbidden                                                                         |
+| ⚠️       | 漫神                        | https://2cycomic.com                              | 5.566s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 漫神                        | https://m.mhkami.com                              | 4.677s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 漫神                        | https://manshen.kakeno.xyz                        | 6.016s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 漫神                        | https://manshen.mikeno.xyz                        | 4.295s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 漫神                        | https://manshen.rasoya.xyz                        | 8.245s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 漫神                        | https://manshen.ratuno.xyz                        | 4.114s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 漫神                        | https://manshen.tomoya.xyz                        | 4.019s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 熱辣漫畫                      | https://m.2024manga.com                           | 2.515s | Few nodes (14). HTTP 404: 服務器升級中                                                                               |
+| ⚠️       | 爱看漫                       | https://ymcdnyfqdapp.ikmmh.com                    | 4.507s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
+| ⚠️       | 看漫画                       | https://www.kanman.com                            | 7.986s | Few nodes (8). HTTP 502: 502 Bad Gateway                                                                       |
+| ⚠️       | 花火漫画                      | https://uhkvqrxmcapgtpspglrp.moedot.net           | 3.987s | Few nodes (2). HTTP 404:                                                                                       |
+| ⚠️       | 野蛮漫画                      | https://yemancomic.com                            | 2.695s | Few nodes (10). HTTP 403: 403 Forbidden                                                                        |
 
 ## Errors
 
-Count: 65
+Count: 66
 
 ### ClientConnectorCertificateError
 
@@ -1986,61 +2023,62 @@ Count: 3
 
 | Status   | Name           | URL                     | Time   | Info                                                                                                                                                                                                                                |
 |----------|----------------|-------------------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ❌        | Newtoki (SBXH) | https://sbxh9.com       | 1.110s | Cannot connect to host sbxh9.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sbxh9.com'. (_ssl.c:1081)")]             |
-| ❌        | 如漫画            | https://m.rumanhua2.com | 3.889s | Cannot connect to host m.rumanhua2.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'm.rumanhua2.com'. (_ssl.c:1081)")] |
-| ❌        | 读漫屋            | https://m.dumanwu1.com  | 6.161s | Cannot connect to host m.dumanwu1.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'm.dumanwu1.com'. (_ssl.c:1081)")]   |
+| ❌        | Newtoki (SBXH) | https://sbxh9.com       | 1.043s | Cannot connect to host sbxh9.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sbxh9.com'. (_ssl.c:1081)")]             |
+| ❌        | 如漫画            | https://m.rumanhua2.com | 3.596s | Cannot connect to host m.rumanhua2.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'm.rumanhua2.com'. (_ssl.c:1081)")] |
+| ❌        | 读漫屋            | https://m.dumanwu1.com  | 2.917s | Cannot connect to host m.dumanwu1.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'm.dumanwu1.com'. (_ssl.c:1081)")]   |
 
 ### ClientConnectorDNSError
 
-Count: 17
+Count: 16
 
 | Status   | Name                                          | URL                                          | Time   | Info                                                                                                                                     |
 |----------|-----------------------------------------------|----------------------------------------------|--------|------------------------------------------------------------------------------------------------------------------------------------------|
-| ❌        | Gone with the Blastwave                       | https://www.blastwave-comic.com              | 5.712s | Cannot connect to host www.blastwave-comic.com:443 ssl:default [DNS lookup failed for www.blastwave-comic.com]                           |
-| ❌        | HentaiKisu                                    | https://hentaikisu.com                       | 4.580s | Cannot connect to host hentaikisu.com:443 ssl:default [DNS lookup failed for hentaikisu.com]                                             |
-| ❌        | MangaCloud                                    | https://mangacloud.online                    | 4.205s | Cannot connect to host mangacloud.online:443 ssl:default [DNS lookup failed for mangacloud.online]                                       |
-| ❌        | ManhuaThai                                    | https://www.manhuathai.com                   | 15s    | Cannot connect to host www.manhuathai.com:443 ssl:default [DNS lookup failed for www.manhuathai.com]                                     |
-| ❌        | Pramramadhan                                  | https://01.pramramadhan.my.id                | 5.321s | Cannot connect to host 01.pramramadhan.my.id:443 ssl:default [DNS lookup failed for 01.pramramadhan.my.id]                               |
-| ❌        | Read The Beginning After The End Manga Online | https://w22.thebeginningaftertheendmanga.com | 4.549s | Cannot connect to host w22.thebeginningaftertheendmanga.com:443 ssl:default [DNS lookup failed for w22.thebeginningaftertheendmanga.com] |
-| ❌        | S2Manga                                       | https://s2read.com                           | 3.740s | Cannot connect to host s2read.com:443 ssl:default [DNS lookup failed for s2read.com]                                                     |
-| ❌        | ThaiManga                                     | https://www.thaimanga.net                    | 22s    | Cannot connect to host www.thaimanga.net:443 ssl:default [DNS lookup failed for www.thaimanga.net]                                       |
-| ❌        | Tidal Scans                                   | https://tidalscans.com                       | 3.973s | Cannot connect to host tidalscans.com:443 ssl:default [DNS lookup failed for tidalscans.com]                                             |
-| ❌        | 六漫画                                           | https://www.liumanhua.com                    | 3.597s | Cannot connect to host www.liumanhua.com:443 ssl:default [DNS lookup failed for www.liumanhua.com]                                       |
-| ❌        | 哔咔漫画 (unoriginal)                             | https://m.bikamanhua.com                     | 4.002s | Cannot connect to host m.bikamanhua.com:443 ssl:default [DNS lookup failed for m.bikamanhua.com]                                         |
-| ❌        | 喵趣漫画                                          | https://www.miaoqumh.org                     | 5.690s | Cannot connect to host www.miaoqumh.org:443 ssl:default [DNS lookup failed for www.miaoqumh.org]                                         |
-| ❌        | 奇漫屋                                           | https://www.qimanwu.app                      | 4.019s | Cannot connect to host www.qimanwu.app:443 ssl:default [DNS lookup failed for www.qimanwu.app]                                           |
-| ❌        | 如漫画 (unoriginal)                              | https://m.rumanhua.org                       | 3.778s | Cannot connect to host m.rumanhua.org:443 ssl:default [DNS lookup failed for m.rumanhua.org]                                             |
-| ❌        | 漫小肆韓漫                                         | https://www.jjmhw12.top                      | 7.725s | Cannot connect to host www.jjmhw12.top:443 ssl:default [DNS lookup failed for www.jjmhw12.top]                                           |
-| ❌        | 漫画柜                                           | https://tw.mhgui.com                         | 3.811s | Cannot connect to host tw.mhgui.com:443 ssl:default [DNS lookup failed for tw.mhgui.com]                                                 |
-| ❌        | 블랙툰                                           | https://blacktoon426.com                     | 5.688s | Cannot connect to host blacktoon426.com:443 ssl:default [DNS lookup failed for blacktoon426.com]                                         |
+| ❌        | Gone with the Blastwave                       | https://www.blastwave-comic.com              | 3.773s | Cannot connect to host www.blastwave-comic.com:443 ssl:default [DNS lookup failed for www.blastwave-comic.com]                           |
+| ❌        | HentaiKisu                                    | https://hentaikisu.com                       | 2.519s | Cannot connect to host hentaikisu.com:443 ssl:default [DNS lookup failed for hentaikisu.com]                                             |
+| ❌        | MangaCloud                                    | https://mangacloud.online                    | 3.285s | Cannot connect to host mangacloud.online:443 ssl:default [DNS lookup failed for mangacloud.online]                                       |
+| ❌        | ManhuaThai                                    | https://www.manhuathai.com                   | 17s    | Cannot connect to host www.manhuathai.com:443 ssl:default [DNS lookup failed for www.manhuathai.com]                                     |
+| ❌        | Pramramadhan                                  | https://01.pramramadhan.my.id                | 2.932s | Cannot connect to host 01.pramramadhan.my.id:443 ssl:default [DNS lookup failed for 01.pramramadhan.my.id]                               |
+| ❌        | Read The Beginning After The End Manga Online | https://w22.thebeginningaftertheendmanga.com | 4.273s | Cannot connect to host w22.thebeginningaftertheendmanga.com:443 ssl:default [DNS lookup failed for w22.thebeginningaftertheendmanga.com] |
+| ❌        | S2Manga                                       | https://s2read.com                           | 2.843s | Cannot connect to host s2read.com:443 ssl:default [DNS lookup failed for s2read.com]                                                     |
+| ❌        | ThaiManga                                     | https://www.thaimanga.net                    | 13s    | Cannot connect to host www.thaimanga.net:443 ssl:default [DNS lookup failed for www.thaimanga.net]                                       |
+| ❌        | Tidal Scans                                   | https://tidalscans.com                       | 4.054s | Cannot connect to host tidalscans.com:443 ssl:default [DNS lookup failed for tidalscans.com]                                             |
+| ❌        | 六漫画                                           | https://www.liumanhua.com                    | 9.090s | Cannot connect to host www.liumanhua.com:443 ssl:default [DNS lookup failed for www.liumanhua.com]                                       |
+| ❌        | 哔咔漫画 (unoriginal)                             | https://m.bikamanhua.com                     | 2.940s | Cannot connect to host m.bikamanhua.com:443 ssl:default [DNS lookup failed for m.bikamanhua.com]                                         |
+| ❌        | 喵趣漫画                                          | https://www.miaoqumh.org                     | 2.550s | Cannot connect to host www.miaoqumh.org:443 ssl:default [DNS lookup failed for www.miaoqumh.org]                                         |
+| ❌        | 奇漫屋                                           | https://www.qimanwu.app                      | 8.309s | Cannot connect to host www.qimanwu.app:443 ssl:default [DNS lookup failed for www.qimanwu.app]                                           |
+| ❌        | 如漫画 (unoriginal)                              | https://m.rumanhua.org                       | 3.758s | Cannot connect to host m.rumanhua.org:443 ssl:default [DNS lookup failed for m.rumanhua.org]                                             |
+| ❌        | 漫小肆韓漫                                         | https://www.jjmhw12.top                      | 2.895s | Cannot connect to host www.jjmhw12.top:443 ssl:default [DNS lookup failed for www.jjmhw12.top]                                           |
+| ❌        | 漫画柜                                           | https://tw.mhgui.com                         | 3.777s | Cannot connect to host tw.mhgui.com:443 ssl:default [DNS lookup failed for tw.mhgui.com]                                                 |
 
 ### ClientConnectorError
 
-Count: 21
+Count: 23
 
-| Status   | Name                   | URL                          | Time   | Info                                                                                                                                                                              |
-|----------|------------------------|------------------------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ❌        | Bakkin Self-hosted     | http://127.0.0.1/            | 0.000s | Cannot connect to host 127.0.0.1:80 ssl:default [Connect call failed ('127.0.0.1', 80)]                                                                                           |
-| ❌        | BookOrbit              | http://127.0.0.1:3000        | 0.137s | Cannot connect to host 127.0.0.1:3000 ssl:default [Connect call failed ('127.0.0.1', 3000)]                                                                                       |
-| ❌        | FoolSlide Customizable | https://127.0.0.1            | 0.071s | Cannot connect to host 127.0.0.1:443 ssl:default [Connect call failed ('127.0.0.1', 443)]                                                                                         |
-| ❌        | HariManga.us.com       | https://www.harimanga.us.com | 3.487s | Cannot connect to host www.harimanga.us.com:443 ssl:default [None]                                                                                                                |
-| ❌        | HentaiForce            | https://hentaiforce.net      | 2.282s | Cannot connect to host hentaiforce.net:443 ssl:default [Connect call failed ('127.124.252.251', 443)]                                                                             |
-| ❌        | HentaiPill             | https://hentaipill.com       | 3.842s | Cannot connect to host hentaipill.com:443 ssl:default [Connect call failed ('127.121.252.251', 443)]                                                                              |
-| ❌        | Jellyfin               | http://127.0.0.1:8096        | 0.006s | Cannot connect to host 127.0.0.1:8096 ssl:default [Connect call failed ('127.0.0.1', 8096)]                                                                                       |
-| ❌        | Komga                  | https://127.0.0.1:25600      | 0.006s | Cannot connect to host 127.0.0.1:25600 ssl:default [Connect call failed ('127.0.0.1', 25600)]                                                                                     |
-| ❌        | Komga (2)              | https://127.0.0.1:25600      | 0.004s | Cannot connect to host 127.0.0.1:25600 ssl:default [Connect call failed ('127.0.0.1', 25600)]                                                                                     |
-| ❌        | Komga (3)              | https://127.0.0.1:25600      | 0.002s | Cannot connect to host 127.0.0.1:25600 ssl:default [Connect call failed ('127.0.0.1', 25600)]                                                                                     |
-| ❌        | LANraragi (1)          | http://127.0.0.1:3000        | 0.000s | Cannot connect to host 127.0.0.1:3000 ssl:default [Connect call failed ('127.0.0.1', 3000)]                                                                                       |
-| ❌        | LANraragi (2)          | http://127.0.0.1:3000        | 0.018s | Cannot connect to host 127.0.0.1:3000 ssl:default [Connect call failed ('127.0.0.1', 3000)]                                                                                       |
-| ❌        | Manga18Free            | https://manga18free.com      | 2m19s  | Cannot connect to host manga18free.com:443 ssl:default [Connect call failed ('103.229.81.204', 443)]                                                                              |
-| ❌        | Mango                  | http://127.0.0.1:9000        | 0.001s | Cannot connect to host 127.0.0.1:9000 ssl:default [Connect call failed ('127.0.0.1', 9000)]                                                                                       |
-| ❌        | Mantraz Scan           | https://mantrazscanss.lat    | 2m17s  | Cannot connect to host mantrazscanss.lat:443 ssl:default [Connect call failed ('106.131.159.146', 443)]                                                                           |
-| ❌        | ReaperTrans            | https://reapertrans.com      | 2m23s  | Cannot connect to host reapertrans.com:443 ssl:default [Connect call failed ('192.64.119.175', 443)]                                                                              |
-| ❌        | Say Comics             | https://saycomic.com         | 0.926s | Cannot connect to host adsgateway.net:443 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('0.0.0.0', 443), [Errno 111] Connect call failed ('::', 443, 0, 0)]  |
-| ❌        | Seanime                | http://127.0.0.1:43211       | 0.003s | Cannot connect to host 127.0.0.1:43211 ssl:default [Connect call failed ('127.0.0.1', 43211)]                                                                                     |
-| ❌        | SpyFakku               | https://fakku.cc             | 2m18s  | Cannot connect to host fakku.cc:443 ssl:default [Connect call failed ('162.255.119.128', 443)]                                                                                    |
-| ❌        | StashApp               | http://localhost:9999        | 0.279s | Cannot connect to host localhost:9999 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('127.0.0.1', 9999), [Errno 111] Connect call failed ('::1', 9999, 0, 0)] |
-| ❌        | عرب تونز               | https://arabtoons.net        | 0.230s | Cannot connect to host arabtoons.net:443 ssl:default [Network is unreachable]                                                                                                     |
+| Status   | Name                   | URL                           | Time   | Info                                                                                                                                                                              |
+|----------|------------------------|-------------------------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ❌        | Bakkin Self-hosted     | http://127.0.0.1/             | 0.004s | Cannot connect to host 127.0.0.1:80 ssl:default [Connect call failed ('127.0.0.1', 80)]                                                                                           |
+| ❌        | BookOrbit              | http://127.0.0.1:3000         | 0.033s | Cannot connect to host 127.0.0.1:3000 ssl:default [Connect call failed ('127.0.0.1', 3000)]                                                                                       |
+| ❌        | FoolSlide Customizable | https://127.0.0.1             | 0.003s | Cannot connect to host 127.0.0.1:443 ssl:default [Connect call failed ('127.0.0.1', 443)]                                                                                         |
+| ❌        | GalaxyDegenScans       | https://gdscans.com           | 3.575s | Cannot connect to host gdscans.com:443 ssl:default [Connect call failed ('198.54.117.242', 443)]                                                                                  |
+| ❌        | HariManga.us.com       | https://www.harimanga.us.com  | 9.394s | Cannot connect to host www.harimanga.us.com:443 ssl:default [None]                                                                                                                |
+| ❌        | Jellyfin               | http://127.0.0.1:8096         | 0.039s | Cannot connect to host 127.0.0.1:8096 ssl:default [Connect call failed ('127.0.0.1', 8096)]                                                                                       |
+| ❌        | Komga                  | https://127.0.0.1:25600       | 0.022s | Cannot connect to host 127.0.0.1:25600 ssl:default [Connect call failed ('127.0.0.1', 25600)]                                                                                     |
+| ❌        | Komga (2)              | https://127.0.0.1:25600       | 0.004s | Cannot connect to host 127.0.0.1:25600 ssl:default [Connect call failed ('127.0.0.1', 25600)]                                                                                     |
+| ❌        | Komga (3)              | https://127.0.0.1:25600       | 0.000s | Cannot connect to host 127.0.0.1:25600 ssl:default [Connect call failed ('127.0.0.1', 25600)]                                                                                     |
+| ❌        | LANraragi (1)          | http://127.0.0.1:3000         | 0.001s | Cannot connect to host 127.0.0.1:3000 ssl:default [Connect call failed ('127.0.0.1', 3000)]                                                                                       |
+| ❌        | LANraragi (2)          | http://127.0.0.1:3000         | 0.002s | Cannot connect to host 127.0.0.1:3000 ssl:default [Connect call failed ('127.0.0.1', 3000)]                                                                                       |
+| ❌        | LavibitWindroom        | https://lavibitwindroomgl.fun | 2m16s  | Cannot connect to host lavibitwindroomgl.fun:443 ssl:default [Connect call failed ('103.77.242.114', 443)]                                                                        |
+| ❌        | Manga18Free            | https://manga18free.com       | 2m18s  | Cannot connect to host manga18free.com:443 ssl:default [Connect call failed ('103.229.81.204', 443)]                                                                              |
+| ❌        | Mango                  | http://127.0.0.1:9000         | 0.000s | Cannot connect to host 127.0.0.1:9000 ssl:default [Connect call failed ('127.0.0.1', 9000)]                                                                                       |
+| ❌        | Mantraz Scan           | https://mantrazscanss.lat     | 2m15s  | Cannot connect to host mantrazscanss.lat:443 ssl:default [Connect call failed ('106.131.159.146', 443)]                                                                           |
+| ❌        | PandaChaika            | https://panda.chaika.moe      | 0.752s | Cannot connect to host panda.chaika.moe:443 ssl:default [None]                                                                                                                    |
+| ❌        | ReaperTrans            | https://reapertrans.com       | 2m14s  | Cannot connect to host reapertrans.com:443 ssl:default [Connect call failed ('192.64.119.175', 443)]                                                                              |
+| ❌        | Say Comics             | https://saycomic.com          | 1.755s | Cannot connect to host adsgateway.net:443 ssl:default [Network is unreachable]                                                                                                    |
+| ❌        | Seanime                | http://127.0.0.1:43211        | 0.002s | Cannot connect to host 127.0.0.1:43211 ssl:default [Connect call failed ('127.0.0.1', 43211)]                                                                                     |
+| ❌        | SpyFakku               | https://fakku.cc              | 2m14s  | Cannot connect to host fakku.cc:443 ssl:default [Connect call failed ('162.255.119.128', 443)]                                                                                    |
+| ❌        | StashApp               | http://localhost:9999         | 0.691s | Cannot connect to host localhost:9999 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('127.0.0.1', 9999), [Errno 111] Connect call failed ('::1', 9999, 0, 0)] |
+| ❌        | Truyện tranh đam mỹ    | https://truyentranhdammy.site | 0.915s | Cannot connect to host truyentranhdammy.site:443 ssl:default [Network is unreachable]                                                                                             |
+| ❌        | 뚜툰                     | https://ddtoon36.com          | 2.919s | Cannot connect to host ddtoon37.com:443 ssl:default [Network is unreachable]                                                                                                      |
 
 ### ClientConnectorSSLError
 
@@ -2048,8 +2086,8 @@ Count: 2
 
 | Status   | Name          | URL                       | Time   | Info                                                                                                                                  |
 |----------|---------------|---------------------------|--------|---------------------------------------------------------------------------------------------------------------------------------------|
-| ❌        | Averis Fansub | https://averisfansub.site | 3.124s | Cannot connect to host averisfansub.site:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)] |
-| ❌        | Bloom Scans   | https://bloomscans.com    | 2.424s | Cannot connect to host bloomscans.com:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)]    |
+| ❌        | Averis Fansub | https://averisfansub.site | 8.130s | Cannot connect to host averisfansub.site:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)] |
+| ❌        | Bloom Scans   | https://bloomscans.com    | 1.350s | Cannot connect to host bloomscans.com:443 ssl:default [[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)]    |
 
 ### ClientOSError
 
@@ -2057,7 +2095,15 @@ Count: 1
 
 | Status   | Name     | URL                      | Time   | Info                                 |
 |----------|----------|--------------------------|--------|--------------------------------------|
-| ❌        | PornPics | https://www.pornpics.com | 1.583s | [Errno 104] Connection reset by peer |
+| ❌        | PornPics | https://www.pornpics.com | 2.299s | [Errno 104] Connection reset by peer |
+
+### InvalidCAError
+
+Count: 1
+
+| Status   | Name       | URL                  | Time   | Info                                |
+|----------|------------|----------------------|--------|-------------------------------------|
+| ❌        | Web Fandom | https://webfandom.ru | 3.857s | Root in AIA but not in trusted list |
 
 ### NonHttpUrlClientError
 
@@ -2075,20 +2121,20 @@ Count: 14
 
 | Status   | Name      | URL                       | Time   | Info                                       |
 |----------|-----------|---------------------------|--------|--------------------------------------------|
-| ❌        | Niadd     | https://br.niadd.com      | 2.664s | ('Certificate chain verification failed',) |
-| ❌        | Niadd     | https://de.niadd.com      | 3.134s | ('Certificate chain verification failed',) |
-| ❌        | Niadd     | https://es.niadd.com      | 2.792s | ('Certificate chain verification failed',) |
-| ❌        | Niadd     | https://fr.niadd.com      | 3.402s | ('Certificate chain verification failed',) |
-| ❌        | Niadd     | https://it.niadd.com      | 8.374s | ('Certificate chain verification failed',) |
-| ❌        | Niadd     | https://ru.niadd.com      | 2.910s | ('Certificate chain verification failed',) |
-| ❌        | Niadd     | https://www.niadd.com     | 2.645s | ('Certificate chain verification failed',) |
-| ❌        | NovelCool | https://br.novelcool.com  | 2.916s | ('Certificate chain verification failed',) |
-| ❌        | NovelCool | https://de.novelcool.com  | 3.118s | ('Certificate chain verification failed',) |
-| ❌        | NovelCool | https://es.novelcool.com  | 2.824s | ('Certificate chain verification failed',) |
-| ❌        | NovelCool | https://fr.novelcool.com  | 3.422s | ('Certificate chain verification failed',) |
-| ❌        | NovelCool | https://it.novelcool.com  | 3.972s | ('Certificate chain verification failed',) |
-| ❌        | NovelCool | https://ru.novelcool.com  | 4.141s | ('Certificate chain verification failed',) |
-| ❌        | NovelCool | https://www.novelcool.com | 2.945s | ('Certificate chain verification failed',) |
+| ❌        | Niadd     | https://br.niadd.com      | 2.457s | ('Certificate chain verification failed',) |
+| ❌        | Niadd     | https://de.niadd.com      | 3.296s | ('Certificate chain verification failed',) |
+| ❌        | Niadd     | https://es.niadd.com      | 3.120s | ('Certificate chain verification failed',) |
+| ❌        | Niadd     | https://fr.niadd.com      | 3.163s | ('Certificate chain verification failed',) |
+| ❌        | Niadd     | https://it.niadd.com      | 2.929s | ('Certificate chain verification failed',) |
+| ❌        | Niadd     | https://ru.niadd.com      | 2.582s | ('Certificate chain verification failed',) |
+| ❌        | Niadd     | https://www.niadd.com     | 2.356s | ('Certificate chain verification failed',) |
+| ❌        | NovelCool | https://br.novelcool.com  | 2.477s | ('Certificate chain verification failed',) |
+| ❌        | NovelCool | https://de.novelcool.com  | 2.571s | ('Certificate chain verification failed',) |
+| ❌        | NovelCool | https://es.novelcool.com  | 2.554s | ('Certificate chain verification failed',) |
+| ❌        | NovelCool | https://fr.novelcool.com  | 7.598s | ('Certificate chain verification failed',) |
+| ❌        | NovelCool | https://it.novelcool.com  | 2.247s | ('Certificate chain verification failed',) |
+| ❌        | NovelCool | https://ru.novelcool.com  | 2.732s | ('Certificate chain verification failed',) |
+| ❌        | NovelCool | https://www.novelcool.com | 3.100s | ('Certificate chain verification failed',) |
 
 ### ServerDisconnectedError
 
@@ -2096,16 +2142,15 @@ Count: 1
 
 | Status   | Name            | URL                 | Time   | Info                |
 |----------|-----------------|---------------------|--------|---------------------|
-| ❌        | Sankaku Complex | https://sankaku.app | 2.385s | Server disconnected |
+| ❌        | Sankaku Complex | https://sankaku.app | 2.450s | Server disconnected |
 
 ### TooManyRedirects
 
-Count: 2
+Count: 1
 
 | Status   | Name       | URL                   | Time   | Info                                       |
 |----------|------------|-----------------------|--------|--------------------------------------------|
-| ❌        | Grim Scans | https://grimscans.com | 4.859s | 0, message='', url='https://grimscans.com' |
-| ❌        | MangaTaro  | https://mangataro.org | 2.535s | 0, message='', url='https://mangataro.org' |
+| ❌        | Grim Scans | https://grimscans.com | 4.048s | 0, message='', url='https://grimscans.com' |
 
 ### gaierror
 
@@ -2113,4 +2158,4 @@ Count: 1
 
 | Status   | Name     | URL                                | Time   | Info                                 |
 |----------|----------|------------------------------------|--------|--------------------------------------|
-| ❌        | SpyFakku | https://fakkuonion.airdns.org:4096 | 0.425s | [Errno -2] Name or service not known |
+| ❌        | SpyFakku | https://fakkuonion.airdns.org:4096 | 0.865s | [Errno -2] Name or service not known |
