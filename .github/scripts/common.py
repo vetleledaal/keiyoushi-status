@@ -41,6 +41,9 @@ psl = PublicSuffixList()
 TIMEOUT_SECONDS = 5 * 60
 MAX_CONCURRENT = 80
 PATTERN_WWSUB = re.compile(r"^ww\d+\.")
+EMBEDDED_HTTP_STATUS_PATTERNS = (
+    re.compile(r"^(?P<status>[45]\d{2})\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+)*$"),
+)
 MIN_NODES_WARN = 20
 TIME_PRECISION_CUTOFF_SECONDS = 10
 
@@ -277,11 +280,13 @@ PARKED_QUERIES = [
 PLACEHOLDER_TITLES = [
     "Apache2 Debian Default Page: It works",
     "Apache2 Ubuntu Default Page: It works",
+    "IIS Windows Server",
     "Sorry, the website has been stopped",
     "Welcome to nginx!",
 ]
 
 PLACEHOLDER_BODIES = [
+    "iisstart.png",
     "site has been stopped by the administrator",
     "website has been stopped",
 ]
@@ -320,6 +325,14 @@ def check_placeholder_content(title: str, html: str) -> list[str]:
     if any(body in html.lower() for body in PLACEHOLDER_BODIES):
         signals.append("body")
     return signals
+
+
+def check_embedded_http_status(title: str) -> int | None:
+    for pattern in EMBEDDED_HTTP_STATUS_PATTERNS:
+        match = pattern.match(title)
+        if match:
+            return int(match.group("status"))
+    return None
 
 
 class CheckResultProtocol(Protocol):
@@ -468,6 +481,11 @@ async def check_url_generic(
             if title == "Attention Required! | Cloudflare":
                 infos = []
                 return result(Status.CF_BLOCK)
+
+        embedded_status = check_embedded_http_status(title)
+        if embedded_status:
+            infos.append(f"HTTP {embedded_status}: {title}")
+            return result(Status.WARNING)
 
         if check_placeholder_content(title, html):
             return result(Status.PLACEHOLDER)
