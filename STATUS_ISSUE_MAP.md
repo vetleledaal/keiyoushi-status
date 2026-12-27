@@ -1,7 +1,7 @@
 # Bug Issue → Extension Map
 
-Matched: 18 of 18 open bug issues\
-Timestamp: `2026-12-26T10:32:25+00:00`
+Matched: 17 of 17 open bug issues\
+Timestamp: `2026-12-27T09:35:58+00:00`
 
 
 ## Exact match
@@ -11,7 +11,7 @@ Count: 14
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22450](https://github.com/keiyoushi/extensions-source/issues/22450) [AllManga] Older library entries not properly matched, duplicated, or found during search and migration | AllManga | ✅ | AllManga `100%` | [https://mkissa.to](https://mkissa.to) |
+| [#22550](https://github.com/keiyoushi/extensions-source/issues/22550) Xomanga issues | XoManga | 🚧 | XoManga `100%` | [https://www.xomanga.site](https://www.xomanga.site) |
 | [#22446](https://github.com/keiyoushi/extensions-source/issues/22446) Rawkuma has migrated to new theme, resulting 404 error. | Rawkuma | ✅ | Rawkuma `100%` | [https://rawkuma.net](https://rawkuma.net) |
 | [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: "No se encontraron los capitulos de la serie; actualiza la extension", blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
@@ -29,11 +29,10 @@ Count: 14
 ## Single match
 
 
-Count: 2
+Count: 1
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22285](https://github.com/keiyoushi/extensions-source/issues/22285) Some Hiveworks comics do not appear in search results | Hiveworks | ✅ | Hiveworks Comics `url` | [https://hiveworkscomics.com](https://hiveworkscomics.com) |
 | [#22127](https://github.com/keiyoushi/extensions-source/issues/22127) BookwalkerJP: Unable to view or download purchased books after logging in and clearing cache | Bookwalker Japan | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 
 ## Multiple matches
