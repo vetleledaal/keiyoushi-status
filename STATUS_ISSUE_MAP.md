@@ -1,17 +1,18 @@
 # Bug Issue → Extension Map
 
-Matched: 18 of 19 open bug issues\
-Timestamp: `2026-12-27T15:09:46+00:00`
+Matched: 26 of 26 open bug issues\
+Timestamp: `2026-12-28T17:09:50+00:00`
 
 
 ## Exact match
 
 
-Count: 14
+Count: 15
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22550](https://github.com/keiyoushi/extensions-source/issues/22550) Xomanga issues | XoManga | 🚧 | XoManga `100%` | [https://www.xomanga.site](https://www.xomanga.site) |
+| [#22633](https://github.com/keiyoushi/extensions-source/issues/22633) Webnex deliberately blocking third party apps | Webnex | ✅ | Webnex `100%` | [https://webnex.cc](https://webnex.cc) |
+| [#22618](https://github.com/keiyoushi/extensions-source/issues/22618) Komiwa: No pages found in chapter, but WebView works correctly | Komiwa | ✅ | Komiwa `100%` | [https://www.komiwa.net](https://www.komiwa.net) |
 | [#22446](https://github.com/keiyoushi/extensions-source/issues/22446) Rawkuma has migrated to new theme, resulting 404 error. | Rawkuma | ✅ | Rawkuma `100%` | [https://rawkuma.net](https://rawkuma.net) |
 | [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: "No se encontraron los capitulos de la serie; actualiza la extension", blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
@@ -19,7 +20,7 @@ Count: 14
 | [#20877](https://github.com/keiyoushi/extensions-source/issues/20877) Bakaloli: `HTTP 403` error, `You have been blocked` WebView page | Bakaloli | 🚧 | Bakaloli `100%` | [https://bakaloli.eu](https://bakaloli.eu) |
 | [#19876](https://github.com/keiyoushi/extensions-source/issues/19876) Sana Scans Unable to access Paid chapters | Sana Scans | ✅ | Sana Scans `100%` | [https://sanascans.com](https://sanascans.com) |
 | [#18153](https://github.com/keiyoushi/extensions-source/issues/18153) Athrea Scans: Paid chapters has incomplete pages, paid chapters isn't toggleable without logging in | Athrea Scans | ✅ | Athrea Scans `100%` | [https://athreascans.com](https://athreascans.com) |
-| [#17280](https://github.com/keiyoushi/extensions-source/issues/17280) "No pages found" Ortega (FR) Premium chapter | Ortega Scans | ⚠️ | Ortega Scans `100%` | [https://ortegascans.fr](https://ortegascans.fr) |
+| [#17280](https://github.com/keiyoushi/extensions-source/issues/17280) "No pages found" Ortega (FR) Premium chapter | Ortega Scans | ✅ | Ortega Scans `100%` | [https://ortegascans.fr](https://ortegascans.fr) |
 | [#15647](https://github.com/keiyoushi/extensions-source/issues/15647) Asura Scans: Unable to view locked chapters with Premium account signed in on WebView | Asura Scans | ✅ | Asura Scans `100%` | [https://asurascans.com](https://asurascans.com) |
 | [#12573](https://github.com/keiyoushi/extensions-source/issues/12573) Tapas: Download Naming Scheme Changed | Tapas | ✅ | Tapas `100%` | [https://tapas.io](https://tapas.io) |
 | [#12561](https://github.com/keiyoushi/extensions-source/issues/12561) Tapas: Removed but Unlocked series don't show up in search anymore | Tapas | ✅ | Tapas `100%` | [https://tapas.io](https://tapas.io) |
@@ -29,10 +30,17 @@ Count: 14
 ## Single match
 
 
-Count: 2
+Count: 9
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22640](https://github.com/keiyoushi/extensions-source/issues/22640) Luvyaa: HTTP 404, site moved to v7 and was rebuil1t | v7.luvyaa.co | 🚧 | Luvyaa `100%` | [https://v6.luvyaa.co](https://v6.luvyaa.co) |
+| [#22628](https://github.com/keiyoushi/extensions-source/issues/22628) Komiku.com URL Changed | komiku.com | 🔀 | Komiku.com `100%` | [https://01.komiku.asia](https://01.komiku.asia) |
+| [#22614](https://github.com/keiyoushi/extensions-source/issues/22614) Nanase proyect: NullPointerException error | Nanase proyect 1. | ✅ | Nanase Project `93%` | [https://nanaseproject.com](https://nanaseproject.com) |
+| [#22613](https://github.com/keiyoushi/extensions-source/issues/22613) Lezhin Comics (EN): Chapters from 18+ works are not displayed. | Lezhin Comics | ✅ | Lezhin `100%` | [https://www.lezhin.es](https://www.lezhin.es) |
+| [#22612](https://github.com/keiyoushi/extensions-source/issues/22612) Erro de carregamento no ToonLivre | Toonlivre | 🛑 | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
+| [#22609](https://github.com/keiyoushi/extensions-source/issues/22609) Ikigai mangas: No content appears in the recent posts section | Ikigai mangas | ✅ | Ikigai Mangas `100%` | [https://visualikigai.cmpunjabrashancard.pk](https://visualikigai.cmpunjabrashancard.pk) |
+| [#22607](https://github.com/keiyoushi/extensions-source/issues/22607) Wanna read some manhwa and HTTP ERROR | https://11.shinigami.asia/ | 🔀 | Shinigami `100%` | [https://s1.shinigami.mx](https://s1.shinigami.mx) |
 | [#22602](https://github.com/keiyoushi/extensions-source/issues/22602) Tappytoon: Series on Hiatus show as 'Unknown' | Tapytoon | ✅ | Tappytoon `url` | [https://www.tappytoon.com/fr](https://www.tappytoon.com/fr) |
 | [#22127](https://github.com/keiyoushi/extensions-source/issues/22127) BookwalkerJP: Unable to view or download purchased books after logging in and clearing cache | Bookwalker Japan | ✅ | BookWalker Japan `100%` | [https://bookwalker.jp](https://bookwalker.jp) |
 
@@ -51,8 +59,7 @@ Count: 2
 ## No match
 
 
-Count: 1
+Count: 0
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22605](https://github.com/keiyoushi/extensions-source/issues/22605) New sushiscan.fr | Sushiscan.fr | | | |
