@@ -1,20 +1,24 @@
 # Bug Issue → Extension Map
 
-Matched: 26 of 26 open bug issues\
-Timestamp: `2026-12-28T17:09:50+00:00`
+Matched: 31 of 31 open bug issues\
+Timestamp: `2026-12-29T11:06:57+00:00`
 
 
 ## Exact match
 
 
-Count: 15
+Count: 19
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
-| [#22633](https://github.com/keiyoushi/extensions-source/issues/22633) Webnex deliberately blocking third party apps | Webnex | ✅ | Webnex `100%` | [https://webnex.cc](https://webnex.cc) |
+| [#22667](https://github.com/keiyoushi/extensions-source/issues/22667) Code Arc Mangas (ES): NullPointerException in /fetchChapterPages on Suwayomi (ContextWrapper.getResources() is null) | Code Arc Mangas | ✅ | Code Arc Mangas `100%` | [https://mangas.codearctraducciones.com](https://mangas.codearctraducciones.com) |
+| [#22658](https://github.com/keiyoushi/extensions-source/issues/22658) Luscious Extension returns 404 | Luscious | 🚧 | Luscious `100%` | [https://members.luscious.net](https://members.luscious.net) |
+| [#22656](https://github.com/keiyoushi/extensions-source/issues/22656) [Catharsis World] "Merry Christmas" only entry in extension and WebView (browser works) | Catharsis World | ✅ | Catharsis World `100%` | [https://newcatharsis.dig-it.info](https://newcatharsis.dig-it.info) |
+| [#22654](https://github.com/keiyoushi/extensions-source/issues/22654) HolyScans (tr): HTTP error 429 | Holy Scans | ✅ | Holy Scans `100%` | [https://holyscans.com.tr](https://holyscans.com.tr) |
+| [#22633](https://github.com/keiyoushi/extensions-source/issues/22633) Webnex: `Field 'pages' is required` error with chapters | Webnex | ✅ | Webnex `100%` | [https://webnex.cc](https://webnex.cc) |
 | [#22618](https://github.com/keiyoushi/extensions-source/issues/22618) Komiwa: No pages found in chapter, but WebView works correctly | Komiwa | ✅ | Komiwa `100%` | [https://www.komiwa.net](https://www.komiwa.net) |
 | [#22446](https://github.com/keiyoushi/extensions-source/issues/22446) Rawkuma has migrated to new theme, resulting 404 error. | Rawkuma | ✅ | Rawkuma `100%` | [https://rawkuma.net](https://rawkuma.net) |
-| [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: "No se encontraron los capitulos de la serie; actualiza la extension", blocked WebView login and unreadable chapters | Aedex | 🛑 | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
+| [#21695](https://github.com/keiyoushi/extensions-source/issues/21695) Aedex: "No se encontraron los capitulos de la serie; actualiza la extension", blocked WebView login and unreadable chapters | Aedex | ✅ | Aedex `100%` | [https://aedexnox.com](https://aedexnox.com) |
 | [#21234](https://github.com/keiyoushi/extensions-source/issues/21234) Komga: Unable to track reading progress when using API key for authentication | Komga | ❌ | Komga `100%` | [https://127.0.0.1:25600](https://127.0.0.1:25600) |
 | [#21233](https://github.com/keiyoushi/extensions-source/issues/21233) Cerise Scan: `HTTP 404` error with chapters | Cerise Scan | ✅ | Cerise Scan `100%` | [https://loverstoon.net](https://loverstoon.net) |
 | [#20877](https://github.com/keiyoushi/extensions-source/issues/20877) Bakaloli: `HTTP 403` error, `You have been blocked` WebView page | Bakaloli | 🚧 | Bakaloli `100%` | [https://bakaloli.eu](https://bakaloli.eu) |
@@ -38,7 +42,7 @@ Count: 9
 | [#22628](https://github.com/keiyoushi/extensions-source/issues/22628) Komiku.com URL Changed | komiku.com | 🔀 | Komiku.com `100%` | [https://01.komiku.asia](https://01.komiku.asia) |
 | [#22614](https://github.com/keiyoushi/extensions-source/issues/22614) Nanase proyect: NullPointerException error | Nanase proyect 1. | ✅ | Nanase Project `93%` | [https://nanaseproject.com](https://nanaseproject.com) |
 | [#22613](https://github.com/keiyoushi/extensions-source/issues/22613) Lezhin Comics (EN): Chapters from 18+ works are not displayed. | Lezhin Comics | ✅ | Lezhin `100%` | [https://www.lezhin.es](https://www.lezhin.es) |
-| [#22612](https://github.com/keiyoushi/extensions-source/issues/22612) Erro de carregamento no ToonLivre | Toonlivre | 🛑 | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
+| [#22612](https://github.com/keiyoushi/extensions-source/issues/22612) Erro de carregamento no ToonLivre | Toonlivre | ❌ | ToonLivre `100%` | [https://toonlivre.net](https://toonlivre.net) |
 | [#22609](https://github.com/keiyoushi/extensions-source/issues/22609) Ikigai mangas: No content appears in the recent posts section | Ikigai mangas | ✅ | Ikigai Mangas `100%` | [https://visualikigai.cmpunjabrashancard.pk](https://visualikigai.cmpunjabrashancard.pk) |
 | [#22607](https://github.com/keiyoushi/extensions-source/issues/22607) Wanna read some manhwa and HTTP ERROR | https://11.shinigami.asia/ | 🔀 | Shinigami `100%` | [https://s1.shinigami.mx](https://s1.shinigami.mx) |
 | [#22602](https://github.com/keiyoushi/extensions-source/issues/22602) Tappytoon: Series on Hiatus show as 'Unknown' | Tapytoon | ✅ | Tappytoon `url` | [https://www.tappytoon.com/fr](https://www.tappytoon.com/fr) |
@@ -47,10 +51,12 @@ Count: 9
 ## Multiple matches
 
 
-Count: 2
+Count: 3
 
 | Issue | Source | Status | Extension | URL |
 |-------|--------|:------:|-----------|-----|
+| [#22672](https://github.com/keiyoushi/extensions-source/issues/22672) KomikIndo | KomikIndo | ✅ | Komikindo `100%` | [https://komikindo.blog](https://komikindo.blog) |
+| ↳ [#22672] |  | 🔀 | KomikIndoID `90%` | [https://komikindo.sh](https://komikindo.sh) |
 | [#18672](https://github.com/keiyoushi/extensions-source/issues/18672) Rimu Scans: `Failed to initialize decoder`/chapter pages doesn't load with Premium chapters | 1.4.35 rimu scan | 🛑 | Rimu Scans `title 100%` | [https://rimucomics.com](https://rimucomics.com) |
 | ↳ [#18672] |  | ❌ | Grim Scans `title 90%` | [https://grimscans.com](https://grimscans.com) |
 | [#13566](https://github.com/keiyoushi/extensions-source/issues/13566) GigaViewer theme sources not showing downloads | Comic Days 1.4.9, Sunday Web Every | ✅ | Comic Days `100%` | [https://comic-days.com](https://comic-days.com) |
